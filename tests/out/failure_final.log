@@ -1,0 +1,23 @@
+17:25:51.578 [INFO] [Scenario] Starting scenario 'failure' from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/failure.txt
+17:25:51.589 [INFO] [Scenario] Parsed 9 statements from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/failure.txt
+17:25:51.589 [INFO] [Scenario] FastMode=Normal
+17:25:51.591 [INFO] [Scenario] Starting run with seed=57
+17:25:56.928 [INFO] [Scenario] Run started
+17:25:56.930 [INFO] [Scenario] Line 2: act 2
+17:25:56.932 [INFO] [Scenario] Line 2: Navigated to act '2'.
+17:25:58.884 [INFO] [Scenario] Line 3: simenter
+17:25:58.894 [INFO] [Scenario] Line 3: entering simulation hub
+17:25:59.890 [INFO] [Scenario] Line 4: wait 1s
+17:26:00.891 [INFO] [Scenario] Line 5: simboss
+17:26:00.897 [INFO] [Scenario] Line 5: boss battle started
+17:26:00.907 [INFO] [Scenario] Line 6: wait combat-started
+17:26:05.074 [INFO] [Scenario] Line 7: damage 100 0
+17:26:05.094 [INFO] [Scenario] Line 7: Damaged: [PLAYER]
+17:26:05.295 [INFO] [Scenario] Line 8: wait 8s
+17:26:13.300 [INFO] [Scenario] Line 9: screenshot p2_failure
+17:26:13.302 [INFO] [Scenario] Line 9: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-172613-300-p2_failure.png
+17:26:13.810 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-172613-300-p2_failure.png
+17:26:13.813 [INFO] [Scenario] Line 10: simstatus
+17:26:13.814 [INFO] [Scenario] Line 10: act=1 room=Event combat=False overlay=null tokens=0 wins=0/0/0 failed=True pool='ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER,ARKNIGHTSSIMULATION-WOOD_CRACK_ENCOUNTER' hp=80/80 hub=True
+17:26:13.827 [INFO] [Scenario] Scenario completed successfully: failure
+17:26:13.827 [INFO] [Scenario] Quitting game with exit code 0

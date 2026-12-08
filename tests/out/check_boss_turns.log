@@ -1,0 +1,6 @@
+16:54:42.306 [INFO] [Scenario] Starting scenario 'boss_turns' from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/boss_turns.txt
+16:54:42.319 [INFO] [Scenario] Parsed 14 statements from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/boss_turns.txt
+16:54:42.320 [INFO] [Scenario] FastMode=Normal
+16:54:42.322 [INFO] [Scenario] Starting run with seed=33
+16:56:42.661 [ERROR] [Scenario] Scenario failed: Starting the run did not complete within 120s.
+16:56:42.662 [INFO] [Scenario] Quitting game with exit code 2

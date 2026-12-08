@@ -1,0 +1,34 @@
+18:11:33.928 [INFO] [Scenario] Starting scenario 'nursery_death' from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/nursery_death.txt
+18:11:33.939 [INFO] [Scenario] Parsed 17 statements from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/nursery_death.txt
+18:11:33.939 [INFO] [Scenario] FastMode=Normal
+18:11:33.941 [INFO] [Scenario] Starting run with seed=68
+18:11:39.345 [INFO] [Scenario] Run started
+18:11:39.347 [INFO] [Scenario] Line 1: fight ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER
+18:11:39.369 [INFO] [Scenario] Line 1: Jumped to encounter: 'ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER' (rng seed 3780777296286569561)
+18:11:40.322 [INFO] [Scenario] Line 2: wait combat-started
+18:11:43.733 [INFO] [Scenario] Line 3: godmode
+18:11:43.736 [INFO] [Scenario] Line 3: Godmode activated!
+18:11:44.503 [INFO] [Scenario] Line 4: endturn
+18:11:44.529 [INFO] [Scenario] Line 5: wait turn-started
+18:11:51.851 [INFO] [Scenario] Line 6: endturn
+18:11:51.866 [INFO] [Scenario] Line 7: wait turn-started
+18:12:00.083 [INFO] [Scenario] Line 8: endturn
+18:12:00.098 [INFO] [Scenario] Line 9: wait turn-started
+18:12:08.951 [INFO] [Scenario] Line 10: kill 1
+18:12:08.960 [INFO] [Scenario] Line 10: Killed: [ARKNIGHTSSIMULATION-CRESSON_NURSERY]
+18:12:08.968 [INFO] [Scenario] Line 11: wait 0.2s
+18:12:09.175 [INFO] [Scenario] Line 12: screenshot nursery_death_02
+18:12:09.178 [INFO] [Scenario] Line 12: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-181209-175-nursery_death_02.png
+18:12:10.226 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-181209-175-nursery_death_02.png
+18:12:10.231 [INFO] [Scenario] Line 13: wait 0.5s
+18:12:10.737 [INFO] [Scenario] Line 14: screenshot nursery_death_07
+18:12:10.738 [INFO] [Scenario] Line 14: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-181210-738-nursery_death_07.png
+18:12:11.770 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-181210-738-nursery_death_07.png
+18:12:12.745 [INFO] [Scenario] Line 15: wait 1s
+18:12:13.751 [INFO] [Scenario] Line 16: screenshot nursery_death_17
+18:12:13.751 [INFO] [Scenario] Line 16: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-181213-751-nursery_death_17.png
+18:12:14.798 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-181213-751-nursery_death_17.png
+18:12:15.203 [INFO] [Scenario] Line 17: simstatus
+18:12:15.204 [INFO] [Scenario] Line 17: act=0 room=Boss combat=True overlay=null tokens=0 wins=0/0/0 failed=False pool='' hp=80/80 hub=False
+18:12:15.217 [INFO] [Scenario] Scenario completed successfully: nursery_death
+18:12:15.217 [INFO] [Scenario] Quitting game with exit code 0

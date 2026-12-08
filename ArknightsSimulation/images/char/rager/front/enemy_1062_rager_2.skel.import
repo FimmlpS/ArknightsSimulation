@@ -1,0 +1,14 @@
+[remap]
+
+importer="spine.skel"
+type="SpineSkeletonFileResource"
+uid="uid://b6yxlyvkdb6gv"
+path="res://.godot/imported/enemy_1062_rager_2.skel-4fa41882fabb07af36679a41af83777d.spskel"
+
+[deps]
+
+source_file="res://ArknightsSimulation/images/char/rager/front/enemy_1062_rager_2.skel"
+dest_files=["res://.godot/imported/enemy_1062_rager_2.skel-4fa41882fabb07af36679a41af83777d.spskel"]
+
+[params]
+

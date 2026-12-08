@@ -1,0 +1,36 @@
+00:02:19.736 [INFO] [Scenario] Starting scenario 'victory_fx' from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/victory_fx.txt
+00:02:19.747 [INFO] [Scenario] Parsed 16 statements from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/victory_fx.txt
+00:02:19.747 [INFO] [Scenario] FastMode=Normal
+00:02:19.749 [INFO] [Scenario] Starting run with seed=76
+00:02:25.117 [INFO] [Scenario] Run started
+00:02:25.118 [INFO] [Scenario] Line 1: act 2
+00:02:25.120 [INFO] [Scenario] Line 1: Navigated to act '2'.
+00:02:27.072 [INFO] [Scenario] Line 2: simenter
+00:02:27.081 [INFO] [Scenario] Line 2: entering simulation hub
+00:02:28.068 [INFO] [Scenario] Line 3: wait 1s
+00:02:29.069 [INFO] [Scenario] Line 4: simboss
+00:02:29.074 [INFO] [Scenario] Line 4: boss battle started
+00:02:29.085 [INFO] [Scenario] Line 5: wait combat-started
+00:02:33.916 [INFO] [Scenario] Line 6: wait 2s
+00:02:35.918 [INFO] [Scenario] Line 7: kill all
+00:02:35.962 [INFO] [Scenario] Line 7: Killed: [ARKNIGHTSSIMULATION-CRESSON,ARKNIGHTSSIMULATION-CRESSON_NURSERY]
+00:02:36.075 [INFO] [Scenario] Line 8: wait 0.5s
+00:02:36.576 [INFO] [Scenario] Line 9: screenshot victory_fx_05
+00:02:36.579 [INFO] [Scenario] Line 9: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261209-000236-577-victory_fx_05.png
+00:02:36.843 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261209-000236-577-victory_fx_05.png
+00:02:36.846 [INFO] [Scenario] Line 10: wait 0.5s
+00:02:37.352 [INFO] [Scenario] Line 11: screenshot victory_fx_10
+00:02:37.352 [INFO] [Scenario] Line 11: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261209-000237-352-victory_fx_10.png
+00:02:37.609 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261209-000237-352-victory_fx_10.png
+00:02:37.612 [INFO] [Scenario] Line 12: wait 0.6s
+00:02:38.219 [INFO] [Scenario] Line 13: screenshot victory_fx_16
+00:02:38.220 [INFO] [Scenario] Line 13: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261209-000238-220-victory_fx_16.png
+00:02:38.650 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261209-000238-220-victory_fx_16.png
+00:02:38.653 [INFO] [Scenario] Line 14: wait 1s
+00:02:39.661 [INFO] [Scenario] Line 15: screenshot victory_fx_26
+00:02:39.661 [INFO] [Scenario] Line 15: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261209-000239-661-victory_fx_26.png
+00:02:40.210 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261209-000239-661-victory_fx_26.png
+00:02:40.214 [INFO] [Scenario] Line 16: simstatus
+00:02:40.215 [INFO] [Scenario] Line 16: act=1 room=Event combat=False overlay=null tokens=70 wins=0/0/1 failed=False failedTypes=False/False/False pool='ARKNIGHTSSIMULATION-WOOD_CRACK_ENCOUNTER,ARKNIGHTSSIMULATION-WILL_OF_SAMI_ENCOUNTER' hp=80/80 hub=True
+00:02:40.227 [INFO] [Scenario] Scenario completed successfully: victory_fx
+00:02:40.228 [INFO] [Scenario] Quitting game with exit code 0

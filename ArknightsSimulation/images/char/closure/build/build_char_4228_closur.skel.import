@@ -1,0 +1,14 @@
+[remap]
+
+importer="spine.skel"
+type="SpineSkeletonFileResource"
+uid="uid://bx2odswcqpi3r"
+path="res://.godot/imported/build_char_4228_closur.skel-47c2c0f438f1e9de0ff874b2648add82.spskel"
+
+[deps]
+
+source_file="res://ArknightsSimulation/images/char/closure/build/build_char_4228_closur.skel"
+dest_files=["res://.godot/imported/build_char_4228_closur.skel-47c2c0f438f1e9de0ff874b2648add82.spskel"]
+
+[params]
+

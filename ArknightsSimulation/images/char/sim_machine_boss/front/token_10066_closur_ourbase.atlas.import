@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://cshre8ilplmi5"
+path="res://.godot/imported/token_10066_closur_ourbase.atlas-c9d3ce29d9c7f5beeabda8bafca790f8.spatlas"
+
+[deps]
+
+source_file="res://ArknightsSimulation/images/char/sim_machine_boss/front/token_10066_closur_ourbase.atlas"
+dest_files=["res://.godot/imported/token_10066_closur_ourbase.atlas-c9d3ce29d9c7f5beeabda8bafca790f8.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"

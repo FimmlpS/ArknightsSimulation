@@ -1,0 +1,14 @@
+# P2 vertical slice: hub -> Will of Sami -> victory -> tokens
+act 2
+simenter
+wait 2
+simstatus
+simboss
+wait combat-started
+wait 2
+screenshot p2_boss
+simstatus
+kill all
+wait 8
+simstatus
+screenshot p2_hub_after

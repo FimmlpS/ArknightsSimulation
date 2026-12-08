@@ -1,0 +1,14 @@
+[remap]
+
+importer="spine.skel"
+type="SpineSkeletonFileResource"
+uid="uid://dgqskpf6hgtut"
+path="res://.godot/imported/trap_096_gflag.skel-a1f26bd8c6cf8b87f7c93544a68ded73.spskel"
+
+[deps]
+
+source_file="res://ArknightsSimulation/images/char/sim_machine_elite/front/trap_096_gflag.skel"
+dest_files=["res://.godot/imported/trap_096_gflag.skel-a1f26bd8c6cf8b87f7c93544a68ded73.spskel"]
+
+[params]
+

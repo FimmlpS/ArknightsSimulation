@@ -1,0 +1,4 @@
+00:10:57.550 [INFO] [Scenario] Starting scenario 'transition' from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/transition.txt
+00:10:57.560 [INFO] [Scenario] Parsed 10 statements from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/transition.txt
+00:10:57.560 [INFO] [Scenario] FastMode=Normal
+00:10:57.562 [INFO] [Scenario] Starting run with seed=79

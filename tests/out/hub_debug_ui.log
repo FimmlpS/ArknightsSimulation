@@ -1,0 +1,24 @@
+15:48:53.650 [INFO] [Scenario] Starting scenario 'hub_debug_ui' from D:\SlayTheSpireMod2\ArknightsSimulation\tests\scenarios\hub_debug_ui.txt
+15:48:53.661 [INFO] [Scenario] Parsed 9 statements from D:\SlayTheSpireMod2\ArknightsSimulation\tests\scenarios\hub_debug_ui.txt
+15:48:53.661 [INFO] [Scenario] FastMode=Normal
+15:48:53.663 [INFO] [Scenario] Starting run with seed=1
+15:49:04.361 [INFO] [Scenario] Run started
+15:49:04.363 [INFO] [Scenario] Line 1: act 2
+15:49:04.366 [INFO] [Scenario] Line 1: Navigated to act '2'.
+15:49:06.486 [INFO] [Scenario] Line 2: simenter
+15:49:06.497 [INFO] [Scenario] Line 2: entering simulation hub
+15:49:07.568 [INFO] [Scenario] Line 3: wait 2s
+15:49:09.570 [INFO] [Scenario] Line 4: simhover closure
+15:49:09.573 [INFO] [Scenario] Line 4: hover closure
+15:49:09.661 [INFO] [Scenario] Line 5: wait 1s
+15:49:10.671 [INFO] [Scenario] Line 6: screenshot p2_hover_closure_dbg
+15:49:10.673 [INFO] [Scenario] Line 6: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-154910-671-p2_hover_closure_dbg.png
+15:49:11.238 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-154910-671-p2_hover_closure_dbg.png
+15:49:11.243 [INFO] [Scenario] Line 7: simshop
+15:49:11.269 [INFO] [Scenario] Line 7: shop opened
+15:49:11.305 [INFO] [Scenario] Line 8: wait 1s
+15:49:12.308 [INFO] [Scenario] Line 9: screenshot p2_shop_dbg
+15:49:12.309 [INFO] [Scenario] Line 9: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-154912-308-p2_shop_dbg.png
+15:49:12.611 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-154912-308-p2_shop_dbg.png
+15:49:12.614 [INFO] [Scenario] Scenario completed successfully: hub_debug_ui
+15:49:12.615 [INFO] [Scenario] Quitting game with exit code 0

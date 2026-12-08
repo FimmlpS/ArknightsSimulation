@@ -1,0 +1,22 @@
+14:39:09.534 [INFO] [Scenario] Starting scenario 'smephi_phase2' from D:\SlayTheSpireMod2\ArknightsSimulation\tests\scenarios\smephi_phase2.txt
+14:39:09.543 [INFO] [Scenario] Parsed 9 statements from D:\SlayTheSpireMod2\ArknightsSimulation\tests\scenarios\smephi_phase2.txt
+14:39:09.544 [INFO] [Scenario] FastMode=Normal
+14:39:09.546 [INFO] [Scenario] Starting run with seed=1
+14:39:14.799 [INFO] [Scenario] Run started
+14:39:14.801 [INFO] [Scenario] Line 1: fight ARKNIGHTSSIMULATION-SMEPHI_ENCOUNTER
+14:39:14.822 [INFO] [Scenario] Line 1: Jumped to encounter: 'ARKNIGHTSSIMULATION-SMEPHI_ENCOUNTER' (rng seed 12157095047030465620)
+14:39:15.719 [INFO] [Scenario] Line 2: wait combat-started
+14:39:18.552 [INFO] [Scenario] Line 3: wait 2s
+14:39:20.560 [INFO] [Scenario] Line 4: kill all
+14:39:20.582 [INFO] [Scenario] Line 4: Killed: [ARKNIGHTSSIMULATION-SMEPHI]
+14:39:20.596 [INFO] [Scenario] Line 5: wait 4s
+14:39:24.600 [INFO] [Scenario] Line 6: screenshot p10_smephi_phase2
+14:39:24.603 [INFO] [Scenario] Line 6: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-143924-600-p10_smephi_phase2.png
+14:39:25.086 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-143924-600-p10_smephi_phase2.png
+14:39:25.089 [INFO] [Scenario] Line 7: simstatus
+14:39:25.090 [INFO] [Scenario] Line 7: act=0 room=Boss combat=True overlay=null tokens=0 wins=0/0/0 failed=False pool='' hp=80/80 hub=False
+14:39:25.103 [INFO] [Scenario] Line 8: kill all
+14:39:25.144 [INFO] [Scenario] Line 8: Killed: [ARKNIGHTSSIMULATION-SMEPHI,ARKNIGHTSSIMULATION-RAGER,ARKNIGHTSSIMULATION-RAGETH]
+14:39:25.154 [INFO] [Scenario] Line 9: wait 5s
+14:39:30.157 [INFO] [Scenario] Scenario completed successfully: smephi_phase2
+14:39:30.157 [INFO] [Scenario] Quitting game with exit code 0

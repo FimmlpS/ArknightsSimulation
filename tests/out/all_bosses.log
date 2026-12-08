@@ -1,0 +1,48 @@
+14:32:43.175 [INFO] [Scenario] Starting scenario 'all_bosses' from D:\SlayTheSpireMod2\ArknightsSimulation\tests\scenarios\all_bosses.txt
+14:32:43.190 [INFO] [Scenario] Parsed 24 statements from D:\SlayTheSpireMod2\ArknightsSimulation\tests\scenarios\all_bosses.txt
+14:32:43.191 [INFO] [Scenario] FastMode=Normal
+14:32:43.193 [INFO] [Scenario] Starting run with seed=1
+14:32:48.977 [INFO] [Scenario] Run started
+14:32:48.979 [INFO] [Scenario] Line 2: fight ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER
+14:32:49.000 [INFO] [Scenario] Line 2: Jumped to encounter: 'ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER' (rng seed 1904038547957842503)
+14:32:49.927 [INFO] [Scenario] Line 3: wait combat-started
+14:32:53.397 [INFO] [Scenario] Line 4: wait 2s
+14:32:55.404 [INFO] [Scenario] Line 5: screenshot p6_cresson
+14:32:55.406 [INFO] [Scenario] Line 5: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-143255-405-p6_cresson.png
+14:32:56.607 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-143255-405-p6_cresson.png
+14:32:56.611 [INFO] [Scenario] Line 6: simstatus
+14:32:56.612 [INFO] [Scenario] Line 6: act=0 room=Boss combat=True overlay=null tokens=0 wins=0/0/0 failed=False pool='' hp=80/80 hub=False
+14:32:56.625 [INFO] [Scenario] Line 7: kill all
+14:32:56.668 [INFO] [Scenario] Line 7: Killed: [ARKNIGHTSSIMULATION-CRESSON,ARKNIGHTSSIMULATION-CRESSON_NURSERY]
+14:32:56.678 [INFO] [Scenario] Line 8: wait 5s
+14:33:01.686 [INFO] [Scenario] Line 9: fight ARKNIGHTSSIMULATION-DSBISH_ENCOUNTER
+14:33:01.692 [INFO] [Scenario] Line 9: Jumped to encounter: 'ARKNIGHTSSIMULATION-DSBISH_ENCOUNTER' (rng seed 14970098992826501310)
+14:33:02.537 [INFO] [Scenario] Line 10: wait combat-started
+14:33:06.705 [INFO] [Scenario] Line 11: wait 2s
+14:33:08.705 [INFO] [Scenario] Line 12: screenshot p6_dsbish
+14:33:08.705 [INFO] [Scenario] Line 12: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-143308-705-p6_dsbish.png
+14:33:09.929 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-143308-705-p6_dsbish.png
+14:33:09.932 [INFO] [Scenario] Line 13: simstatus
+14:33:09.933 [INFO] [Scenario] Line 13: act=0 room=Boss combat=True overlay=null tokens=70 wins=0/0/1 failed=False pool='' hp=80/80 hub=False
+14:33:09.946 [INFO] [Scenario] Line 14: kill all
+14:33:09.969 [INFO] [Scenario] Line 14: Killed: [ARKNIGHTSSIMULATION-DSBISH,ARKNIGHTSSIMULATION-DSBASI,ARKNIGHTSSIMULATION-DSBASI]
+14:33:09.977 [INFO] [Scenario] Line 15: wait 5s
+14:33:14.982 [INFO] [Scenario] Line 16: fight ARKNIGHTSSIMULATION-SMEPHI_ENCOUNTER
+14:33:14.985 [INFO] [Scenario] Line 16: Jumped to encounter: 'ARKNIGHTSSIMULATION-SMEPHI_ENCOUNTER' (rng seed 15806846084100653360)
+14:33:15.833 [INFO] [Scenario] Line 17: wait combat-started
+14:33:18.659 [INFO] [Scenario] Line 18: wait 2s
+14:33:20.667 [INFO] [Scenario] Line 19: screenshot p6_smephi
+14:33:20.667 [INFO] [Scenario] Line 19: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-143320-667-p6_smephi.png
+14:33:21.853 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-143320-667-p6_smephi.png
+14:33:21.856 [INFO] [Scenario] Line 20: simstatus
+14:33:21.857 [INFO] [Scenario] Line 20: act=0 room=Boss combat=True overlay=null tokens=150 wins=0/0/2 failed=False pool='' hp=80/80 hub=False
+14:33:21.870 [INFO] [Scenario] Line 21: kill all
+14:33:21.877 [INFO] [Scenario] Line 21: Killed: [ARKNIGHTSSIMULATION-SMEPHI]
+14:33:21.887 [INFO] [Scenario] Line 22: wait 4s
+14:33:25.888 [INFO] [Scenario] Line 23: kill all
+14:33:25.911 [INFO] [Scenario] Line 23: Killed: [ARKNIGHTSSIMULATION-SMEPHI,ARKNIGHTSSIMULATION-RAGER,ARKNIGHTSSIMULATION-RAGETH]
+14:33:25.917 [INFO] [Scenario] Line 24: wait 5s
+14:33:30.920 [INFO] [Scenario] Line 25: simstatus
+14:33:30.921 [INFO] [Scenario] Line 25: act=0 room=Boss combat=False overlay=null tokens=241 wins=0/0/3 failed=False pool='' hp=80/80 hub=False
+14:33:30.936 [INFO] [Scenario] Scenario completed successfully: all_bosses
+14:33:30.937 [INFO] [Scenario] Quitting game with exit code 0

@@ -1,0 +1,6 @@
+18:51:06.014 [INFO] [Scenario] Starting scenario 'hub_ui' from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/hub_ui.txt
+18:51:06.025 [INFO] [Scenario] Parsed 15 statements from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/hub_ui.txt
+18:51:06.026 [INFO] [Scenario] FastMode=Normal
+18:51:06.027 [INFO] [Scenario] Starting run with seed=73
+18:53:06.334 [ERROR] [Scenario] Scenario failed: Starting the run did not complete within 120s.
+18:53:06.334 [INFO] [Scenario] Quitting game with exit code 2

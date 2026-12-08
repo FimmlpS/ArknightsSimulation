@@ -1,0 +1,46 @@
+16:58:38.132 [INFO] [Scenario] Starting scenario 'restock' from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/restock.txt
+16:58:38.143 [INFO] [Scenario] Parsed 22 statements from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/restock.txt
+16:58:38.143 [INFO] [Scenario] FastMode=Normal
+16:58:38.145 [INFO] [Scenario] Starting run with seed=35
+16:58:48.784 [INFO] [Scenario] Run started
+16:58:48.785 [INFO] [Scenario] Line 1: act 2
+16:58:48.787 [INFO] [Scenario] Line 1: Navigated to act '2'.
+16:58:50.888 [INFO] [Scenario] Line 2: simenter
+16:58:50.899 [INFO] [Scenario] Line 2: entering simulation hub
+16:58:52.018 [INFO] [Scenario] Line 3: wait 1s
+16:58:53.021 [INFO] [Scenario] Line 4: simtokens 500
+16:58:53.022 [INFO] [Scenario] Line 4: tokens=500
+16:58:53.084 [INFO] [Scenario] Line 5: simshop
+16:58:53.238 [INFO] [Scenario] Line 5: shop opened
+16:58:53.250 [INFO] [Scenario] Line 6: wait 1s
+16:58:54.250 [INFO] [Scenario] Line 7: simbuy card0
+16:58:54.275 [INFO] [Scenario] Line 7: bought card 0
+16:58:54.314 [INFO] [Scenario] Line 8: simbuy 0
+16:58:54.341 [INFO] [Scenario] Line 8: bought slot 0
+16:58:54.380 [INFO] [Scenario] Line 9: wait 1s
+16:58:55.383 [INFO] [Scenario] Line 10: screenshot restock_before
+16:58:55.385 [INFO] [Scenario] Line 10: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-165855-383-restock_before.png
+16:58:55.701 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-165855-383-restock_before.png
+16:58:55.706 [INFO] [Scenario] Line 11: simstatus
+16:58:55.706 [INFO] [Scenario] Line 11: act=1 room=Event combat=False overlay=null tokens=300 wins=0/0/0 failed=False pool='' hp=80/80 hub=True
+16:58:55.769 [INFO] [Scenario] Line 12: simboss
+16:58:55.775 [INFO] [Scenario] Line 12: boss battle started
+16:58:55.836 [INFO] [Scenario] Line 13: wait combat-started
+16:59:00.117 [INFO] [Scenario] Line 14: wait 2s
+16:59:02.149 [INFO] [Scenario] Line 15: simstatus
+16:59:02.149 [INFO] [Scenario] Line 15: act=1 room=Boss combat=True overlay=null tokens=300 wins=0/0/0 failed=False pool='ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER,ARKNIGHTSSIMULATION-WOOD_CRACK_ENCOUNTER' hp=80/80 hub=False
+16:59:02.212 [INFO] [Scenario] Line 16: kill all
+16:59:02.265 [INFO] [Scenario] Line 16: Killed: [ARKNIGHTSSIMULATION-WILL_OF_SAMI_MONSTER]
+16:59:02.279 [INFO] [Scenario] Line 17: wait 8s
+16:59:10.297 [INFO] [Scenario] Line 18: simstatus
+16:59:10.297 [INFO] [Scenario] Line 18: act=1 room=Event combat=False overlay=null tokens=370 wins=0/0/1 failed=False pool='ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER,ARKNIGHTSSIMULATION-WOOD_CRACK_ENCOUNTER' hp=80/80 hub=True
+16:59:10.361 [INFO] [Scenario] Line 19: simshop
+16:59:10.394 [INFO] [Scenario] Line 19: shop opened
+16:59:10.427 [INFO] [Scenario] Line 20: wait 1s
+16:59:11.430 [INFO] [Scenario] Line 21: screenshot restock_after
+16:59:11.431 [INFO] [Scenario] Line 21: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-165911-430-restock_after.png
+16:59:11.748 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-165911-430-restock_after.png
+16:59:11.752 [INFO] [Scenario] Line 22: simstatus
+16:59:11.752 [INFO] [Scenario] Line 22: act=1 room=Event combat=False overlay=null tokens=370 wins=0/0/1 failed=False pool='ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER,ARKNIGHTSSIMULATION-WOOD_CRACK_ENCOUNTER' hp=80/80 hub=True
+16:59:11.816 [INFO] [Scenario] Scenario completed successfully: restock
+16:59:11.816 [INFO] [Scenario] Quitting game with exit code 0

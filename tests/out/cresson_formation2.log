@@ -1,0 +1,6 @@
+18:02:25.670 [INFO] [Scenario] Starting scenario 'cresson_formation' from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/cresson_formation.txt
+18:02:25.682 [INFO] [Scenario] Parsed 20 statements from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/cresson_formation.txt
+18:02:25.682 [INFO] [Scenario] FastMode=Normal
+18:02:25.684 [INFO] [Scenario] Starting run with seed=62
+18:04:25.998 [ERROR] [Scenario] Scenario failed: Starting the run did not complete within 120s.
+18:04:25.999 [INFO] [Scenario] Quitting game with exit code 2

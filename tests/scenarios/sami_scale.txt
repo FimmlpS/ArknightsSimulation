@@ -1,0 +1,7 @@
+fight ARKNIGHTSSIMULATION-WILL_OF_SAMI_ENCOUNTER
+wait combat-started
+wait 3
+screenshot sami_scale
+simstatus
+kill all
+wait 5

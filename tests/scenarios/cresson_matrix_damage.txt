@@ -1,0 +1,11 @@
+fight ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER
+wait combat-started
+wait 2
+simplay ARKNIGHTSSIMULATION-ACTIVATE_MATRIX_CARD
+wait 1
+simplay STRIKE_IRONCLAD
+wait 1
+simplay STRIKE_IRONCLAD
+wait 1
+simstatus
+screenshot cresson_matrix_damage

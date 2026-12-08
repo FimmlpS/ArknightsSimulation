@@ -1,0 +1,37 @@
+17:01:24.463 [INFO] [Scenario] Starting scenario 'fail_shop' from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/fail_shop.txt
+17:01:24.474 [INFO] [Scenario] Parsed 21 statements from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/fail_shop.txt
+17:01:24.475 [INFO] [Scenario] FastMode=Normal
+17:01:24.477 [INFO] [Scenario] Starting run with seed=38
+17:01:29.968 [INFO] [Scenario] Run started
+17:01:29.969 [INFO] [Scenario] Line 1: act 2
+17:01:29.972 [INFO] [Scenario] Line 1: Navigated to act '2'.
+17:01:31.964 [INFO] [Scenario] Line 2: simenter
+17:01:31.976 [INFO] [Scenario] Line 2: entering simulation hub
+17:01:32.975 [INFO] [Scenario] Line 3: wait 1s
+17:01:33.977 [INFO] [Scenario] Line 4: simtokens 300
+17:01:33.978 [INFO] [Scenario] Line 4: tokens=300
+17:01:33.991 [INFO] [Scenario] Line 5: simshop
+17:01:34.141 [INFO] [Scenario] Line 5: shop opened
+17:01:34.154 [INFO] [Scenario] Line 6: wait 1s
+17:01:35.154 [INFO] [Scenario] Line 7: simbuy card0
+17:01:35.179 [INFO] [Scenario] Line 7: bought card 0
+17:01:35.187 [INFO] [Scenario] Line 8: simbuy 0
+17:01:35.214 [INFO] [Scenario] Line 8: bought slot 0
+17:01:35.224 [INFO] [Scenario] Line 9: wait 1s
+17:01:36.232 [INFO] [Scenario] Line 10: simdamage 60
+17:01:36.233 [INFO] [Scenario] Line 10: damaged 60
+17:01:36.246 [INFO] [Scenario] Line 11: simstatus
+17:01:36.247 [INFO] [Scenario] Line 11: act=1 room=Event combat=False overlay=null tokens=125 wins=0/0/0 failed=False pool='' hp=20/80 hub=True
+17:01:36.263 [INFO] [Scenario] Line 12: simboss
+17:01:36.268 [INFO] [Scenario] Line 12: boss battle started
+17:01:36.280 [INFO] [Scenario] Line 13: wait combat-started
+17:01:40.487 [INFO] [Scenario] Line 14: endturn
+17:01:40.527 [INFO] [Scenario] Line 15: wait 12s
+17:01:52.555 [INFO] [Scenario] Line 16: simstatus
+17:01:52.555 [INFO] [Scenario] Line 16: act=1 room=Boss combat=True overlay=null tokens=125 wins=0/0/0 failed=False pool='ARKNIGHTSSIMULATION-WOOD_CRACK_ENCOUNTER,ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER' hp=20/80 hub=False
+17:01:52.607 [INFO] [Scenario] Line 17: screenshot fail_shop_hub
+17:01:52.609 [INFO] [Scenario] Line 17: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-170152-607-fail_shop_hub.png
+17:01:53.627 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-170152-607-fail_shop_hub.png
+17:01:53.633 [INFO] [Scenario] Line 18: simshop
+17:01:53.635 [ERROR] [Scenario] Scenario failed: Line 18: 'simshop' failed: hub node not found
+17:01:53.636 [INFO] [Scenario] Quitting game with exit code 1

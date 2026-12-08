@@ -1,0 +1,8 @@
+[gd_resource type="SpineSkeletonDataResource" load_steps=3 format=3]
+
+[ext_resource type="SpineAtlasResource" path="res://ArknightsSimulation/images/char/wood_crack/front/enemy_2055_smlead.atlas" id="1_atlas"]
+[ext_resource type="SpineSkeletonFileResource" path="res://ArknightsSimulation/images/char/wood_crack/front/enemy_2055_smlead.skel" id="2_skel"]
+
+[resource]
+atlas_res = ExtResource("1_atlas")
+skeleton_file_res = ExtResource("2_skel")

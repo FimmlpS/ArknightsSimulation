@@ -1,0 +1,35 @@
+18:10:11.762 [INFO] [Scenario] Starting scenario 'death_fx' from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/death_fx.txt
+18:10:11.774 [INFO] [Scenario] Parsed 15 statements from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/death_fx.txt
+18:10:11.774 [INFO] [Scenario] FastMode=Normal
+18:10:11.776 [INFO] [Scenario] Starting run with seed=67
+18:10:17.177 [INFO] [Scenario] Run started
+18:10:17.178 [INFO] [Scenario] Line 1: act 2
+18:10:17.181 [INFO] [Scenario] Line 1: Navigated to act '2'.
+18:10:19.157 [INFO] [Scenario] Line 2: simenter
+18:10:19.167 [INFO] [Scenario] Line 2: entering simulation hub
+18:10:20.167 [INFO] [Scenario] Line 3: wait 1s
+18:10:21.168 [INFO] [Scenario] Line 4: simboss
+18:10:21.174 [INFO] [Scenario] Line 4: boss battle started
+18:10:21.183 [INFO] [Scenario] Line 5: wait combat-started
+18:10:25.361 [INFO] [Scenario] Line 6: damage 100 0
+18:10:25.381 [INFO] [Scenario] Line 6: Damaged: [PLAYER]
+18:10:25.654 [INFO] [Scenario] Line 7: wait 0.3s
+18:10:25.959 [INFO] [Scenario] Line 8: screenshot fail_fx_03
+18:10:25.962 [INFO] [Scenario] Line 8: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-181025-959-fail_fx_03.png
+18:10:26.126 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-181025-959-fail_fx_03.png
+18:10:26.129 [INFO] [Scenario] Line 9: wait 0.5s
+18:10:26.630 [INFO] [Scenario] Line 10: screenshot fail_fx_08
+18:10:26.630 [INFO] [Scenario] Line 10: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-181026-630-fail_fx_08.png
+18:10:26.786 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-181026-630-fail_fx_08.png
+18:10:26.795 [INFO] [Scenario] Line 11: wait 0.7s
+18:10:27.498 [INFO] [Scenario] Line 12: screenshot fail_fx_15
+18:10:27.498 [INFO] [Scenario] Line 12: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-181027-498-fail_fx_15.png
+18:10:27.940 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-181027-498-fail_fx_15.png
+18:10:27.944 [INFO] [Scenario] Line 13: wait 1.5s
+18:10:29.451 [INFO] [Scenario] Line 14: screenshot fail_hub_dialog
+18:10:29.451 [INFO] [Scenario] Line 14: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-181029-451-fail_hub_dialog.png
+18:10:29.995 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-181029-451-fail_hub_dialog.png
+18:10:29.999 [INFO] [Scenario] Line 15: simstatus
+18:10:29.999 [INFO] [Scenario] Line 15: act=1 room=Event combat=False overlay=null tokens=0 wins=0/0/0 failed=True pool='ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER,ARKNIGHTSSIMULATION-WOOD_CRACK_ENCOUNTER' hp=80/80 hub=True
+18:10:30.012 [INFO] [Scenario] Scenario completed successfully: death_fx
+18:10:30.013 [INFO] [Scenario] Quitting game with exit code 0

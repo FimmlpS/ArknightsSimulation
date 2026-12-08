@@ -1,0 +1,16 @@
+act 2
+simenter
+wait 1
+simboss
+wait combat-started
+wait 2
+kill all
+wait 0.5
+screenshot victory_fx_05
+wait 0.5
+screenshot victory_fx_10
+wait 0.6
+screenshot victory_fx_16
+wait 1
+screenshot victory_fx_26
+simstatus

@@ -1,0 +1,31 @@
+17:00:35.097 [INFO] [Scenario] Starting scenario 'fail_shop' from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/fail_shop.txt
+17:00:35.108 [INFO] [Scenario] Parsed 22 statements from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/fail_shop.txt
+17:00:35.109 [INFO] [Scenario] FastMode=Normal
+17:00:35.111 [INFO] [Scenario] Starting run with seed=37
+17:00:45.821 [INFO] [Scenario] Run started
+17:00:45.823 [INFO] [Scenario] Line 1: act 2
+17:00:45.825 [INFO] [Scenario] Line 1: Navigated to act '2'.
+17:00:47.967 [INFO] [Scenario] Line 2: simenter
+17:00:47.978 [INFO] [Scenario] Line 2: entering simulation hub
+17:00:49.122 [INFO] [Scenario] Line 3: wait 1s
+17:00:50.124 [INFO] [Scenario] Line 4: simtokens 300
+17:00:50.125 [INFO] [Scenario] Line 4: tokens=300
+17:00:50.188 [INFO] [Scenario] Line 5: simshop
+17:00:50.338 [INFO] [Scenario] Line 5: shop opened
+17:00:50.350 [INFO] [Scenario] Line 6: wait 1s
+17:00:51.350 [INFO] [Scenario] Line 7: simbuy card0
+17:00:51.376 [INFO] [Scenario] Line 7: bought card 0
+17:00:51.414 [INFO] [Scenario] Line 8: simbuy 0
+17:00:51.439 [INFO] [Scenario] Line 8: bought slot 0
+17:00:51.480 [INFO] [Scenario] Line 9: wait 1s
+17:00:52.483 [INFO] [Scenario] Line 10: simdamage 60
+17:00:52.485 [INFO] [Scenario] Line 10: damaged 60
+17:00:52.547 [INFO] [Scenario] Line 11: simstatus
+17:00:52.548 [INFO] [Scenario] Line 11: act=1 room=Event combat=False overlay=null tokens=50 wins=0/0/0 failed=False pool='' hp=20/80 hub=True
+17:00:52.614 [INFO] [Scenario] Line 12: simboss
+17:00:52.619 [INFO] [Scenario] Line 12: boss battle started
+17:00:52.681 [INFO] [Scenario] Line 13: wait combat-started
+17:00:57.710 [INFO] [Scenario] Line 14: endturn
+17:00:57.774 [INFO] [Scenario] Line 15: wait turn-started
+17:00:59.490 [ERROR] [Scenario] Scenario failed: Line 15: combat ended before 'turn-started' came true.
+17:00:59.490 [INFO] [Scenario] Quitting game with exit code 1

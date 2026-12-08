@@ -1,0 +1,14 @@
+[remap]
+
+importer="spine.skel"
+type="SpineSkeletonFileResource"
+uid="uid://b8gpwk1kpynhq"
+path="res://.godot/imported/enemy_2056_smedzi.skel-429069a1a3b1a9da5d8829f463c9a18b.spskel"
+
+[deps]
+
+source_file="res://ArknightsSimulation/images/char/cresson/front/enemy_2056_smedzi.skel"
+dest_files=["res://.godot/imported/enemy_2056_smedzi.skel-429069a1a3b1a9da5d8829f463c9a18b.spskel"]
+
+[params]
+

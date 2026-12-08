@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://bmvdaod0ais56"
+path="res://.godot/imported/enemy_1063_rageth_2.atlas-d4d8bc6dd37e0aa42f1d8cf782c81cec.spatlas"
+
+[deps]
+
+source_file="res://ArknightsSimulation/images/char/rageth/front/enemy_1063_rageth_2.atlas"
+dest_files=["res://.godot/imported/enemy_1063_rageth_2.atlas-d4d8bc6dd37e0aa42f1d8cf782c81cec.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"

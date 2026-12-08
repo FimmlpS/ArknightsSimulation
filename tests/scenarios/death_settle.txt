@@ -1,0 +1,19 @@
+act 2
+simenter
+wait 1
+simtokens 300
+simshop
+wait 1
+simbuy card0
+simbuy 0
+simboss
+wait combat-started
+simstatus
+damage 100 0
+wait 8
+simstatus
+screenshot death_hub
+simshop
+wait 1
+screenshot death_shop
+simstatus

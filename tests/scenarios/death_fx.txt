@@ -1,0 +1,15 @@
+act 2
+simenter
+wait 1
+simboss
+wait combat-started
+damage 100 0
+wait 0.3
+screenshot fail_fx_03
+wait 0.5
+screenshot fail_fx_08
+wait 0.7
+screenshot fail_fx_15
+wait 1.5
+screenshot fail_hub_dialog
+simstatus

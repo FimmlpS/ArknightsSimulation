@@ -1,0 +1,22 @@
+14:40:54.280 [INFO] [Scenario] Starting scenario 'matrix_play' from D:\SlayTheSpireMod2\ArknightsSimulation\tests\scenarios\matrix_play.txt
+14:40:54.296 [INFO] [Scenario] Parsed 9 statements from D:\SlayTheSpireMod2\ArknightsSimulation\tests\scenarios\matrix_play.txt
+14:40:54.296 [INFO] [Scenario] FastMode=Normal
+14:40:54.298 [INFO] [Scenario] Starting run with seed=1
+14:40:59.550 [INFO] [Scenario] Run started
+14:40:59.551 [INFO] [Scenario] Line 1: fight ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER
+14:40:59.572 [INFO] [Scenario] Line 1: Jumped to encounter: 'ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER' (rng seed 7958363785483929469)
+14:41:00.489 [INFO] [Scenario] Line 2: wait combat-started
+14:41:03.885 [INFO] [Scenario] Line 3: wait 3s
+14:41:06.886 [INFO] [Scenario] Line 4: simplay ARKNIGHTSSIMULATION-ACTIVATE_MATRIX_CARD
+14:41:06.894 [INFO] [Scenario] Line 4: play queued
+14:41:08.174 [INFO] [Scenario] Line 5: wait 2s
+14:41:10.178 [INFO] [Scenario] Line 6: screenshot p9_matrix_played
+14:41:10.180 [INFO] [Scenario] Line 6: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-144110-178-p9_matrix_played.png
+14:41:10.662 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-144110-178-p9_matrix_played.png
+14:41:10.665 [INFO] [Scenario] Line 7: simstatus
+14:41:10.666 [INFO] [Scenario] Line 7: act=0 room=Boss combat=True overlay=null tokens=0 wins=0/0/0 failed=False pool='' hp=80/80 hub=False
+14:41:10.679 [INFO] [Scenario] Line 8: kill all
+14:41:10.724 [INFO] [Scenario] Line 8: Killed: [ARKNIGHTSSIMULATION-CRESSON,ARKNIGHTSSIMULATION-CRESSON_NURSERY]
+14:41:10.734 [INFO] [Scenario] Line 9: wait 5s
+14:41:15.741 [INFO] [Scenario] Scenario completed successfully: matrix_play
+14:41:15.742 [INFO] [Scenario] Quitting game with exit code 0

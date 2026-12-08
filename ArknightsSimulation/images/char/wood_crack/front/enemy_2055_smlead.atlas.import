@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://yrklbm7evlrs"
+path="res://.godot/imported/enemy_2055_smlead.atlas-c18c3f72253d0784c58db1eea0a934a4.spatlas"
+
+[deps]
+
+source_file="res://ArknightsSimulation/images/char/wood_crack/front/enemy_2055_smlead.atlas"
+dest_files=["res://.godot/imported/enemy_2055_smlead.atlas-c18c3f72253d0784c58db1eea0a934a4.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"

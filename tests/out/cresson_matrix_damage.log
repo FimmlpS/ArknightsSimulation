@@ -1,0 +1,25 @@
+18:07:07.361 [INFO] [Scenario] Starting scenario 'cresson_matrix_damage' from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/cresson_matrix_damage.txt
+18:07:07.373 [INFO] [Scenario] Parsed 11 statements from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/cresson_matrix_damage.txt
+18:07:07.373 [INFO] [Scenario] FastMode=Normal
+18:07:07.375 [INFO] [Scenario] Starting run with seed=64
+18:07:12.945 [INFO] [Scenario] Run started
+18:07:12.947 [INFO] [Scenario] Line 1: fight ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER
+18:07:12.968 [INFO] [Scenario] Line 1: Jumped to encounter: 'ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER' (rng seed 8157399130997053196)
+18:07:13.913 [INFO] [Scenario] Line 2: wait combat-started
+18:07:17.358 [INFO] [Scenario] Line 3: wait 2s
+18:07:19.365 [INFO] [Scenario] Line 4: simplay ARKNIGHTSSIMULATION-ACTIVATE_MATRIX_CARD
+18:07:19.372 [INFO] [Scenario] Line 4: play queued
+18:07:20.293 [INFO] [Scenario] Line 5: wait 1s
+18:07:21.298 [INFO] [Scenario] Line 6: simplay STRIKE_IRONCLAD
+18:07:21.301 [INFO] [Scenario] Line 6: play queued
+18:07:22.285 [INFO] [Scenario] Line 7: wait 1s
+18:07:23.286 [INFO] [Scenario] Line 8: simplay STRIKE_IRONCLAD
+18:07:23.288 [INFO] [Scenario] Line 8: play queued
+18:07:24.679 [INFO] [Scenario] Line 9: wait 1s
+18:07:25.691 [INFO] [Scenario] Line 10: simstatus
+18:07:25.692 [INFO] [Scenario] Line 10: act=0 room=Boss combat=True overlay=null tokens=0 wins=0/0/0 failed=False pool='' hp=80/80 hub=False
+18:07:25.695 [INFO] [Scenario] Line 11: screenshot cresson_matrix_damage
+18:07:25.697 [INFO] [Scenario] Line 11: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-180725-695-cresson_matrix_damage.png
+18:07:26.707 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-180725-695-cresson_matrix_damage.png
+18:07:26.711 [INFO] [Scenario] Scenario completed successfully: cresson_matrix_damage
+18:07:26.712 [INFO] [Scenario] Quitting game with exit code 0

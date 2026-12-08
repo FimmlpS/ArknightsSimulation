@@ -1,0 +1,29 @@
+06:30:36.266 [INFO] [Scenario] Starting scenario 'hub_smoke' from D:\SlayTheSpireMod2\ArknightsSimulation\tests\scenarios\hub_smoke.txt
+06:30:36.276 [INFO] [Scenario] Parsed 13 statements from D:\SlayTheSpireMod2\ArknightsSimulation\tests\scenarios\hub_smoke.txt
+06:30:36.277 [INFO] [Scenario] FastMode=Normal
+06:30:36.278 [INFO] [Scenario] Starting run with seed=1
+06:30:41.514 [INFO] [Scenario] Run started
+06:30:41.516 [INFO] [Scenario] Line 2: act 2
+06:30:41.519 [INFO] [Scenario] Line 2: Navigated to act '2'.
+06:30:43.503 [INFO] [Scenario] Line 3: room boss
+06:30:43.515 [INFO] [Scenario] Line 3: Jumped to room: 'Boss'
+06:30:44.418 [INFO] [Scenario] Line 4: wait combat-started
+06:30:46.727 [INFO] [Scenario] Line 5: damage 20 0
+06:30:46.742 [INFO] [Scenario] Line 5: Damaged: [PLAYER]
+06:30:46.942 [INFO] [Scenario] Line 6: kill all
+06:30:46.982 [INFO] [Scenario] Line 6: Killed: [KNOWLEDGE_DEMON]
+06:30:46.993 [INFO] [Scenario] Line 7: wait 10s
+06:30:57.001 [INFO] [Scenario] Line 8: simstatus
+06:30:57.002 [INFO] [Scenario] Line 8: act=1 room=Boss combat=False overlay=NRewardsScreen tokens=0 wins=0/0/0 failed=False pool='' hp=66/80 rewardsEntry=True enabled=True hub=False
+06:30:57.016 [INFO] [Scenario] Line 9: simclick
+06:30:57.024 [INFO] [Scenario] Line 9: clicked enter-simulation button
+06:30:57.033 [INFO] [Scenario] Line 10: wait 10s
+06:31:07.034 [INFO] [Scenario] Line 11: simstatus
+06:31:07.035 [INFO] [Scenario] Line 11: act=1 room=Event combat=False overlay=null tokens=0 wins=0/0/0 failed=False pool='' hp=80/80 hub=True
+06:31:07.050 [INFO] [Scenario] Line 12: simleave
+06:31:07.054 [INFO] [Scenario] Line 12: leaving simulation hub
+06:31:07.067 [INFO] [Scenario] Line 13: wait 10s
+06:31:17.073 [INFO] [Scenario] Line 14: simstatus
+06:31:17.073 [INFO] [Scenario] Line 14: act=2 room=Map combat=False overlay=null tokens=0 wins=0/0/0 failed=False pool='' hp=66/80 hub=False
+06:31:17.089 [INFO] [Scenario] Scenario completed successfully: hub_smoke
+06:31:17.089 [INFO] [Scenario] Quitting game with exit code 0

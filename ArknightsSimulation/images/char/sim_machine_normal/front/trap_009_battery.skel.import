@@ -1,0 +1,14 @@
+[remap]
+
+importer="spine.skel"
+type="SpineSkeletonFileResource"
+uid="uid://widv5mxq50m"
+path="res://.godot/imported/trap_009_battery.skel-4aecb17985bf9373cb1c5da5ef37f4b9.spskel"
+
+[deps]
+
+source_file="res://ArknightsSimulation/images/char/sim_machine_normal/front/trap_009_battery.skel"
+dest_files=["res://.godot/imported/trap_009_battery.skel-4aecb17985bf9373cb1c5da5ef37f4b9.spskel"]
+
+[params]
+

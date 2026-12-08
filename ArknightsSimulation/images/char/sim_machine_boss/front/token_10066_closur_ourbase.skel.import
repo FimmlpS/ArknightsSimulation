@@ -1,0 +1,14 @@
+[remap]
+
+importer="spine.skel"
+type="SpineSkeletonFileResource"
+uid="uid://cue53dgmy5kxi"
+path="res://.godot/imported/token_10066_closur_ourbase.skel-2ca88e4f5c64114ff4640e75ee8e46de.spskel"
+
+[deps]
+
+source_file="res://ArknightsSimulation/images/char/sim_machine_boss/front/token_10066_closur_ourbase.skel"
+dest_files=["res://.godot/imported/token_10066_closur_ourbase.skel-2ca88e4f5c64114ff4640e75ee8e46de.spskel"]
+
+[params]
+

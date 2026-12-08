@@ -1,0 +1,7 @@
+fight ARKNIGHTSSIMULATION-WILL_OF_SAMI_ENCOUNTER
+wait combat-started
+wait 2
+screenshot p7_combat_bg
+simstatus
+kill all
+wait 5

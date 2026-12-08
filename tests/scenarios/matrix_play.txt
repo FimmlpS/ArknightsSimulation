@@ -1,0 +1,9 @@
+fight ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER
+wait combat-started
+wait 3
+simplay ARKNIGHTSSIMULATION-ACTIVATE_MATRIX_CARD
+wait 2
+screenshot p9_matrix_played
+simstatus
+kill all
+wait 5

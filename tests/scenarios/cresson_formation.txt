@@ -1,0 +1,20 @@
+fight ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER
+wait combat-started
+godmode
+wait 1
+screenshot cresson_form_0
+endturn
+wait turn-started
+endturn
+wait turn-started
+screenshot cresson_form_2
+endturn
+wait turn-started
+screenshot cresson_form_3
+endturn
+wait turn-started
+screenshot cresson_form_4
+endturn
+wait turn-started
+screenshot cresson_form_5
+simstatus

@@ -1,0 +1,12 @@
+act 2
+simenter
+wait 2
+simmouse 330 550
+wait 1
+screenshot p2_hover_closure
+simclickxy 330 550
+wait 1
+screenshot p2_shop
+simmouse 1470 690
+wait 1
+screenshot p2_hover_boss

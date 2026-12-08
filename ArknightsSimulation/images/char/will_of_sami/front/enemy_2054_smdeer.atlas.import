@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://jq1drveqa4pn"
+path="res://.godot/imported/enemy_2054_smdeer.atlas-28d4cf2aee03e8eefd66e9d9b02aa787.spatlas"
+
+[deps]
+
+source_file="res://ArknightsSimulation/images/char/will_of_sami/front/enemy_2054_smdeer.atlas"
+dest_files=["res://.godot/imported/enemy_2054_smdeer.atlas-28d4cf2aee03e8eefd66e9d9b02aa787.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"

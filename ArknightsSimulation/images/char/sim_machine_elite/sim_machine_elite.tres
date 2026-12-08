@@ -1,0 +1,8 @@
+[gd_resource type="SpineSkeletonDataResource" load_steps=3 format=3]
+
+[ext_resource type="SpineAtlasResource" path="res://ArknightsSimulation/images/char/sim_machine_elite/front/trap_096_gflag.atlas" id="1_atlas"]
+[ext_resource type="SpineSkeletonFileResource" path="res://ArknightsSimulation/images/char/sim_machine_elite/front/trap_096_gflag.skel" id="2_skel"]
+
+[resource]
+atlas_res = ExtResource("1_atlas")
+skeleton_file_res = ExtResource("2_skel")

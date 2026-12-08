@@ -1,0 +1,10 @@
+05:24:46.828 [INFO] [Scenario] Starting scenario 'start_only' from D:\SlayTheSpireMod2\ArknightsSimulation\tests\scenarios\start_only.txt
+05:24:46.838 [INFO] [Scenario] Parsed 2 statements from D:\SlayTheSpireMod2\ArknightsSimulation\tests\scenarios\start_only.txt
+05:24:46.839 [INFO] [Scenario] FastMode=Normal
+05:24:46.840 [INFO] [Scenario] Starting run with seed=1
+05:24:52.353 [INFO] [Scenario] Run started
+05:24:52.355 [INFO] [Scenario] Line 1: wait 1s
+05:24:53.360 [INFO] [Scenario] Line 2: simstatus
+05:24:53.362 [INFO] [Scenario] Line 2: act=0 room=Event tokens=0 wins=0/0/0 failed=False pool='' hp=80/80 hub=False
+05:24:53.376 [INFO] [Scenario] Scenario completed successfully: start_only
+05:24:53.376 [INFO] [Scenario] Quitting game with exit code 0

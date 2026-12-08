@@ -1,0 +1,15 @@
+act 2
+simenter
+wait 1
+simtokens 500
+simshop
+wait 1
+screenshot p3_cards
+simstatus
+simmouse 454 570
+wait 2
+screenshot p3_card_tip
+simbuy card0
+wait 1
+screenshot p3_card_bought
+simstatus

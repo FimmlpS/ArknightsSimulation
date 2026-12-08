@@ -1,0 +1,14 @@
+[remap]
+
+importer="spine.skel"
+type="SpineSkeletonFileResource"
+uid="uid://b2ukmyw4n82a4"
+path="res://.godot/imported/enemy_1433_dsbasi_2.skel-d8e8bc3538faf68b5521bb99baada108.spskel"
+
+[deps]
+
+source_file="res://ArknightsSimulation/images/char/dsbasi/front/enemy_1433_dsbasi_2.skel"
+dest_files=["res://.godot/imported/enemy_1433_dsbasi_2.skel-d8e8bc3538faf68b5521bb99baada108.spskel"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="spine.skel"
+type="SpineSkeletonFileResource"
+uid="uid://dy3vxhxajkqb6"
+path="res://.godot/imported/enemy_2054_smdeer.skel-c03d8936998d8b05c7b871983751a6c0.spskel"
+
+[deps]
+
+source_file="res://ArknightsSimulation/images/char/will_of_sami/front/enemy_2054_smdeer.skel"
+dest_files=["res://.godot/imported/enemy_2054_smdeer.skel-c03d8936998d8b05c7b871983751a6c0.spskel"]
+
+[params]
+

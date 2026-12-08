@@ -1,0 +1,9 @@
+act 2
+simenter
+wait 2
+simhover closure
+wait 1
+screenshot p2_hover_closure_dbg
+simshop
+wait 1
+screenshot p2_shop_dbg

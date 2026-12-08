@@ -1,0 +1,15 @@
+# P2: let Will of Sami take two turns to validate moves/coldness
+act 2
+simenter
+wait 1
+simboss
+wait combat-started
+endturn
+wait turn-started
+endturn
+wait turn-started
+screenshot p2_boss_turn
+simstatus
+kill all
+wait 6
+simstatus

@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://du7qaqpuit7kd"
+path="res://.godot/imported/enemy_1514_smephi.atlas-75d496c49696d22c3e478f8ad4e4cbe6.spatlas"
+
+[deps]
+
+source_file="res://ArknightsSimulation/images/char/smephi/front/enemy_1514_smephi.atlas"
+dest_files=["res://.godot/imported/enemy_1514_smephi.atlas-75d496c49696d22c3e478f8ad4e4cbe6.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"

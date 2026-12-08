@@ -1,0 +1,37 @@
+16:30:00.694 [INFO] [Scenario] Starting scenario 'leave_act3_real' from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/leave_act3_real.txt
+16:30:00.706 [INFO] [Scenario] Parsed 16 statements from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/leave_act3_real.txt
+16:30:00.707 [INFO] [Scenario] FastMode=Normal
+16:30:00.708 [INFO] [Scenario] Starting run with seed=24
+16:30:06.388 [INFO] [Scenario] Run started
+16:30:06.390 [INFO] [Scenario] Line 1: act 2
+16:30:06.392 [INFO] [Scenario] Line 1: Navigated to act '2'.
+16:30:08.460 [INFO] [Scenario] Line 2: room boss
+16:30:08.472 [INFO] [Scenario] Line 2: Jumped to room: 'Boss'
+16:30:09.406 [INFO] [Scenario] Line 3: wait combat-started
+16:30:11.716 [INFO] [Scenario] Line 4: kill all
+16:30:11.775 [INFO] [Scenario] Line 4: Killed: [KNOWLEDGE_DEMON]
+16:30:11.784 [INFO] [Scenario] Line 5: wait 10s
+16:30:21.788 [INFO] [Scenario] Line 6: simclick
+16:30:21.796 [INFO] [Scenario] Line 6: clicked enter-simulation button
+16:30:21.803 [INFO] [Scenario] Line 7: wait 4s
+16:30:25.805 [INFO] [Scenario] Line 8: screenshot real_hub_before_leave
+16:30:25.807 [INFO] [Scenario] Line 8: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-163025-805-real_hub_before_leave.png
+16:30:26.338 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-163025-805-real_hub_before_leave.png
+16:30:26.341 [INFO] [Scenario] Line 9: simleave
+16:30:26.345 [INFO] [Scenario] Line 9: leaving simulation hub
+16:30:26.355 [INFO] [Scenario] Line 10: wait 1s
+16:30:27.361 [INFO] [Scenario] Line 11: screenshot real_leave_10
+16:30:27.361 [INFO] [Scenario] Line 11: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-163027-361-real_leave_10.png
+16:30:27.677 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-163027-361-real_leave_10.png
+16:30:27.679 [INFO] [Scenario] Line 12: wait 1s
+16:30:28.679 [INFO] [Scenario] Line 13: screenshot real_leave_20
+16:30:28.680 [INFO] [Scenario] Line 13: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-163028-680-real_leave_20.png
+16:30:28.988 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-163028-680-real_leave_20.png
+16:30:28.990 [INFO] [Scenario] Line 14: wait 2s
+16:30:30.998 [INFO] [Scenario] Line 15: screenshot real_leave_40
+16:30:30.998 [INFO] [Scenario] Line 15: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-163030-998-real_leave_40.png
+16:30:31.302 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-163030-998-real_leave_40.png
+16:30:31.304 [INFO] [Scenario] Line 16: simstatus
+16:30:31.304 [INFO] [Scenario] Line 16: act=2 room=Map combat=False overlay=null tokens=0 wins=0/0/0 failed=False pool='' hp=80/80 hub=False
+16:30:31.319 [INFO] [Scenario] Scenario completed successfully: leave_act3_real
+16:30:31.319 [INFO] [Scenario] Quitting game with exit code 0

@@ -1,0 +1,27 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://Scripts/UI/SimulationCombatBackground.cs" id="1_bg"]
+[ext_resource type="Texture2D" path="res://ArknightsSimulation/images/backgrounds/simulation_combat.png" id="2_tex"]
+
+[node name="SimulationCombatBackground" type="Control"]
+layout_mode = 3
+offset_right = 1920.0
+offset_bottom = 1080.0
+script = ExtResource("1_bg")
+
+[node name="Bg" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+mouse_filter = 2
+texture = ExtResource("2_tex")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="FloorShade" type="ColorRect" parent="."]
+layout_mode = 0
+offset_top = 840.0
+offset_right = 1920.0
+offset_bottom = 1080.0
+mouse_filter = 2
+color = Color(0, 0, 0, 0.28)

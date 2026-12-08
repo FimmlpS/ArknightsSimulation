@@ -1,0 +1,14 @@
+[remap]
+
+importer="spine.skel"
+type="SpineSkeletonFileResource"
+uid="uid://biubna0nynf6i"
+path="res://.godot/imported/enemy_1063_rageth_2.skel-d53892ccf110156b33649ebd9932f34c.spskel"
+
+[deps]
+
+source_file="res://ArknightsSimulation/images/char/rageth/front/enemy_1063_rageth_2.skel"
+dest_files=["res://.godot/imported/enemy_1063_rageth_2.skel-d53892ccf110156b33649ebd9932f34c.spskel"]
+
+[params]
+

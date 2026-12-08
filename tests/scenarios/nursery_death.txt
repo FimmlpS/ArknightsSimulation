@@ -1,0 +1,17 @@
+fight ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER
+wait combat-started
+godmode
+endturn
+wait turn-started
+endturn
+wait turn-started
+endturn
+wait turn-started
+kill 1
+wait 0.2
+screenshot nursery_death_02
+wait 0.5
+screenshot nursery_death_07
+wait 1
+screenshot nursery_death_17
+simstatus

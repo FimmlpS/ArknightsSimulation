@@ -1,0 +1,28 @@
+05:56:03.110 [INFO] [Scenario] Starting scenario 'failure' from D:\SlayTheSpireMod2\ArknightsSimulation\tests\scenarios\failure.txt
+05:56:03.120 [INFO] [Scenario] Parsed 13 statements from D:\SlayTheSpireMod2\ArknightsSimulation\tests\scenarios\failure.txt
+05:56:03.121 [INFO] [Scenario] FastMode=Normal
+05:56:03.122 [INFO] [Scenario] Starting run with seed=1
+05:56:08.412 [INFO] [Scenario] Run started
+05:56:08.414 [INFO] [Scenario] Line 2: act 2
+05:56:08.416 [INFO] [Scenario] Line 2: Navigated to act '2'.
+05:56:10.389 [INFO] [Scenario] Line 3: simenter
+05:56:10.392 [INFO] [Scenario] Line 3: entering simulation hub
+05:56:12.329 [INFO] [Scenario] Line 4: wait 1s
+05:56:13.330 [INFO] [Scenario] Line 5: simdamage 60
+05:56:13.331 [INFO] [Scenario] Line 5: damaged 60
+05:56:13.345 [INFO] [Scenario] Line 6: simstatus
+05:56:13.346 [INFO] [Scenario] Line 6: act=1 room=Event combat=False overlay=null tokens=0 wins=0/0/0 failed=False pool='' hp=20/80 hub=True
+05:56:13.362 [INFO] [Scenario] Line 7: simboss
+05:56:13.364 [INFO] [Scenario] Line 7: boss battle started
+05:56:13.379 [INFO] [Scenario] Line 8: wait combat-started
+05:56:18.135 [INFO] [Scenario] Line 9: endturn
+05:56:18.164 [INFO] [Scenario] Line 10: wait turn-started
+05:56:22.377 [INFO] [Scenario] Line 11: endturn
+05:56:22.392 [INFO] [Scenario] Line 12: wait 10s
+05:56:32.396 [INFO] [Scenario] Line 13: screenshot p2_failure
+05:56:32.398 [INFO] [Scenario] Line 13: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-055632-396-p2_failure.png
+05:56:32.817 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-055632-396-p2_failure.png
+05:56:32.821 [INFO] [Scenario] Line 14: simstatus
+05:56:32.821 [INFO] [Scenario] Line 14: act=1 room=Event combat=False overlay=null tokens=0 wins=0/0/0 failed=True pool='WILL_OF_SAMI' hp=80/80 hub=True
+05:56:32.835 [INFO] [Scenario] Scenario completed successfully: failure
+05:56:32.835 [INFO] [Scenario] Quitting game with exit code 0

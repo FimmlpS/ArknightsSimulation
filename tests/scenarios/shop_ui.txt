@@ -1,0 +1,10 @@
+act 2
+simenter
+wait 1
+simtokens 300
+simshop
+wait 1
+simmouse 454 384
+wait 2
+screenshot p3_shop_tip
+simstatus

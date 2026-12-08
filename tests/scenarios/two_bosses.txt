@@ -1,0 +1,18 @@
+# P4: act2 boss pool (2 bosses), random order, tokens accumulate
+act 2
+simenter
+wait 1
+simstatus
+simboss
+wait combat-started
+wait 2
+screenshot p4_boss1
+simstatus
+kill all
+wait 8
+simstatus
+simboss
+wait combat-started
+wait 2
+screenshot p4_boss2
+simstatus

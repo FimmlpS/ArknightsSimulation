@@ -1,0 +1,16 @@
+act 2
+simenter
+wait 2
+screenshot leave_a2_hub
+simleave
+wait 0.5
+screenshot leave_a3_05
+wait 0.5
+screenshot leave_a3_10
+wait 0.5
+screenshot leave_a3_15
+wait 1
+screenshot leave_a3_25
+wait 2
+screenshot leave_a3_45
+simstatus

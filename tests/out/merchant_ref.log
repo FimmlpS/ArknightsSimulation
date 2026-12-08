@@ -1,0 +1,16 @@
+16:14:57.434 [INFO] [Scenario] Starting scenario 'merchant_ref' from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/merchant_ref.txt
+16:14:57.446 [INFO] [Scenario] Parsed 5 statements from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/merchant_ref.txt
+16:14:57.446 [INFO] [Scenario] FastMode=Normal
+16:14:57.448 [INFO] [Scenario] Starting run with seed=7
+16:15:08.286 [INFO] [Scenario] Run started
+16:15:08.288 [INFO] [Scenario] Line 1: act 2
+16:15:08.290 [INFO] [Scenario] Line 1: Navigated to act '2'.
+16:15:10.412 [INFO] [Scenario] Line 2: room shop
+16:15:10.428 [INFO] [Scenario] Line 2: Jumped to room: 'Shop'
+16:15:11.419 [INFO] [Scenario] Line 3: wait 8s
+16:15:19.420 [INFO] [Scenario] Line 4: screenshot merchant_ref
+16:15:19.422 [INFO] [Scenario] Line 4: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-161519-420-merchant_ref.png
+16:15:20.554 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-161519-420-merchant_ref.png
+16:15:20.560 [INFO] [Scenario] Line 5: wait 2s
+16:15:22.574 [INFO] [Scenario] Scenario completed successfully: merchant_ref
+16:15:22.574 [INFO] [Scenario] Quitting game with exit code 0

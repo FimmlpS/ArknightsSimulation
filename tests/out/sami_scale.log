@@ -1,0 +1,19 @@
+17:20:46.520 [INFO] [Scenario] Starting scenario 'sami_scale' from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/sami_scale.txt
+17:20:46.530 [INFO] [Scenario] Parsed 7 statements from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/sami_scale.txt
+17:20:46.531 [INFO] [Scenario] FastMode=Normal
+17:20:46.533 [INFO] [Scenario] Starting run with seed=52
+17:20:51.892 [INFO] [Scenario] Run started
+17:20:51.893 [INFO] [Scenario] Line 1: fight ARKNIGHTSSIMULATION-WILL_OF_SAMI_ENCOUNTER
+17:20:51.915 [INFO] [Scenario] Line 1: Jumped to encounter: 'ARKNIGHTSSIMULATION-WILL_OF_SAMI_ENCOUNTER' (rng seed 16750298470314682688)
+17:20:52.808 [INFO] [Scenario] Line 2: wait combat-started
+17:20:55.656 [INFO] [Scenario] Line 3: wait 3s
+17:20:58.663 [INFO] [Scenario] Line 4: screenshot sami_scale
+17:20:58.665 [INFO] [Scenario] Line 4: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-172058-663-sami_scale.png
+17:20:59.615 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-172058-663-sami_scale.png
+17:20:59.619 [INFO] [Scenario] Line 5: simstatus
+17:20:59.620 [INFO] [Scenario] Line 5: act=0 room=Boss combat=True overlay=null tokens=0 wins=0/0/0 failed=False pool='' hp=80/80 hub=False
+17:20:59.633 [INFO] [Scenario] Line 6: kill all
+17:20:59.701 [INFO] [Scenario] Line 6: Killed: [ARKNIGHTSSIMULATION-WILL_OF_SAMI_MONSTER]
+17:20:59.717 [INFO] [Scenario] Line 7: wait 5s
+17:21:04.721 [INFO] [Scenario] Scenario completed successfully: sami_scale
+17:21:04.721 [INFO] [Scenario] Quitting game with exit code 0

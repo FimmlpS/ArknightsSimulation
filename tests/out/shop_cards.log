@@ -1,0 +1,36 @@
+16:36:11.454 [INFO] [Scenario] Starting scenario 'shop_cards' from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/shop_cards.txt
+16:36:11.468 [INFO] [Scenario] Parsed 15 statements from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/shop_cards.txt
+16:36:11.468 [INFO] [Scenario] FastMode=Normal
+16:36:11.470 [INFO] [Scenario] Starting run with seed=12
+16:36:22.177 [INFO] [Scenario] Run started
+16:36:22.178 [INFO] [Scenario] Line 1: act 2
+16:36:22.181 [INFO] [Scenario] Line 1: Navigated to act '2'.
+16:36:24.289 [INFO] [Scenario] Line 2: simenter
+16:36:24.299 [INFO] [Scenario] Line 2: entering simulation hub
+16:36:25.407 [INFO] [Scenario] Line 3: wait 1s
+16:36:26.409 [INFO] [Scenario] Line 4: simtokens 500
+16:36:26.410 [INFO] [Scenario] Line 4: tokens=500
+16:36:26.473 [INFO] [Scenario] Line 5: simshop
+16:36:26.616 [INFO] [Scenario] Line 5: shop opened
+16:36:26.629 [INFO] [Scenario] Line 6: wait 1s
+16:36:27.629 [INFO] [Scenario] Line 7: screenshot p3_cards
+16:36:27.631 [INFO] [Scenario] Line 7: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-163627-629-p3_cards.png
+16:36:27.944 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-163627-629-p3_cards.png
+16:36:27.948 [INFO] [Scenario] Line 8: simstatus
+16:36:27.948 [INFO] [Scenario] Line 8: act=1 room=Event combat=False overlay=null tokens=500 wins=0/0/0 failed=False pool='' hp=80/80 hub=True
+16:36:28.011 [INFO] [Scenario] Line 9: simmouse 454 570
+16:36:28.012 [INFO] [Scenario] Line 9: mouse=(454,570)
+16:36:28.078 [INFO] [Scenario] Line 10: wait 2s
+16:36:30.081 [INFO] [Scenario] Line 11: screenshot p3_card_tip
+16:36:30.081 [INFO] [Scenario] Line 11: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-163630-081-p3_card_tip.png
+16:36:30.388 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-163630-081-p3_card_tip.png
+16:36:30.392 [INFO] [Scenario] Line 12: simbuy card0
+16:36:30.411 [INFO] [Scenario] Line 12: bought card 0
+16:36:30.455 [INFO] [Scenario] Line 13: wait 1s
+16:36:31.458 [INFO] [Scenario] Line 14: screenshot p3_card_bought
+16:36:31.458 [INFO] [Scenario] Line 14: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-163631-458-p3_card_bought.png
+16:36:31.764 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-163631-458-p3_card_bought.png
+16:36:31.768 [INFO] [Scenario] Line 15: simstatus
+16:36:31.768 [INFO] [Scenario] Line 15: act=1 room=Event combat=False overlay=null tokens=425 wins=0/0/0 failed=False pool='' hp=80/80 hub=True
+16:36:31.832 [INFO] [Scenario] Scenario completed successfully: shop_cards
+16:36:31.832 [INFO] [Scenario] Quitting game with exit code 0

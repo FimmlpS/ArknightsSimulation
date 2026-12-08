@@ -1,0 +1,14 @@
+[remap]
+
+importer="spine.skel"
+type="SpineSkeletonFileResource"
+uid="uid://4t53j1pgjoyx"
+path="res://.godot/imported/enemy_2055_smlead.skel-8b6075f476deb1d9e2fb5746721b63a4.spskel"
+
+[deps]
+
+source_file="res://ArknightsSimulation/images/char/wood_crack/front/enemy_2055_smlead.skel"
+dest_files=["res://.godot/imported/enemy_2055_smlead.skel-8b6075f476deb1d9e2fb5746721b63a4.spskel"]
+
+[params]
+

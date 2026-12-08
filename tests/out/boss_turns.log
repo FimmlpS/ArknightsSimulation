@@ -1,0 +1,29 @@
+14:38:17.003 [INFO] [Scenario] Starting scenario 'boss_turns' from D:\SlayTheSpireMod2\ArknightsSimulation\tests\scenarios\boss_turns.txt
+14:38:17.013 [INFO] [Scenario] Parsed 14 statements from D:\SlayTheSpireMod2\ArknightsSimulation\tests\scenarios\boss_turns.txt
+14:38:17.014 [INFO] [Scenario] FastMode=Normal
+14:38:17.016 [INFO] [Scenario] Starting run with seed=1
+14:38:22.245 [INFO] [Scenario] Run started
+14:38:22.247 [INFO] [Scenario] Line 2: act 2
+14:38:22.249 [INFO] [Scenario] Line 2: Navigated to act '2'.
+14:38:24.225 [INFO] [Scenario] Line 3: simenter
+14:38:24.235 [INFO] [Scenario] Line 3: entering simulation hub
+14:38:25.168 [INFO] [Scenario] Line 4: wait 1s
+14:38:26.169 [INFO] [Scenario] Line 5: simboss
+14:38:26.174 [INFO] [Scenario] Line 5: boss battle started
+14:38:26.185 [INFO] [Scenario] Line 6: wait combat-started
+14:38:30.350 [INFO] [Scenario] Line 7: endturn
+14:38:30.381 [INFO] [Scenario] Line 8: wait turn-started
+14:38:34.543 [INFO] [Scenario] Line 9: endturn
+14:38:34.556 [INFO] [Scenario] Line 10: wait turn-started
+14:38:40.944 [INFO] [Scenario] Line 11: screenshot p2_boss_turn
+14:38:40.947 [INFO] [Scenario] Line 11: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-143840-945-p2_boss_turn.png
+14:38:41.431 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-143840-945-p2_boss_turn.png
+14:38:41.434 [INFO] [Scenario] Line 12: simstatus
+14:38:41.435 [INFO] [Scenario] Line 12: act=1 room=Boss combat=True overlay=null tokens=0 wins=0/0/0 failed=False pool='ARKNIGHTSSIMULATION-WOOD_CRACK_ENCOUNTER,ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER' hp=32/80 hub=False
+14:38:41.448 [INFO] [Scenario] Line 13: kill all
+14:38:41.490 [INFO] [Scenario] Line 13: Killed: [ARKNIGHTSSIMULATION-WILL_OF_SAMI_MONSTER]
+14:38:41.503 [INFO] [Scenario] Line 14: wait 6s
+14:38:47.504 [INFO] [Scenario] Line 15: simstatus
+14:38:47.505 [INFO] [Scenario] Line 15: act=1 room=Event combat=False overlay=null tokens=70 wins=0/0/1 failed=False pool='ARKNIGHTSSIMULATION-WOOD_CRACK_ENCOUNTER,ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER' hp=38/80 hub=True
+14:38:47.520 [INFO] [Scenario] Scenario completed successfully: boss_turns
+14:38:47.520 [INFO] [Scenario] Quitting game with exit code 0

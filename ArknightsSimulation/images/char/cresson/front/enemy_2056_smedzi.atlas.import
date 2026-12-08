@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://drsk3457jxyqn"
+path="res://.godot/imported/enemy_2056_smedzi.atlas-45576f7b6e5386f4526f8f12941dea92.spatlas"
+
+[deps]
+
+source_file="res://ArknightsSimulation/images/char/cresson/front/enemy_2056_smedzi.atlas"
+dest_files=["res://.godot/imported/enemy_2056_smedzi.atlas-45576f7b6e5386f4526f8f12941dea92.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"

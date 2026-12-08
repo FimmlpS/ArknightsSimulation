@@ -1,0 +1,25 @@
+16:24:29.526 [INFO] [Scenario] Starting scenario 'shop_ui' from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/shop_ui.txt
+16:24:29.536 [INFO] [Scenario] Parsed 10 statements from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/shop_ui.txt
+16:24:29.537 [INFO] [Scenario] FastMode=Normal
+16:24:29.539 [INFO] [Scenario] Starting run with seed=9
+16:24:35.287 [INFO] [Scenario] Run started
+16:24:35.289 [INFO] [Scenario] Line 1: act 2
+16:24:35.291 [INFO] [Scenario] Line 1: Navigated to act '2'.
+16:24:37.253 [INFO] [Scenario] Line 2: simenter
+16:24:37.265 [INFO] [Scenario] Line 2: entering simulation hub
+16:24:38.260 [INFO] [Scenario] Line 3: wait 1s
+16:24:39.261 [INFO] [Scenario] Line 4: simtokens 300
+16:24:39.263 [INFO] [Scenario] Line 4: tokens=300
+16:24:39.276 [INFO] [Scenario] Line 5: simshop
+16:24:39.440 [INFO] [Scenario] Line 5: shop opened
+16:24:39.449 [INFO] [Scenario] Line 6: wait 1s
+16:24:40.449 [INFO] [Scenario] Line 7: simmouse 454 384
+16:24:40.450 [INFO] [Scenario] Line 7: mouse=(454,384)
+16:24:40.465 [INFO] [Scenario] Line 8: wait 2s
+16:24:42.465 [INFO] [Scenario] Line 9: screenshot p3_shop_tip
+16:24:42.468 [INFO] [Scenario] Line 9: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-162442-466-p3_shop_tip.png
+16:24:42.725 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-162442-466-p3_shop_tip.png
+16:24:42.729 [INFO] [Scenario] Line 10: simstatus
+16:24:42.730 [INFO] [Scenario] Line 10: act=1 room=Event combat=False overlay=null tokens=300 wins=0/0/0 failed=False pool='' hp=80/80 hub=True
+16:24:42.743 [INFO] [Scenario] Scenario completed successfully: shop_ui
+16:24:42.743 [INFO] [Scenario] Quitting game with exit code 0

@@ -1,0 +1,22 @@
+act 2
+simenter
+wait 1
+simtokens 500
+simshop
+wait 1
+simbuy card0
+simbuy 0
+wait 1
+screenshot restock_before
+simstatus
+simboss
+wait combat-started
+wait 2
+simstatus
+kill all
+wait 8
+simstatus
+simshop
+wait 1
+screenshot restock_after
+simstatus

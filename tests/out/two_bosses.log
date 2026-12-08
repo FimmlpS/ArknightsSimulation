@@ -1,0 +1,37 @@
+14:54:03.089 [INFO] [Scenario] Starting scenario 'two_bosses' from D:\SlayTheSpireMod2\ArknightsSimulation\tests\scenarios\two_bosses.txt
+14:54:03.099 [INFO] [Scenario] Parsed 17 statements from D:\SlayTheSpireMod2\ArknightsSimulation\tests\scenarios\two_bosses.txt
+14:54:03.100 [INFO] [Scenario] FastMode=Normal
+14:54:03.102 [INFO] [Scenario] Starting run with seed=1
+14:54:08.385 [INFO] [Scenario] Run started
+14:54:08.387 [INFO] [Scenario] Line 2: act 2
+14:54:08.389 [INFO] [Scenario] Line 2: Navigated to act '2'.
+14:54:10.406 [INFO] [Scenario] Line 3: simenter
+14:54:10.415 [INFO] [Scenario] Line 3: entering simulation hub
+14:54:11.342 [INFO] [Scenario] Line 4: wait 1s
+14:54:12.342 [INFO] [Scenario] Line 5: simstatus
+14:54:12.343 [INFO] [Scenario] Line 5: act=1 room=Event combat=False overlay=null tokens=0 wins=0/0/0 failed=False pool='' hp=80/80 hub=True
+14:54:12.358 [INFO] [Scenario] Line 6: simboss
+14:54:12.363 [INFO] [Scenario] Line 6: boss battle started
+14:54:12.375 [INFO] [Scenario] Line 7: wait combat-started
+14:54:16.537 [INFO] [Scenario] Line 8: wait 2s
+14:54:18.545 [INFO] [Scenario] Line 9: screenshot p4_boss1
+14:54:18.547 [INFO] [Scenario] Line 9: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-145418-545-p4_boss1.png
+14:54:18.992 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-145418-545-p4_boss1.png
+14:54:18.997 [INFO] [Scenario] Line 10: simstatus
+14:54:18.997 [INFO] [Scenario] Line 10: act=1 room=Boss combat=True overlay=null tokens=0 wins=0/0/0 failed=False pool='ARKNIGHTSSIMULATION-WOOD_CRACK_ENCOUNTER,ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER' hp=80/80 hub=False
+14:54:19.009 [INFO] [Scenario] Line 11: kill all
+14:54:19.062 [INFO] [Scenario] Line 11: Killed: [ARKNIGHTSSIMULATION-WILL_OF_SAMI_MONSTER]
+14:54:19.073 [INFO] [Scenario] Line 12: wait 8s
+14:54:27.076 [INFO] [Scenario] Line 13: simstatus
+14:54:27.076 [INFO] [Scenario] Line 13: act=1 room=Event combat=False overlay=null tokens=70 wins=0/0/1 failed=False pool='ARKNIGHTSSIMULATION-WOOD_CRACK_ENCOUNTER,ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER' hp=80/80 hub=True
+14:54:27.091 [INFO] [Scenario] Line 14: simboss
+14:54:27.092 [INFO] [Scenario] Line 14: boss battle started
+14:54:27.108 [INFO] [Scenario] Line 15: wait combat-started
+14:54:31.526 [INFO] [Scenario] Line 16: wait 2s
+14:54:33.534 [INFO] [Scenario] Line 17: screenshot p4_boss2
+14:54:33.534 [INFO] [Scenario] Line 17: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-145433-534-p4_boss2.png
+14:54:34.015 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-145433-534-p4_boss2.png
+14:54:34.018 [INFO] [Scenario] Line 18: simstatus
+14:54:34.019 [INFO] [Scenario] Line 18: act=1 room=Boss combat=True overlay=null tokens=70 wins=0/0/1 failed=False pool='ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER' hp=80/80 hub=False
+14:54:34.032 [INFO] [Scenario] Scenario completed successfully: two_bosses
+14:54:34.033 [INFO] [Scenario] Quitting game with exit code 0

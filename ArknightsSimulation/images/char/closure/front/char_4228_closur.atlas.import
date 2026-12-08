@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://cguocxqihhvof"
+path="res://.godot/imported/char_4228_closur.atlas-f68ace40a1e98c5c6c4e3d4cb0387b25.spatlas"
+
+[deps]
+
+source_file="res://ArknightsSimulation/images/char/closure/front/char_4228_closur.atlas"
+dest_files=["res://.godot/imported/char_4228_closur.atlas-f68ace40a1e98c5c6c4e3d4cb0387b25.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"

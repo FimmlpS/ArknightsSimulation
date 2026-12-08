@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://248iomsfsyqi"
+path="res://.godot/imported/enemy_2046_smwar.atlas-54ac32b479f7f01325cc693ab4f5f0c9.spatlas"
+
+[deps]
+
+source_file="res://ArknightsSimulation/images/char/sami_war_soldier/front/enemy_2046_smwar.atlas"
+dest_files=["res://.godot/imported/enemy_2046_smwar.atlas-54ac32b479f7f01325cc693ab4f5f0c9.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"

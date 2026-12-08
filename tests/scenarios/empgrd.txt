@@ -1,0 +1,15 @@
+act 3
+simenter
+wait 1
+simstatus
+simboss
+wait combat-started
+wait 2
+screenshot p5_empgrd
+simstatus
+kill all
+wait 4
+simstatus
+kill all
+wait 8
+simstatus

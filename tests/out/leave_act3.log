@@ -1,0 +1,39 @@
+16:25:39.649 [INFO] [Scenario] Starting scenario 'leave_act3' from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/leave_act3.txt
+16:25:39.661 [INFO] [Scenario] Parsed 16 statements from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/leave_act3.txt
+16:25:39.662 [INFO] [Scenario] FastMode=Normal
+16:25:39.663 [INFO] [Scenario] Starting run with seed=21
+16:25:45.024 [INFO] [Scenario] Run started
+16:25:45.026 [INFO] [Scenario] Line 1: act 2
+16:25:45.029 [INFO] [Scenario] Line 1: Navigated to act '2'.
+16:25:47.122 [INFO] [Scenario] Line 2: simenter
+16:25:47.132 [INFO] [Scenario] Line 2: entering simulation hub
+16:25:48.154 [INFO] [Scenario] Line 3: wait 2s
+16:25:50.155 [INFO] [Scenario] Line 4: screenshot leave_a2_hub
+16:25:50.157 [INFO] [Scenario] Line 4: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-162550-155-leave_a2_hub.png
+16:25:50.680 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-162550-155-leave_a2_hub.png
+16:25:50.683 [INFO] [Scenario] Line 5: simleave
+16:25:50.688 [INFO] [Scenario] Line 5: leaving simulation hub
+16:25:50.697 [INFO] [Scenario] Line 6: wait 0.5s
+16:25:51.328 [INFO] [Scenario] Line 7: screenshot leave_a3_05
+16:25:51.328 [INFO] [Scenario] Line 7: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-162551-328-leave_a3_05.png
+16:25:51.486 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-162551-328-leave_a3_05.png
+16:25:51.488 [INFO] [Scenario] Line 8: wait 0.5s
+16:25:51.995 [INFO] [Scenario] Line 9: screenshot leave_a3_10
+16:25:51.995 [INFO] [Scenario] Line 9: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-162551-995-leave_a3_10.png
+16:25:52.303 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-162551-995-leave_a3_10.png
+16:25:52.306 [INFO] [Scenario] Line 10: wait 0.5s
+16:25:52.813 [INFO] [Scenario] Line 11: screenshot leave_a3_15
+16:25:52.813 [INFO] [Scenario] Line 11: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-162552-813-leave_a3_15.png
+16:25:53.115 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-162552-813-leave_a3_15.png
+16:25:53.117 [INFO] [Scenario] Line 12: wait 1s
+16:25:54.125 [INFO] [Scenario] Line 13: screenshot leave_a3_25
+16:25:54.125 [INFO] [Scenario] Line 13: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-162554-125-leave_a3_25.png
+16:25:54.413 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-162554-125-leave_a3_25.png
+16:25:54.415 [INFO] [Scenario] Line 14: wait 2s
+16:25:56.423 [INFO] [Scenario] Line 15: screenshot leave_a3_45
+16:25:56.423 [INFO] [Scenario] Line 15: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-162556-423-leave_a3_45.png
+16:25:56.738 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-162556-423-leave_a3_45.png
+16:25:56.740 [INFO] [Scenario] Line 16: simstatus
+16:25:56.741 [INFO] [Scenario] Line 16: act=2 room=Map combat=False overlay=null tokens=0 wins=0/0/0 failed=False pool='' hp=80/80 hub=False
+16:25:56.756 [INFO] [Scenario] Scenario completed successfully: leave_act3
+16:25:56.756 [INFO] [Scenario] Quitting game with exit code 0

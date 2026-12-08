@@ -1,0 +1,35 @@
+18:54:00.908 [INFO] [Scenario] Starting scenario 'hub_ui' from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/hub_ui.txt
+18:54:00.919 [INFO] [Scenario] Parsed 15 statements from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/hub_ui.txt
+18:54:00.920 [INFO] [Scenario] FastMode=Normal
+18:54:00.922 [INFO] [Scenario] Starting run with seed=74
+18:54:06.680 [INFO] [Scenario] Run started
+18:54:06.682 [INFO] [Scenario] Line 2: act 2
+18:54:06.685 [INFO] [Scenario] Line 2: Navigated to act '2'.
+18:54:08.623 [INFO] [Scenario] Line 3: room boss
+18:54:08.636 [INFO] [Scenario] Line 3: Jumped to room: 'Boss'
+18:54:09.682 [INFO] [Scenario] Line 4: wait combat-started
+18:54:11.994 [INFO] [Scenario] Line 5: damage 20 0
+18:54:12.007 [INFO] [Scenario] Line 5: Damaged: [PLAYER]
+18:54:12.208 [INFO] [Scenario] Line 6: kill all
+18:54:12.223 [INFO] [Scenario] Line 6: Killed: [CRUSHER,ROCKET]
+18:54:12.239 [INFO] [Scenario] Line 7: wait 10s
+18:54:22.242 [INFO] [Scenario] Line 8: screenshot p1_reward
+18:54:22.244 [INFO] [Scenario] Line 8: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-185422-242-p1_reward.png
+18:54:22.869 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-185422-242-p1_reward.png
+18:54:22.873 [INFO] [Scenario] Line 9: simstatus
+18:54:22.874 [INFO] [Scenario] Line 9: act=1 room=Boss combat=False overlay=NRewardsScreen tokens=0 wins=0/0/0 failed=False failedTypes=False/False/False pool='' hp=66/80 rewardsEntry=True enabled=True hub=False
+18:54:22.886 [INFO] [Scenario] Line 10: simclick
+18:54:22.896 [INFO] [Scenario] Line 10: clicked enter-simulation button
+18:54:22.903 [INFO] [Scenario] Line 11: wait 5s
+18:54:27.903 [INFO] [Scenario] Line 12: screenshot p1_hub
+18:54:27.903 [INFO] [Scenario] Line 12: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-185427-903-p1_hub.png
+18:54:28.435 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-185427-903-p1_hub.png
+18:54:28.439 [INFO] [Scenario] Line 13: simstatus
+18:54:28.439 [INFO] [Scenario] Line 13: act=1 room=Event combat=False overlay=null tokens=0 wins=0/0/0 failed=False failedTypes=False/False/False pool='' hp=80/80 hub=True
+18:54:28.452 [INFO] [Scenario] Line 14: simleave
+18:54:28.458 [INFO] [Scenario] Line 14: leaving simulation hub
+18:54:28.469 [INFO] [Scenario] Line 15: wait 5s
+18:54:33.473 [INFO] [Scenario] Line 16: simstatus
+18:54:33.473 [INFO] [Scenario] Line 16: act=2 room=Map combat=False overlay=null tokens=0 wins=0/0/0 failed=False failedTypes=False/False/False pool='' hp=66/80 hub=False
+18:54:33.488 [INFO] [Scenario] Scenario completed successfully: hub_ui
+18:54:33.488 [INFO] [Scenario] Quitting game with exit code 0

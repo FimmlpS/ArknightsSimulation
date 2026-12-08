@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="SpineSkeletonDataResource" path="res://ArknightsSimulation/images/char/closure/build/closure_build.tres" id="1_data"]
+
+[node name="ClosureMerchant" type="SpineSprite"]
+skeleton_data_res = ExtResource("1_data")
+preview_skin = "default"
+preview_animation = "relaxed_loop"
+preview_frame = false
+preview_time = 0.0
+scale = Vector2(1, 1)

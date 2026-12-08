@@ -1,0 +1,1289 @@
+{
+  "schema": 1,
+  "forge_version": "1.3.0",
+  "spine_version": "4.2.11",
+  "source_site": "https://torappu.prts.wiki",
+  "models": [
+    {
+      "id": "enemy_2054_smdeer",
+      "display_name": "",
+      "source_root": "enemy_spine",
+      "source_url": "https://torappu.prts.wiki/asset?path=raw/enemy_spine/enemy_2054_smdeer",
+      "kind": "enemy",
+      "slug": "will_of_sami",
+      "node_name": "WillOfSami",
+      "skin": "—",
+      "mod_id": "ArknightsSimulation",
+      "spine_version": "4.2.11",
+      "parts": {
+        "front": {
+          "source_spine": "3.8.99",
+          "animations": [
+            "Attack",
+            "Default",
+            "Die",
+            "Idle",
+            "Skill_01_Begin",
+            "Skill_01_End",
+            "Skill_01_Loop",
+            "Skill_02"
+          ],
+          "skins": [
+            "default"
+          ],
+          "cloned": {},
+          "atlas": "res://ArknightsSimulation/images/char/will_of_sami/front/enemy_2054_smdeer.atlas",
+          "atlas_source": "own",
+          "skel": "res://ArknightsSimulation/images/char/will_of_sami/front/enemy_2054_smdeer.skel",
+          "tres": "res://ArknightsSimulation/images/char/will_of_sami/will_of_sami.tres",
+          "skeleton_box": {
+            "x": -749.52,
+            "y": -6.87,
+            "width": 1955.21,
+            "height": 1063.0
+          },
+          "baked_visibility": {},
+          "rotation_keys_unwrapped": 7,
+          "rotation_keys_restored": 0,
+          "textures_unpremultiplied": [],
+          "deform_keyframes_lost": 0,
+          "deform_vertices_lost": 0,
+          "deform_keyframes_restored": 0,
+          "deform_stats_source": {
+            "total": 559,
+            "nonempty": 289,
+            "vertices": 7440
+          },
+          "deform_stats_output": {
+            "total": 559,
+            "nonempty": 289,
+            "vertices": 7440
+          },
+          "warnings": []
+        }
+      },
+      "scenes": {
+        "enemy": "res://ArknightsSimulation/scenes/will_of_sami_enemy.tscn"
+      },
+      "usage": {
+        "kind": "enemy",
+        "CustomVisualPath": "res://ArknightsSimulation/scenes/will_of_sami_enemy.tscn",
+        "AnimationState": "SetupAnimationState(controller, \"Idle\", \"Die\", false, null, false, \"Attack\", false)"
+      },
+      "validation": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "godot": {
+          "ok": false,
+          "import_code": 0,
+          "checked": 0,
+          "failed": [
+            "SPINE_FORGE_FAIL res://ArknightsSimulation/images/char/will_of_sami/will_of_sami.tres load_null"
+          ],
+          "output": "SPINE_FORGE_FAIL res://ArknightsSimulation/images/char/will_of_sami/will_of_sami.tres load_null\nSPINE_FORGE_DONE failed=1"
+        }
+      },
+      "generated_at": "2026-12-07T20:05:30.368933+00:00"
+    },
+    {
+      "id": "enemy_1520_empgrd",
+      "display_name": "",
+      "source_root": "enemy_spine",
+      "source_url": "https://torappu.prts.wiki/asset?path=raw/enemy_spine/enemy_1520_empgrd",
+      "kind": "enemy",
+      "slug": "empgrd",
+      "node_name": "Empgrd",
+      "skin": "—",
+      "mod_id": "ArknightsSimulation",
+      "spine_version": "4.2.11",
+      "parts": {
+        "front": {
+          "source_spine": "3.8.99",
+          "animations": [
+            "Attack01",
+            "Attack02",
+            "Default",
+            "Die",
+            "Idle",
+            "Move",
+            "Skill_01",
+            "Skill_02_Begin",
+            "Skill_02_End",
+            "Skill_02_Loop"
+          ],
+          "skins": [
+            "default"
+          ],
+          "cloned": {},
+          "atlas": "res://ArknightsSimulation/images/char/empgrd/front/enemy_1520_empgrd.atlas",
+          "atlas_source": "own",
+          "skel": "res://ArknightsSimulation/images/char/empgrd/front/enemy_1520_empgrd.skel",
+          "tres": "res://ArknightsSimulation/images/char/empgrd/empgrd.tres",
+          "skeleton_box": {
+            "x": 0.0,
+            "y": 0.0,
+            "width": 0.0,
+            "height": 0.0
+          },
+          "baked_visibility": {},
+          "rotation_keys_unwrapped": 41,
+          "rotation_keys_restored": 0,
+          "textures_unpremultiplied": [
+            "enemy_1520_empgrd.png"
+          ],
+          "deform_keyframes_lost": 0,
+          "deform_vertices_lost": 0,
+          "deform_keyframes_restored": 0,
+          "deform_stats_source": {
+            "total": 52,
+            "nonempty": 38,
+            "vertices": 8060
+          },
+          "deform_stats_output": {
+            "total": 52,
+            "nonempty": 38,
+            "vertices": 8060
+          },
+          "warnings": [
+            "enemy_1520_empgrd.png: unpremultiplied alpha (removed dark fringes)"
+          ]
+        }
+      },
+      "scenes": {
+        "enemy": "res://ArknightsSimulation/scenes/empgrd_enemy.tscn"
+      },
+      "usage": {
+        "kind": "enemy",
+        "CustomVisualPath": "res://ArknightsSimulation/scenes/empgrd_enemy.tscn",
+        "AnimationState": "SetupAnimationState(controller, \"Idle\", \"Die\", false, null, false, null, false)"
+      },
+      "validation": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "enemy_1520_empgrd.png: unpremultiplied alpha (removed dark fringes)"
+        ],
+        "godot": {
+          "ok": true,
+          "import_code": 0,
+          "checked": 1,
+          "failed": [],
+          "output": "SPINE_FORGE_OK res://ArknightsSimulation/images/char/empgrd/empgrd.tres anims=[\"Attack01\", \"Attack02\", \"Default\", \"Die\", \"Idle\", \"Move\", \"Skill_01\", \"Skill_02_Begin\", \"Skill_02_End\", \"Skill_02_Loop\"]\nSPINE_FORGE_DONE failed=0"
+        }
+      },
+      "generated_at": "2026-12-07T20:06:21.279124+00:00"
+    },
+    {
+      "id": "enemy_1556_dsbish",
+      "display_name": "",
+      "source_root": "enemy_spine",
+      "source_url": "https://torappu.prts.wiki/asset?path=raw/enemy_spine/enemy_1556_dsbish",
+      "kind": "enemy",
+      "slug": "dsbish",
+      "node_name": "Dsbish",
+      "skin": "—",
+      "mod_id": "ArknightsSimulation",
+      "spine_version": "4.2.11",
+      "parts": {
+        "front": {
+          "source_spine": "3.8.99",
+          "animations": [
+            "A_Die",
+            "A_Idle",
+            "A_Move",
+            "A_Skill_1",
+            "B_Die",
+            "B_Idle",
+            "B_Move",
+            "B_Skill_1_Begin",
+            "B_Skill_1_End",
+            "B_Skill_1_Loop",
+            "B_Skill_2",
+            "Default",
+            "Revive_End",
+            "Revive_Loop"
+          ],
+          "skins": [
+            "default"
+          ],
+          "cloned": {},
+          "atlas": "res://ArknightsSimulation/images/char/dsbish/front/enemy_1556_dsbish.atlas",
+          "atlas_source": "own",
+          "skel": "res://ArknightsSimulation/images/char/dsbish/front/enemy_1556_dsbish.skel",
+          "tres": "res://ArknightsSimulation/images/char/dsbish/dsbish.tres",
+          "skeleton_box": {
+            "x": 0.0,
+            "y": 0.0,
+            "width": 0.0,
+            "height": 0.0
+          },
+          "baked_visibility": {},
+          "rotation_keys_unwrapped": 0,
+          "rotation_keys_restored": 0,
+          "textures_unpremultiplied": [
+            "enemy_1556_dsbish.png"
+          ],
+          "deform_keyframes_lost": 0,
+          "deform_vertices_lost": 0,
+          "deform_keyframes_restored": 0,
+          "deform_stats_source": {
+            "total": 238,
+            "nonempty": 0,
+            "vertices": 0
+          },
+          "deform_stats_output": {
+            "total": 238,
+            "nonempty": 0,
+            "vertices": 0
+          },
+          "warnings": [
+            "enemy_1556_dsbish.png: unpremultiplied alpha (removed dark fringes)"
+          ]
+        }
+      },
+      "scenes": {
+        "enemy": "res://ArknightsSimulation/scenes/dsbish_enemy.tscn"
+      },
+      "usage": {
+        "kind": "enemy",
+        "CustomVisualPath": "res://ArknightsSimulation/scenes/dsbish_enemy.tscn",
+        "AnimationState": "SetupAnimationState(controller, \"Default\", null, false, null, false, null, false)"
+      },
+      "validation": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "enemy_1556_dsbish.png: unpremultiplied alpha (removed dark fringes)"
+        ],
+        "godot": {
+          "ok": true,
+          "import_code": 0,
+          "checked": 1,
+          "failed": [],
+          "output": "SPINE_FORGE_OK res://ArknightsSimulation/images/char/dsbish/dsbish.tres anims=[\"A_Die\", \"A_Idle\", \"A_Move\", \"A_Skill_1\", \"B_Die\", \"B_Idle\", \"B_Move\", \"B_Skill_1_Begin\", \"B_Skill_1_End\", \"B_Skill_1_Loop\", \"B_Skill_2\", \"Default\", \"Revive_End\", \"Revive_Loop\"]\nSPINE_FORGE_DONE failed=0"
+        }
+      },
+      "generated_at": "2026-12-07T20:06:30.059985+00:00"
+    },
+    {
+      "id": "enemy_1514_smephi",
+      "display_name": "",
+      "source_root": "enemy_spine",
+      "source_url": "https://torappu.prts.wiki/asset?path=raw/enemy_spine/enemy_1514_smephi",
+      "kind": "enemy",
+      "slug": "smephi",
+      "node_name": "Smephi",
+      "skin": "—",
+      "mod_id": "ArknightsSimulation",
+      "spine_version": "4.2.11",
+      "parts": {
+        "front": {
+          "source_spine": "3.8.99",
+          "animations": [
+            "Attack",
+            "Default",
+            "Default_2",
+            "Die",
+            "Idle",
+            "Idle_2_begin",
+            "Idle_2_end",
+            "Idle_2_loop",
+            "Move_begin",
+            "Move_end",
+            "Move_loop",
+            "Skill",
+            "Skill_2"
+          ],
+          "skins": [
+            "default"
+          ],
+          "cloned": {},
+          "atlas": "res://ArknightsSimulation/images/char/smephi/front/enemy_1514_smephi.atlas",
+          "atlas_source": "own",
+          "skel": "res://ArknightsSimulation/images/char/smephi/front/enemy_1514_smephi.skel",
+          "tres": "res://ArknightsSimulation/images/char/smephi/smephi.tres",
+          "skeleton_box": {
+            "x": -436.2,
+            "y": -32.42,
+            "width": 752.74,
+            "height": 336.29
+          },
+          "baked_visibility": {},
+          "rotation_keys_unwrapped": 39,
+          "rotation_keys_restored": 0,
+          "textures_unpremultiplied": [
+            "enemy_1514_smephi.png"
+          ],
+          "deform_keyframes_lost": 0,
+          "deform_vertices_lost": 0,
+          "deform_keyframes_restored": 0,
+          "deform_stats_source": {
+            "total": 182,
+            "nonempty": 84,
+            "vertices": 5758
+          },
+          "deform_stats_output": {
+            "total": 182,
+            "nonempty": 84,
+            "vertices": 5758
+          },
+          "warnings": [
+            "enemy_1514_smephi.png: unpremultiplied alpha (removed dark fringes)"
+          ]
+        }
+      },
+      "scenes": {
+        "enemy": "res://ArknightsSimulation/scenes/smephi_enemy.tscn"
+      },
+      "usage": {
+        "kind": "enemy",
+        "CustomVisualPath": "res://ArknightsSimulation/scenes/smephi_enemy.tscn",
+        "AnimationState": "SetupAnimationState(controller, \"Idle\", \"Die\", false, null, false, \"Attack\", false, \"Skill_2\", false)"
+      },
+      "validation": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "enemy_1514_smephi.png: unpremultiplied alpha (removed dark fringes)"
+        ],
+        "godot": {
+          "ok": true,
+          "import_code": 0,
+          "checked": 1,
+          "failed": [],
+          "output": "SPINE_FORGE_OK res://ArknightsSimulation/images/char/smephi/smephi.tres anims=[\"Attack\", \"Default\", \"Default_2\", \"Die\", \"Idle\", \"Idle_2_begin\", \"Idle_2_end\", \"Idle_2_loop\", \"Move_begin\", \"Move_end\", \"Move_loop\", \"Skill\", \"Skill_2\"]\nSPINE_FORGE_DONE failed=0"
+        }
+      },
+      "generated_at": "2026-12-07T20:06:39.913835+00:00"
+    },
+    {
+      "id": "enemy_2055_smlead",
+      "display_name": "",
+      "source_root": "enemy_spine",
+      "source_url": "https://torappu.prts.wiki/asset?path=raw/enemy_spine/enemy_2055_smlead",
+      "kind": "enemy",
+      "slug": "wood_crack",
+      "node_name": "WoodCrack",
+      "skin": "—",
+      "mod_id": "ArknightsSimulation",
+      "spine_version": "4.2.11",
+      "parts": {
+        "front": {
+          "source_spine": "3.8.99",
+          "animations": [
+            "Attack",
+            "Default",
+            "Die",
+            "Idle",
+            "Move_A",
+            "Move_B"
+          ],
+          "skins": [
+            "default"
+          ],
+          "cloned": {},
+          "atlas": "res://ArknightsSimulation/images/char/wood_crack/front/enemy_2055_smlead.atlas",
+          "atlas_source": "own",
+          "skel": "res://ArknightsSimulation/images/char/wood_crack/front/enemy_2055_smlead.skel",
+          "tres": "res://ArknightsSimulation/images/char/wood_crack/wood_crack.tres",
+          "skeleton_box": {
+            "x": -201.42,
+            "y": -1.66,
+            "width": 409.01,
+            "height": 549.0
+          },
+          "baked_visibility": {},
+          "rotation_keys_unwrapped": 9,
+          "rotation_keys_restored": 0,
+          "textures_unpremultiplied": [
+            "enemy_2055_smlead.png"
+          ],
+          "deform_keyframes_lost": 0,
+          "deform_vertices_lost": 0,
+          "deform_keyframes_restored": 0,
+          "deform_stats_source": {
+            "total": 290,
+            "nonempty": 103,
+            "vertices": 1208
+          },
+          "deform_stats_output": {
+            "total": 290,
+            "nonempty": 103,
+            "vertices": 1208
+          },
+          "warnings": [
+            "enemy_2055_smlead.png: unpremultiplied alpha (removed dark fringes)"
+          ]
+        }
+      },
+      "scenes": {
+        "enemy": "res://ArknightsSimulation/scenes/wood_crack_enemy.tscn"
+      },
+      "usage": {
+        "kind": "enemy",
+        "CustomVisualPath": "res://ArknightsSimulation/scenes/wood_crack_enemy.tscn",
+        "AnimationState": "SetupAnimationState(controller, \"Idle\", \"Die\", false, null, false, \"Attack\", false)"
+      },
+      "validation": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "enemy_2055_smlead.png: unpremultiplied alpha (removed dark fringes)"
+        ],
+        "godot": {
+          "ok": true,
+          "import_code": 0,
+          "checked": 1,
+          "failed": [],
+          "output": "SPINE_FORGE_OK res://ArknightsSimulation/images/char/wood_crack/wood_crack.tres anims=[\"Attack\", \"Default\", \"Die\", \"Idle\", \"Move_A\", \"Move_B\"]\nSPINE_FORGE_DONE failed=0"
+        }
+      },
+      "generated_at": "2026-12-07T20:06:49.966014+00:00"
+    },
+    {
+      "id": "enemy_2056_smedzi",
+      "display_name": "",
+      "source_root": "enemy_spine",
+      "source_url": "https://torappu.prts.wiki/asset?path=raw/enemy_spine/enemy_2056_smedzi",
+      "kind": "enemy",
+      "slug": "cresson",
+      "node_name": "Cresson",
+      "skin": "—",
+      "mod_id": "ArknightsSimulation",
+      "spine_version": "4.2.11",
+      "parts": {
+        "front": {
+          "source_spine": "3.8.99",
+          "animations": [
+            "Attack",
+            "Default",
+            "Die",
+            "Die_Begin",
+            "Die_End",
+            "Die_Loop",
+            "Idle",
+            "Move_Begin",
+            "Move_End",
+            "Move_Loop"
+          ],
+          "skins": [
+            "default"
+          ],
+          "cloned": {},
+          "atlas": "res://ArknightsSimulation/images/char/cresson/front/enemy_2056_smedzi.atlas",
+          "atlas_source": "own",
+          "skel": "res://ArknightsSimulation/images/char/cresson/front/enemy_2056_smedzi.skel",
+          "tres": "res://ArknightsSimulation/images/char/cresson/cresson.tres",
+          "skeleton_box": {
+            "x": -303.72,
+            "y": 18.88,
+            "width": 574.5,
+            "height": 642.5
+          },
+          "baked_visibility": {},
+          "rotation_keys_unwrapped": 86,
+          "rotation_keys_restored": 0,
+          "textures_unpremultiplied": [],
+          "deform_keyframes_lost": 0,
+          "deform_vertices_lost": 0,
+          "deform_keyframes_restored": 0,
+          "deform_stats_source": {
+            "total": 242,
+            "nonempty": 0,
+            "vertices": 0
+          },
+          "deform_stats_output": {
+            "total": 242,
+            "nonempty": 0,
+            "vertices": 0
+          },
+          "warnings": []
+        }
+      },
+      "scenes": {
+        "enemy": "res://ArknightsSimulation/scenes/cresson_enemy.tscn"
+      },
+      "usage": {
+        "kind": "enemy",
+        "CustomVisualPath": "res://ArknightsSimulation/scenes/cresson_enemy.tscn",
+        "AnimationState": "SetupAnimationState(controller, \"Idle\", \"Die\", false, null, false, \"Attack\", false)"
+      },
+      "validation": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "godot": {
+          "ok": true,
+          "import_code": 0,
+          "checked": 1,
+          "failed": [],
+          "output": "SPINE_FORGE_OK res://ArknightsSimulation/images/char/cresson/cresson.tres anims=[\"Attack\", \"Default\", \"Die\", \"Die_Begin\", \"Die_End\", \"Die_Loop\", \"Idle\", \"Move_Begin\", \"Move_End\", \"Move_Loop\"]\nSPINE_FORGE_DONE failed=0"
+        }
+      },
+      "generated_at": "2026-12-07T20:06:59.387259+00:00"
+    },
+    {
+      "id": "trap_009_battery",
+      "display_name": "便携式补给站",
+      "source_root": "char_spine",
+      "source_url": "https://torappu.prts.wiki/asset?path=raw/char_spine/trap_009_battery",
+      "kind": "enemy",
+      "slug": "sim_machine_normal",
+      "node_name": "SimMachineNormal",
+      "skin": "defaultskin",
+      "mod_id": "ArknightsSimulation",
+      "spine_version": "4.2.11",
+      "parts": {
+        "front": {
+          "source_spine": "3.8.99",
+          "animations": [
+            "Default",
+            "Die",
+            "Idle",
+            "Start"
+          ],
+          "skins": [
+            "default"
+          ],
+          "cloned": {},
+          "atlas": "res://ArknightsSimulation/images/char/sim_machine_normal/front/trap_009_battery.atlas",
+          "atlas_source": "own",
+          "skel": "res://ArknightsSimulation/images/char/sim_machine_normal/front/trap_009_battery.skel",
+          "tres": "res://ArknightsSimulation/images/char/sim_machine_normal/sim_machine_normal.tres",
+          "skeleton_box": {
+            "x": 0.0,
+            "y": 0.0,
+            "width": 0.0,
+            "height": 0.0
+          },
+          "baked_visibility": {},
+          "rotation_keys_unwrapped": 7,
+          "rotation_keys_restored": 0,
+          "textures_unpremultiplied": [
+            "trap_009_battery.png"
+          ],
+          "deform_keyframes_lost": 0,
+          "deform_vertices_lost": 0,
+          "deform_keyframes_restored": 0,
+          "deform_stats_source": {
+            "total": 12,
+            "nonempty": 0,
+            "vertices": 0
+          },
+          "deform_stats_output": {
+            "total": 12,
+            "nonempty": 0,
+            "vertices": 0
+          },
+          "warnings": [
+            "trap_009_battery.png: unpremultiplied alpha (removed dark fringes)"
+          ]
+        }
+      },
+      "scenes": {
+        "enemy": "res://ArknightsSimulation/scenes/sim_machine_normal_enemy.tscn"
+      },
+      "usage": {
+        "kind": "enemy",
+        "CustomVisualPath": "res://ArknightsSimulation/scenes/sim_machine_normal_enemy.tscn",
+        "AnimationState": "SetupAnimationState(controller, \"Idle\", \"Die\", false, null, false, null, false)"
+      },
+      "validation": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "trap_009_battery.png: unpremultiplied alpha (removed dark fringes)"
+        ],
+        "godot": {
+          "ok": false,
+          "import_code": 0,
+          "checked": 1,
+          "failed": [
+            "SPINE_FORGE_FAIL res://ArknightsSimulation/images/char/closure/build/closure_build.tres load_null"
+          ],
+          "output": "SPINE_FORGE_OK res://ArknightsSimulation/images/char/closure/front/closure_front.tres anims=[\"Attack_Begin\", \"Attack_Down_Begin\", \"Attack_Down_End\", \"Attack_Down_Loop\", \"Attack_End\", \"Attack_Loop\", \"Default\", \"Die\", \"Idle\", \"Skill_2_Begin\", \"Skill_2_End\", \"Skill_2_Idle\", \"Skill_2_Loop\", \"Skill_3_Begin\", \"Skill_3_End\", \"Skill_3_Idle\", \"Skill_3_Loop\", \"Skill_Down_2_Begin\", \"Skill_Down_2_End\", \"Skill_Down_2_Idle\", \"Skill_Down_2_Loop\", \"Skill_Down_3_Begin\", \"Skill_Down_3_End\", \"Skill_Down_3_Idle\", \"Skill_Down_3_Loop\", \"Start\", \"Attack\", \"relaxed_loop\"]\nSPINE_FORGE_FAIL res://ArknightsSimulation/images/char/closure/build/closure_build.tres load_null\nSPINE_FORGE_DONE failed=1"
+        }
+      },
+      "generated_at": "2026-12-07T21:28:17.696205+00:00"
+    },
+    {
+      "id": "char_4228_closur",
+      "display_name": "可露希尔",
+      "source_root": "char_spine",
+      "source_url": "https://torappu.prts.wiki/asset?path=raw/char_spine/char_4228_closur",
+      "kind": "character",
+      "slug": "closure",
+      "node_name": "Closure",
+      "skin": "defaultskin",
+      "mod_id": "ArknightsSimulation",
+      "spine_version": "4.2.11",
+      "parts": {
+        "front": {
+          "source_spine": "3.8.99",
+          "animations": [
+            "Attack_Begin",
+            "Attack_Down_Begin",
+            "Attack_Down_End",
+            "Attack_Down_Loop",
+            "Attack_End",
+            "Attack_Loop",
+            "Default",
+            "Die",
+            "Idle",
+            "Skill_2_Begin",
+            "Skill_2_End",
+            "Skill_2_Idle",
+            "Skill_2_Loop",
+            "Skill_3_Begin",
+            "Skill_3_End",
+            "Skill_3_Idle",
+            "Skill_3_Loop",
+            "Skill_Down_2_Begin",
+            "Skill_Down_2_End",
+            "Skill_Down_2_Idle",
+            "Skill_Down_2_Loop",
+            "Skill_Down_3_Begin",
+            "Skill_Down_3_End",
+            "Skill_Down_3_Idle",
+            "Skill_Down_3_Loop",
+            "Start",
+            "Attack",
+            "relaxed_loop"
+          ],
+          "skins": [
+            "default"
+          ],
+          "cloned": {
+            "Attack": "Attack_Loop",
+            "relaxed_loop": "Idle"
+          },
+          "atlas": "res://ArknightsSimulation/images/char/closure/front/char_4228_closur.atlas",
+          "atlas_source": "own",
+          "skel": "res://ArknightsSimulation/images/char/closure/front/char_4228_closur.skel",
+          "tres": "res://ArknightsSimulation/images/char/closure/front/closure_front.tres",
+          "skeleton_box": {
+            "x": 0.0,
+            "y": 0.0,
+            "width": 0.0,
+            "height": 0.0
+          },
+          "baked_visibility": {},
+          "rotation_keys_unwrapped": 322,
+          "rotation_keys_restored": 0,
+          "textures_unpremultiplied": [
+            "char_4228_closur.png"
+          ],
+          "deform_keyframes_lost": 0,
+          "deform_vertices_lost": 0,
+          "deform_keyframes_restored": 0,
+          "deform_stats_source": {
+            "total": 2431,
+            "nonempty": 364,
+            "vertices": 15212
+          },
+          "deform_stats_output": {
+            "total": 2431,
+            "nonempty": 364,
+            "vertices": 15212
+          },
+          "warnings": [
+            "char_4228_closur.png: unpremultiplied alpha (removed dark fringes)"
+          ]
+        },
+        "build": {
+          "source_spine": "3.8.99",
+          "animations": [
+            "Default",
+            "Interact",
+            "Move",
+            "Relax",
+            "Sit",
+            "Sleep",
+            "overgrowth_loop",
+            "hive_loop",
+            "glory_loop",
+            "relaxed_loop"
+          ],
+          "skins": [
+            "default"
+          ],
+          "cloned": {
+            "overgrowth_loop": "Sit",
+            "hive_loop": "Sit",
+            "glory_loop": "Sit",
+            "relaxed_loop": "Relax"
+          },
+          "atlas": "res://ArknightsSimulation/images/char/closure/build/build_char_4228_closur.atlas",
+          "atlas_source": "build",
+          "skel": "res://ArknightsSimulation/images/char/closure/build/build_char_4228_closur.skel",
+          "tres": "res://ArknightsSimulation/images/char/closure/build/closure_build.tres",
+          "skeleton_box": {
+            "x": 0.0,
+            "y": 0.0,
+            "width": 0.0,
+            "height": 0.0
+          },
+          "baked_visibility": {
+            "animations": [
+              "Sit",
+              "Relax"
+            ],
+            "cleared_slots": [],
+            "swapped_slots": {}
+          },
+          "rotation_keys_unwrapped": 71,
+          "rotation_keys_restored": 0,
+          "textures_unpremultiplied": [
+            "build_char_4228_closur.png"
+          ],
+          "deform_keyframes_lost": 0,
+          "deform_vertices_lost": 0,
+          "deform_keyframes_restored": 0,
+          "deform_stats_source": {
+            "total": 1012,
+            "nonempty": 155,
+            "vertices": 8080
+          },
+          "deform_stats_output": {
+            "total": 1012,
+            "nonempty": 155,
+            "vertices": 8080
+          },
+          "warnings": [
+            "build_char_4228_closur.png: unpremultiplied alpha (removed dark fringes)",
+            "atlas page build_char_4228_closur.png is 416x416 but the atlas declares 624x624; rescaled region coords by 0.666667"
+          ]
+        }
+      },
+      "scenes": {
+        "model": "res://ArknightsSimulation/scenes/closure_model.tscn",
+        "rest": "res://ArknightsSimulation/scenes/closure_rest.tscn",
+        "merchant": "res://ArknightsSimulation/scenes/closure_merchant.tscn"
+      },
+      "usage": {
+        "kind": "character",
+        "CustomVisualPath": "res://ArknightsSimulation/scenes/closure_model.tscn",
+        "CustomRestSiteAnimPath": "res://ArknightsSimulation/scenes/closure_rest.tscn",
+        "CustomMerchantAnimPath": "res://ArknightsSimulation/scenes/closure_merchant.tscn",
+        "AnimationState": "SetupAnimationState(controller, \"Idle\", \"Die\", false, null, false, \"Attack\", false, null, false)"
+      },
+      "validation": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "char_4228_closur.png: unpremultiplied alpha (removed dark fringes)",
+          "build_char_4228_closur.png: unpremultiplied alpha (removed dark fringes)",
+          "atlas page build_char_4228_closur.png is 416x416 but the atlas declares 624x624; rescaled region coords by 0.666667",
+          "front atlas misses 8 build regions; using the build atlas"
+        ],
+        "godot": {
+          "ok": false,
+          "import_code": 0,
+          "checked": 0,
+          "failed": [],
+          "output": ""
+        }
+      },
+      "generated_at": "2026-12-07T21:28:21.402490+00:00"
+    },
+    {
+      "id": "trap_096_gflag",
+      "display_name": "山海密语仪",
+      "source_root": "char_spine",
+      "source_url": "https://torappu.prts.wiki/asset?path=raw/char_spine/trap_096_gflag",
+      "kind": "enemy",
+      "slug": "sim_machine_elite",
+      "node_name": "SimMachineElite",
+      "skin": "defaultskin",
+      "mod_id": "ArknightsSimulation",
+      "spine_version": "4.2.11",
+      "parts": {
+        "front": {
+          "source_spine": "3.8.99",
+          "animations": [
+            "Default",
+            "Die",
+            "Idle",
+            "Start"
+          ],
+          "skins": [
+            "default"
+          ],
+          "cloned": {},
+          "atlas": "res://ArknightsSimulation/images/char/sim_machine_elite/front/trap_096_gflag.atlas",
+          "atlas_source": "own",
+          "skel": "res://ArknightsSimulation/images/char/sim_machine_elite/front/trap_096_gflag.skel",
+          "tres": "res://ArknightsSimulation/images/char/sim_machine_elite/sim_machine_elite.tres",
+          "skeleton_box": {
+            "x": -74.37,
+            "y": -2.42,
+            "width": 138.0,
+            "height": 415.5
+          },
+          "baked_visibility": {},
+          "rotation_keys_unwrapped": 0,
+          "rotation_keys_restored": 0,
+          "textures_unpremultiplied": [
+            "trap_096_gflag.png"
+          ],
+          "deform_keyframes_lost": 0,
+          "deform_vertices_lost": 0,
+          "deform_keyframes_restored": 0,
+          "deform_stats_source": {
+            "total": 16,
+            "nonempty": 0,
+            "vertices": 0
+          },
+          "deform_stats_output": {
+            "total": 16,
+            "nonempty": 0,
+            "vertices": 0
+          },
+          "warnings": [
+            "trap_096_gflag.png: unpremultiplied alpha (removed dark fringes)"
+          ]
+        }
+      },
+      "scenes": {
+        "enemy": "res://ArknightsSimulation/scenes/sim_machine_elite_enemy.tscn"
+      },
+      "usage": {
+        "kind": "enemy",
+        "CustomVisualPath": "res://ArknightsSimulation/scenes/sim_machine_elite_enemy.tscn",
+        "AnimationState": "SetupAnimationState(controller, \"Idle\", \"Die\", false, null, false, null, false)"
+      },
+      "validation": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "trap_096_gflag.png: unpremultiplied alpha (removed dark fringes)"
+        ],
+        "godot": {
+          "ok": true,
+          "import_code": 0,
+          "checked": 1,
+          "failed": [],
+          "output": "SPINE_FORGE_OK res://ArknightsSimulation/images/char/sim_machine_elite/sim_machine_elite.tres anims=[\"Default\", \"Die\", \"Idle\", \"Start\"]\nSPINE_FORGE_DONE failed=0"
+        }
+      },
+      "generated_at": "2026-12-07T21:28:27.216911+00:00"
+    },
+    {
+      "id": "token_10066_closur_ourbase",
+      "display_name": "指挥中心",
+      "source_root": "char_spine",
+      "source_url": "https://torappu.prts.wiki/asset?path=raw/char_spine/token_10066_closur_ourbase",
+      "kind": "enemy",
+      "slug": "sim_machine_boss",
+      "node_name": "SimMachineBoss",
+      "skin": "defaultskin",
+      "mod_id": "ArknightsSimulation",
+      "spine_version": "4.2.11",
+      "parts": {
+        "front": {
+          "source_spine": "3.8.99",
+          "animations": [
+            "Default",
+            "Die",
+            "Idle",
+            "Start"
+          ],
+          "skins": [
+            "default"
+          ],
+          "cloned": {},
+          "atlas": "res://ArknightsSimulation/images/char/sim_machine_boss/front/token_10066_closur_ourbase.atlas",
+          "atlas_source": "own",
+          "skel": "res://ArknightsSimulation/images/char/sim_machine_boss/front/token_10066_closur_ourbase.skel",
+          "tres": "res://ArknightsSimulation/images/char/sim_machine_boss/sim_machine_boss.tres",
+          "skeleton_box": {
+            "x": 0.0,
+            "y": 0.0,
+            "width": 0.0,
+            "height": 0.0
+          },
+          "baked_visibility": {},
+          "rotation_keys_unwrapped": 4,
+          "rotation_keys_restored": 0,
+          "textures_unpremultiplied": [
+            "token_10066_closur_ourbase.png"
+          ],
+          "deform_keyframes_lost": 0,
+          "deform_vertices_lost": 0,
+          "deform_keyframes_restored": 0,
+          "deform_stats_source": {
+            "total": 12,
+            "nonempty": 0,
+            "vertices": 0
+          },
+          "deform_stats_output": {
+            "total": 12,
+            "nonempty": 0,
+            "vertices": 0
+          },
+          "warnings": [
+            "token_10066_closur_ourbase.png: unpremultiplied alpha (removed dark fringes)"
+          ]
+        }
+      },
+      "scenes": {
+        "enemy": "res://ArknightsSimulation/scenes/sim_machine_boss_enemy.tscn"
+      },
+      "usage": {
+        "kind": "enemy",
+        "CustomVisualPath": "res://ArknightsSimulation/scenes/sim_machine_boss_enemy.tscn",
+        "AnimationState": "SetupAnimationState(controller, \"Idle\", \"Die\", false, null, false, null, false)"
+      },
+      "validation": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "token_10066_closur_ourbase.png: unpremultiplied alpha (removed dark fringes)"
+        ],
+        "godot": {
+          "ok": true,
+          "import_code": 0,
+          "checked": 1,
+          "failed": [],
+          "output": "SPINE_FORGE_OK res://ArknightsSimulation/images/char/sim_machine_boss/sim_machine_boss.tres anims=[\"Default\", \"Die\", \"Idle\", \"Start\"]\nSPINE_FORGE_DONE failed=0"
+        }
+      },
+      "generated_at": "2026-12-07T21:28:35.215584+00:00"
+    },
+    {
+      "id": "enemy_2046_smwar",
+      "display_name": "",
+      "source_root": "enemy_spine",
+      "source_url": "https://torappu.prts.wiki/asset?path=raw/enemy_spine/enemy_2046_smwar",
+      "kind": "enemy",
+      "slug": "sami_war_soldier",
+      "node_name": "SamiWarSoldier",
+      "skin": "—",
+      "mod_id": "ArknightsSimulation",
+      "spine_version": "4.2.11",
+      "parts": {
+        "front": {
+          "source_spine": "3.8.99",
+          "animations": [
+            "Attack_A",
+            "Attack_B",
+            "Default",
+            "Die",
+            "Idle",
+            "Move"
+          ],
+          "skins": [
+            "default"
+          ],
+          "cloned": {},
+          "atlas": "res://ArknightsSimulation/images/char/sami_war_soldier/front/enemy_2046_smwar.atlas",
+          "atlas_source": "own",
+          "skel": "res://ArknightsSimulation/images/char/sami_war_soldier/front/enemy_2046_smwar.skel",
+          "tres": "res://ArknightsSimulation/images/char/sami_war_soldier/sami_war_soldier.tres",
+          "skeleton_box": {
+            "x": -278.27,
+            "y": -0.52719,
+            "width": 500.5,
+            "height": 434.0
+          },
+          "baked_visibility": {},
+          "rotation_keys_unwrapped": 9,
+          "rotation_keys_restored": 0,
+          "textures_unpremultiplied": [
+            "enemy_2046_smwar.png"
+          ],
+          "deform_keyframes_lost": 0,
+          "deform_vertices_lost": 0,
+          "deform_keyframes_restored": 0,
+          "deform_stats_source": {
+            "total": 182,
+            "nonempty": 27,
+            "vertices": 812
+          },
+          "deform_stats_output": {
+            "total": 182,
+            "nonempty": 27,
+            "vertices": 812
+          },
+          "warnings": [
+            "enemy_2046_smwar.png: unpremultiplied alpha (removed dark fringes)"
+          ]
+        }
+      },
+      "scenes": {
+        "enemy": "res://ArknightsSimulation/scenes/sami_war_soldier_enemy.tscn"
+      },
+      "usage": {
+        "kind": "enemy",
+        "CustomVisualPath": "res://ArknightsSimulation/scenes/sami_war_soldier_enemy.tscn",
+        "AnimationState": "SetupAnimationState(controller, \"Idle\", \"Die\", false, null, false, null, false)"
+      },
+      "validation": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "enemy_2046_smwar.png: unpremultiplied alpha (removed dark fringes)"
+        ],
+        "godot": {
+          "ok": true,
+          "import_code": 0,
+          "checked": 1,
+          "failed": [],
+          "output": "SPINE_FORGE_OK res://ArknightsSimulation/images/char/sami_war_soldier/sami_war_soldier.tres anims=[\"Attack_A\", \"Attack_B\", \"Default\", \"Die\", \"Idle\", \"Move\"]\nSPINE_FORGE_DONE failed=0"
+        }
+      },
+      "generated_at": "2026-12-07T21:59:02.859456+00:00"
+    },
+    {
+      "id": "enemy_1433_dsbasi_2",
+      "display_name": "",
+      "source_root": "enemy_spine",
+      "source_url": "https://torappu.prts.wiki/asset?path=raw/enemy_spine/enemy_1433_dsbasi_2",
+      "kind": "enemy",
+      "slug": "dsbasi",
+      "node_name": "Dsbasi",
+      "skin": "—",
+      "mod_id": "ArknightsSimulation",
+      "spine_version": "4.2.11",
+      "parts": {
+        "front": {
+          "source_spine": "3.8.99",
+          "animations": [
+            "Attack",
+            "Default",
+            "Die",
+            "Idle",
+            "Move"
+          ],
+          "skins": [
+            "default"
+          ],
+          "cloned": {},
+          "atlas": "res://ArknightsSimulation/images/char/dsbasi/front/enemy_1433_dsbasi_2.atlas",
+          "atlas_source": "own",
+          "skel": "res://ArknightsSimulation/images/char/dsbasi/front/enemy_1433_dsbasi_2.skel",
+          "tres": "res://ArknightsSimulation/images/char/dsbasi/dsbasi.tres",
+          "skeleton_box": {
+            "x": 0.0,
+            "y": 0.0,
+            "width": 0.0,
+            "height": 0.0
+          },
+          "baked_visibility": {},
+          "rotation_keys_unwrapped": 0,
+          "rotation_keys_restored": 0,
+          "textures_unpremultiplied": [
+            "enemy_1433_dsbasi_2.png"
+          ],
+          "deform_keyframes_lost": 0,
+          "deform_vertices_lost": 0,
+          "deform_keyframes_restored": 0,
+          "deform_stats_source": {
+            "total": 5,
+            "nonempty": 0,
+            "vertices": 0
+          },
+          "deform_stats_output": {
+            "total": 5,
+            "nonempty": 0,
+            "vertices": 0
+          },
+          "warnings": [
+            "enemy_1433_dsbasi_2.png: unpremultiplied alpha (removed dark fringes)"
+          ]
+        }
+      },
+      "scenes": {
+        "enemy": "res://ArknightsSimulation/scenes/dsbasi_enemy.tscn"
+      },
+      "usage": {
+        "kind": "enemy",
+        "CustomVisualPath": "res://ArknightsSimulation/scenes/dsbasi_enemy.tscn",
+        "AnimationState": "SetupAnimationState(controller, \"Idle\", \"Die\", false, null, false, \"Attack\", false)"
+      },
+      "validation": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "enemy_1433_dsbasi_2.png: unpremultiplied alpha (removed dark fringes)"
+        ],
+        "godot": {
+          "ok": true,
+          "import_code": 0,
+          "checked": 1,
+          "failed": [],
+          "output": "SPINE_FORGE_OK res://ArknightsSimulation/images/char/dsbasi/dsbasi.tres anims=[\"Attack\", \"Default\", \"Die\", \"Idle\", \"Move\"]\nSPINE_FORGE_DONE failed=0"
+        }
+      },
+      "generated_at": "2026-12-07T22:06:44.640476+00:00"
+    },
+    {
+      "id": "enemy_1062_rager_2",
+      "display_name": "",
+      "source_root": "enemy_spine",
+      "source_url": "https://torappu.prts.wiki/asset?path=raw/enemy_spine/enemy_1062_rager_2",
+      "kind": "enemy",
+      "slug": "rager",
+      "node_name": "Rager",
+      "skin": "—",
+      "mod_id": "ArknightsSimulation",
+      "spine_version": "4.2.11",
+      "parts": {
+        "front": {
+          "source_spine": "3.8.99",
+          "animations": [
+            "Attack",
+            "Default",
+            "Die",
+            "Idle",
+            "Move"
+          ],
+          "skins": [
+            "default"
+          ],
+          "cloned": {},
+          "atlas": "res://ArknightsSimulation/images/char/rager/front/enemy_1062_rager_2.atlas",
+          "atlas_source": "own",
+          "skel": "res://ArknightsSimulation/images/char/rager/front/enemy_1062_rager_2.skel",
+          "tres": "res://ArknightsSimulation/images/char/rager/rager.tres",
+          "skeleton_box": {
+            "x": -187.59,
+            "y": -2.59,
+            "width": 319.0,
+            "height": 364.17
+          },
+          "baked_visibility": {},
+          "rotation_keys_unwrapped": 11,
+          "rotation_keys_restored": 0,
+          "textures_unpremultiplied": [
+            "enemy_1062_rager_2.png"
+          ],
+          "deform_keyframes_lost": 0,
+          "deform_vertices_lost": 0,
+          "deform_keyframes_restored": 0,
+          "deform_stats_source": {
+            "total": 29,
+            "nonempty": 12,
+            "vertices": 1116
+          },
+          "deform_stats_output": {
+            "total": 29,
+            "nonempty": 12,
+            "vertices": 1116
+          },
+          "warnings": [
+            "enemy_1062_rager_2.png: unpremultiplied alpha (removed dark fringes)"
+          ]
+        }
+      },
+      "scenes": {
+        "enemy": "res://ArknightsSimulation/scenes/rager_enemy.tscn"
+      },
+      "usage": {
+        "kind": "enemy",
+        "CustomVisualPath": "res://ArknightsSimulation/scenes/rager_enemy.tscn",
+        "AnimationState": "SetupAnimationState(controller, \"Idle\", \"Die\", false, null, false, \"Attack\", false)"
+      },
+      "validation": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "enemy_1062_rager_2.png: unpremultiplied alpha (removed dark fringes)"
+        ],
+        "godot": {
+          "ok": true,
+          "import_code": 0,
+          "checked": 1,
+          "failed": [],
+          "output": "SPINE_FORGE_OK res://ArknightsSimulation/images/char/rager/rager.tres anims=[\"Attack\", \"Default\", \"Die\", \"Idle\", \"Move\"]\nSPINE_FORGE_DONE failed=0"
+        }
+      },
+      "generated_at": "2026-12-07T22:06:59.695434+00:00"
+    },
+    {
+      "id": "enemy_1063_rageth_2",
+      "display_name": "",
+      "source_root": "enemy_spine",
+      "source_url": "https://torappu.prts.wiki/asset?path=raw/enemy_spine/enemy_1063_rageth_2",
+      "kind": "enemy",
+      "slug": "rageth",
+      "node_name": "Rageth",
+      "skin": "—",
+      "mod_id": "ArknightsSimulation",
+      "spine_version": "4.2.11",
+      "parts": {
+        "front": {
+          "source_spine": "3.8.99",
+          "animations": [
+            "Attack",
+            "Default",
+            "Die",
+            "Idle",
+            "Move"
+          ],
+          "skins": [
+            "default"
+          ],
+          "cloned": {},
+          "atlas": "res://ArknightsSimulation/images/char/rageth/front/enemy_1063_rageth_2.atlas",
+          "atlas_source": "own",
+          "skel": "res://ArknightsSimulation/images/char/rageth/front/enemy_1063_rageth_2.skel",
+          "tres": "res://ArknightsSimulation/images/char/rageth/rageth.tres",
+          "skeleton_box": {
+            "x": -259.94,
+            "y": -2.01,
+            "width": 395.0,
+            "height": 362.5
+          },
+          "baked_visibility": {},
+          "rotation_keys_unwrapped": 18,
+          "rotation_keys_restored": 0,
+          "textures_unpremultiplied": [
+            "enemy_1063_rageth_2.png"
+          ],
+          "deform_keyframes_lost": 0,
+          "deform_vertices_lost": 0,
+          "deform_keyframes_restored": 0,
+          "deform_stats_source": {
+            "total": 43,
+            "nonempty": 16,
+            "vertices": 400
+          },
+          "deform_stats_output": {
+            "total": 43,
+            "nonempty": 16,
+            "vertices": 400
+          },
+          "warnings": [
+            "enemy_1063_rageth_2.png: unpremultiplied alpha (removed dark fringes)"
+          ]
+        }
+      },
+      "scenes": {
+        "enemy": "res://ArknightsSimulation/scenes/rageth_enemy.tscn"
+      },
+      "usage": {
+        "kind": "enemy",
+        "CustomVisualPath": "res://ArknightsSimulation/scenes/rageth_enemy.tscn",
+        "AnimationState": "SetupAnimationState(controller, \"Idle\", \"Die\", false, null, false, \"Attack\", false)"
+      },
+      "validation": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "enemy_1063_rageth_2.png: unpremultiplied alpha (removed dark fringes)"
+        ],
+        "godot": {
+          "ok": true,
+          "import_code": 0,
+          "checked": 1,
+          "failed": [],
+          "output": "SPINE_FORGE_OK res://ArknightsSimulation/images/char/rageth/rageth.tres anims=[\"Attack\", \"Default\", \"Die\", \"Idle\", \"Move\"]\nSPINE_FORGE_DONE failed=0"
+        }
+      },
+      "generated_at": "2026-12-07T22:07:15.558232+00:00"
+    }
+  ],
+  "updated_at": "2026-12-07T22:07:15.558828+00:00"
+}

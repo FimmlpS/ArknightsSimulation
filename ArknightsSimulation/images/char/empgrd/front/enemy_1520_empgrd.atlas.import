@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://7wu2y3r2i440"
+path="res://.godot/imported/enemy_1520_empgrd.atlas-98f8826eb68f385656da75b0eeea72cb.spatlas"
+
+[deps]
+
+source_file="res://ArknightsSimulation/images/char/empgrd/front/enemy_1520_empgrd.atlas"
+dest_files=["res://.godot/imported/enemy_1520_empgrd.atlas-98f8826eb68f385656da75b0eeea72cb.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"

@@ -1,0 +1,10 @@
+act 2
+room boss
+wait combat-started
+kill all
+wait 10
+simclick
+wait 0.15
+screenshot p8_transition_mid
+wait 2
+screenshot p8_transition_after

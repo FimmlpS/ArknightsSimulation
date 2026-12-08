@@ -1,0 +1,28 @@
+16:54:00.838 [INFO] [Scenario] Starting scenario 'failure' from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/failure.txt
+16:54:00.850 [INFO] [Scenario] Parsed 13 statements from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/failure.txt
+16:54:00.850 [INFO] [Scenario] FastMode=Normal
+16:54:00.852 [INFO] [Scenario] Starting run with seed=33
+16:54:06.319 [INFO] [Scenario] Run started
+16:54:06.321 [INFO] [Scenario] Line 2: act 2
+16:54:06.324 [INFO] [Scenario] Line 2: Navigated to act '2'.
+16:54:08.283 [INFO] [Scenario] Line 3: simenter
+16:54:08.293 [INFO] [Scenario] Line 3: entering simulation hub
+16:54:09.289 [INFO] [Scenario] Line 4: wait 1s
+16:54:10.291 [INFO] [Scenario] Line 5: simdamage 60
+16:54:10.293 [INFO] [Scenario] Line 5: damaged 60
+16:54:10.305 [INFO] [Scenario] Line 6: simstatus
+16:54:10.306 [INFO] [Scenario] Line 6: act=1 room=Event combat=False overlay=null tokens=0 wins=0/0/0 failed=False pool='' hp=20/80 hub=True
+16:54:10.322 [INFO] [Scenario] Line 7: simboss
+16:54:10.328 [INFO] [Scenario] Line 7: boss battle started
+16:54:10.340 [INFO] [Scenario] Line 8: wait combat-started
+16:54:14.500 [INFO] [Scenario] Line 9: endturn
+16:54:14.536 [INFO] [Scenario] Line 10: wait turn-started
+16:54:18.734 [INFO] [Scenario] Line 11: endturn
+16:54:18.748 [INFO] [Scenario] Line 12: wait 10s
+16:54:28.748 [INFO] [Scenario] Line 13: screenshot p2_failure
+16:54:28.751 [INFO] [Scenario] Line 13: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-165428-748-p2_failure.png
+16:54:29.287 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-165428-748-p2_failure.png
+16:54:29.290 [INFO] [Scenario] Line 14: simstatus
+16:54:29.290 [INFO] [Scenario] Line 14: act=1 room=Event combat=False overlay=null tokens=0 wins=0/0/0 failed=True pool='ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER,ARKNIGHTSSIMULATION-WOOD_CRACK_ENCOUNTER' hp=80/80 hub=True
+16:54:29.304 [INFO] [Scenario] Scenario completed successfully: failure
+16:54:29.304 [INFO] [Scenario] Quitting game with exit code 0

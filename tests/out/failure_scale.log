@@ -1,0 +1,21 @@
+17:12:34.795 [INFO] [Scenario] Starting scenario 'failure' from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/failure.txt
+17:12:34.805 [INFO] [Scenario] Parsed 13 statements from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/failure.txt
+17:12:34.806 [INFO] [Scenario] FastMode=Normal
+17:12:34.808 [INFO] [Scenario] Starting run with seed=46
+17:12:40.079 [INFO] [Scenario] Run started
+17:12:40.081 [INFO] [Scenario] Line 2: act 2
+17:12:40.084 [INFO] [Scenario] Line 2: Navigated to act '2'.
+17:12:42.043 [INFO] [Scenario] Line 3: simenter
+17:12:42.053 [INFO] [Scenario] Line 3: entering simulation hub
+17:12:43.053 [INFO] [Scenario] Line 4: wait 1s
+17:12:44.054 [INFO] [Scenario] Line 5: simdamage 60
+17:12:44.056 [INFO] [Scenario] Line 5: damaged 60
+17:12:44.069 [INFO] [Scenario] Line 6: simstatus
+17:12:44.069 [INFO] [Scenario] Line 6: act=1 room=Event combat=False overlay=null tokens=0 wins=0/0/0 failed=False pool='' hp=20/80 hub=True
+17:12:44.085 [INFO] [Scenario] Line 7: simboss
+17:12:44.091 [INFO] [Scenario] Line 7: boss battle started
+17:12:44.103 [INFO] [Scenario] Line 8: wait combat-started
+17:12:48.947 [INFO] [Scenario] Line 9: endturn
+17:12:48.981 [INFO] [Scenario] Line 10: wait turn-started
+17:12:50.796 [ERROR] [Scenario] Scenario failed: Line 10: combat ended before 'turn-started' came true.
+17:12:50.797 [INFO] [Scenario] Quitting game with exit code 1

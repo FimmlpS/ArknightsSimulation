@@ -1,0 +1,14 @@
+{
+  "ARKNIGHTSSIMULATION-WILL_OF_SAMI_ENCOUNTER.title": "萨米的意志",
+  "ARKNIGHTSSIMULATION-WILL_OF_SAMI_ENCOUNTER.loss": "{character}被[gold]{encounter}[/gold]吞没了。",
+  "ARKNIGHTSSIMULATION-WOOD_CRACK_ENCOUNTER.title": "“木裂”埃克提尔尼尔",
+  "ARKNIGHTSSIMULATION-WOOD_CRACK_ENCOUNTER.loss": "{character}被[gold]{encounter}[/gold]撕碎了。",
+  "ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER.title": "无垠回荡克雷松",
+  "ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER.loss": "{character}在[gold]{encounter}[/gold]的回荡中迷失了。",
+  "ARKNIGHTSSIMULATION-EMPGRD_ENCOUNTER.title": "“皇帝的利刃”，追猎者",
+  "ARKNIGHTSSIMULATION-EMPGRD_ENCOUNTER.loss": "{character}被[gold]{encounter}[/gold]追猎至死。",
+  "ARKNIGHTSSIMULATION-DSBISH_ENCOUNTER.title": "玛利图斯，“海嗣”",
+  "ARKNIGHTSSIMULATION-DSBISH_ENCOUNTER.loss": "{character}被[gold]{encounter}[/gold]同化了。",
+  "ARKNIGHTSSIMULATION-SMEPHI_ENCOUNTER.title": "梅菲斯特，“歌者”",
+  "ARKNIGHTSSIMULATION-SMEPHI_ENCOUNTER.loss": "{character}在[gold]{encounter}[/gold]的歌声中沉眠。"
+}

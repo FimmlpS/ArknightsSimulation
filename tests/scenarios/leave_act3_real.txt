@@ -1,0 +1,16 @@
+act 2
+room boss
+wait combat-started
+kill all
+wait 10
+simclick
+wait 4
+screenshot real_hub_before_leave
+simleave
+wait 1
+screenshot real_leave_10
+wait 1
+screenshot real_leave_20
+wait 2
+screenshot real_leave_40
+simstatus

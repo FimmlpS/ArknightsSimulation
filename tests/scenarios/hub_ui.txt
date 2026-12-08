@@ -1,0 +1,16 @@
+# P1 UI capture: boss reward button -> hub
+act 2
+room boss
+wait combat-started
+damage 20 0
+kill all
+wait 10
+screenshot p1_reward
+simstatus
+simclick
+wait 5
+screenshot p1_hub
+simstatus
+simleave
+wait 5
+simstatus

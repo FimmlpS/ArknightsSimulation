@@ -1,0 +1,37 @@
+17:26:26.349 [INFO] [Scenario] Starting scenario 'fail_shop' from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/fail_shop.txt
+17:26:26.360 [INFO] [Scenario] Parsed 17 statements from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/fail_shop.txt
+17:26:26.361 [INFO] [Scenario] FastMode=Normal
+17:26:26.362 [INFO] [Scenario] Starting run with seed=58
+17:26:31.704 [INFO] [Scenario] Run started
+17:26:31.706 [INFO] [Scenario] Line 1: act 2
+17:26:31.708 [INFO] [Scenario] Line 1: Navigated to act '2'.
+17:26:33.731 [INFO] [Scenario] Line 2: simenter
+17:26:33.741 [INFO] [Scenario] Line 2: entering simulation hub
+17:26:34.741 [INFO] [Scenario] Line 3: wait 1s
+17:26:35.742 [INFO] [Scenario] Line 4: simtokens 300
+17:26:35.743 [INFO] [Scenario] Line 4: tokens=300
+17:26:35.757 [INFO] [Scenario] Line 5: simshop
+17:26:35.914 [INFO] [Scenario] Line 5: shop opened
+17:26:35.925 [INFO] [Scenario] Line 6: wait 1s
+17:26:36.926 [INFO] [Scenario] Line 7: simbuy card0
+17:26:36.950 [INFO] [Scenario] Line 7: bought card 0
+17:26:36.956 [INFO] [Scenario] Line 8: simbuy 0
+17:26:36.982 [INFO] [Scenario] Line 8: bought slot 0
+17:26:36.991 [INFO] [Scenario] Line 9: simboss
+17:26:36.997 [INFO] [Scenario] Line 9: boss battle started
+17:26:37.006 [INFO] [Scenario] Line 10: wait combat-started
+17:26:41.404 [INFO] [Scenario] Line 11: damage 100 0
+17:26:41.440 [INFO] [Scenario] Line 11: Damaged: [PLAYER]
+17:26:41.660 [INFO] [Scenario] Line 12: wait 10s
+17:26:51.665 [INFO] [Scenario] Line 13: simstatus
+17:26:51.666 [INFO] [Scenario] Line 13: act=1 room=Event combat=False overlay=null tokens=200 wins=0/0/0 failed=True pool='ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER,ARKNIGHTSSIMULATION-WILL_OF_SAMI_ENCOUNTER' hp=87/87 hub=True
+17:26:51.679 [INFO] [Scenario] Line 14: simshop
+17:26:51.689 [INFO] [Scenario] Line 14: shop opened
+17:26:51.696 [INFO] [Scenario] Line 15: wait 1s
+17:26:52.698 [INFO] [Scenario] Line 16: screenshot fail_shop
+17:26:52.700 [INFO] [Scenario] Line 16: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-172652-698-fail_shop.png
+17:26:52.967 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-172652-698-fail_shop.png
+17:26:52.971 [INFO] [Scenario] Line 17: simstatus
+17:26:52.971 [INFO] [Scenario] Line 17: act=1 room=Event combat=False overlay=null tokens=200 wins=0/0/0 failed=True pool='ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER,ARKNIGHTSSIMULATION-WILL_OF_SAMI_ENCOUNTER' hp=87/87 hub=True
+17:26:52.984 [INFO] [Scenario] Scenario completed successfully: fail_shop
+17:26:52.985 [INFO] [Scenario] Quitting game with exit code 0

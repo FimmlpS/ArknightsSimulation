@@ -1,0 +1,6 @@
+act 2
+fight KAISER_CRAB_BOSS
+wait combat-started
+wait 3
+screenshot crab_ref
+simstatus

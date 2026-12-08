@@ -1,0 +1,6 @@
+16:46:26.514 [INFO] [Scenario] Starting scenario 'shop_cards' from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/shop_cards.txt
+16:46:26.526 [INFO] [Scenario] Parsed 15 statements from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/shop_cards.txt
+16:46:26.527 [INFO] [Scenario] FastMode=Normal
+16:46:26.529 [INFO] [Scenario] Starting run with seed=31
+16:48:26.868 [ERROR] [Scenario] Scenario failed: Starting the run did not complete within 120s.
+16:48:26.868 [INFO] [Scenario] Quitting game with exit code 2

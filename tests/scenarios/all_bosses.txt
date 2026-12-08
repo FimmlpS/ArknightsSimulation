@@ -1,0 +1,25 @@
+# P4: render/smoke all remaining bosses
+fight ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER
+wait combat-started
+wait 2
+screenshot p6_cresson
+simstatus
+kill all
+wait 5
+fight ARKNIGHTSSIMULATION-DSBISH_ENCOUNTER
+wait combat-started
+wait 2
+screenshot p6_dsbish
+simstatus
+kill all
+wait 5
+fight ARKNIGHTSSIMULATION-SMEPHI_ENCOUNTER
+wait combat-started
+wait 2
+screenshot p6_smephi
+simstatus
+kill all
+wait 4
+kill all
+wait 5
+simstatus

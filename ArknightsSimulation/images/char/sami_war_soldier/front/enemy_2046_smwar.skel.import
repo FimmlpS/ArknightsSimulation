@@ -1,0 +1,14 @@
+[remap]
+
+importer="spine.skel"
+type="SpineSkeletonFileResource"
+uid="uid://ksco8mdi7bm6"
+path="res://.godot/imported/enemy_2046_smwar.skel-e77caefeb2605dd0caa97b5ae03dfb3a.spskel"
+
+[deps]
+
+source_file="res://ArknightsSimulation/images/char/sami_war_soldier/front/enemy_2046_smwar.skel"
+dest_files=["res://.godot/imported/enemy_2046_smwar.skel-e77caefeb2605dd0caa97b5ae03dfb3a.spskel"]
+
+[params]
+

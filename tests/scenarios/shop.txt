@@ -1,0 +1,16 @@
+act 2
+simenter
+wait 1
+simtokens 300
+simshop
+wait 1
+screenshot p3_shop
+simstatus
+simbuy 0
+wait 1
+screenshot p3_shop_after
+simbuy heal
+simrefresh
+wait 1
+screenshot p3_shop_refresh
+simstatus

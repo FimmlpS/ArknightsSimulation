@@ -1,0 +1,4 @@
+17:07:54.926 [INFO] [Scenario] Starting scenario 'fail_shop' from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/fail_shop.txt
+17:07:54.937 [INFO] [Scenario] Parsed 22 statements from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/fail_shop.txt
+17:07:54.937 [INFO] [Scenario] FastMode=Normal
+17:07:54.939 [INFO] [Scenario] Starting run with seed=33

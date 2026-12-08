@@ -1,0 +1,10 @@
+# P2: last player lethal hit -> failure -> return to hub, battles locked
+act 2
+simenter
+wait 1
+simboss
+wait combat-started
+damage 100 0
+wait 8
+screenshot p2_failure
+simstatus

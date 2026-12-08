@@ -1,0 +1,40 @@
+18:05:33.863 [INFO] [Scenario] Starting scenario 'cresson_formation' from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/cresson_formation.txt
+18:05:33.875 [INFO] [Scenario] Parsed 20 statements from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/cresson_formation.txt
+18:05:33.876 [INFO] [Scenario] FastMode=Normal
+18:05:33.878 [INFO] [Scenario] Starting run with seed=63
+18:05:39.257 [INFO] [Scenario] Run started
+18:05:39.259 [INFO] [Scenario] Line 1: fight ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER
+18:05:39.281 [INFO] [Scenario] Line 1: Jumped to encounter: 'ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER' (rng seed 153943636637584343)
+18:05:40.357 [INFO] [Scenario] Line 2: wait combat-started
+18:05:43.770 [INFO] [Scenario] Line 3: godmode
+18:05:43.773 [INFO] [Scenario] Line 3: Godmode activated!
+18:05:44.533 [INFO] [Scenario] Line 4: wait 1s
+18:05:45.534 [INFO] [Scenario] Line 5: screenshot cresson_form_0
+18:05:45.536 [INFO] [Scenario] Line 5: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-180545-534-cresson_form_0.png
+18:05:46.573 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-180545-534-cresson_form_0.png
+18:05:46.577 [INFO] [Scenario] Line 6: endturn
+18:05:46.603 [INFO] [Scenario] Line 7: wait turn-started
+18:05:53.854 [INFO] [Scenario] Line 8: endturn
+18:05:53.865 [INFO] [Scenario] Line 9: wait turn-started
+18:06:02.582 [INFO] [Scenario] Line 10: screenshot cresson_form_2
+18:06:02.582 [INFO] [Scenario] Line 10: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-180602-582-cresson_form_2.png
+18:06:03.611 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-180602-582-cresson_form_2.png
+18:06:03.614 [INFO] [Scenario] Line 11: endturn
+18:06:03.628 [INFO] [Scenario] Line 12: wait turn-started
+18:06:11.196 [INFO] [Scenario] Line 13: screenshot cresson_form_3
+18:06:11.196 [INFO] [Scenario] Line 13: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-180611-196-cresson_form_3.png
+18:06:12.248 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-180611-196-cresson_form_3.png
+18:06:12.252 [INFO] [Scenario] Line 14: endturn
+18:06:12.266 [INFO] [Scenario] Line 15: wait turn-started
+18:06:20.457 [INFO] [Scenario] Line 16: screenshot cresson_form_4
+18:06:20.457 [INFO] [Scenario] Line 16: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-180620-457-cresson_form_4.png
+18:06:21.505 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-180620-457-cresson_form_4.png
+18:06:21.509 [INFO] [Scenario] Line 17: endturn
+18:06:21.522 [INFO] [Scenario] Line 18: wait turn-started
+18:06:29.737 [INFO] [Scenario] Line 19: screenshot cresson_form_5
+18:06:29.737 [INFO] [Scenario] Line 19: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-180629-737-cresson_form_5.png
+18:06:30.795 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-180629-737-cresson_form_5.png
+18:06:30.798 [INFO] [Scenario] Line 20: simstatus
+18:06:30.800 [INFO] [Scenario] Line 20: act=0 room=Boss combat=True overlay=null tokens=0 wins=0/0/0 failed=False pool='' hp=80/80 hub=False
+18:06:30.812 [INFO] [Scenario] Scenario completed successfully: cresson_formation
+18:06:30.812 [INFO] [Scenario] Quitting game with exit code 0

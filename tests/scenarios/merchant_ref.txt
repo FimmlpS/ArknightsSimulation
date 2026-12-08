@@ -1,0 +1,5 @@
+act 2
+room shop
+wait 8
+screenshot merchant_ref
+wait 2

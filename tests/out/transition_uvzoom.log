@@ -1,0 +1,25 @@
+00:18:54.171 [INFO] [Scenario] Starting scenario 'transition' from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/transition.txt
+00:18:54.182 [INFO] [Scenario] Parsed 10 statements from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/transition.txt
+00:18:54.182 [INFO] [Scenario] FastMode=Normal
+00:18:54.184 [INFO] [Scenario] Starting run with seed=83
+00:18:59.587 [INFO] [Scenario] Run started
+00:18:59.589 [INFO] [Scenario] Line 1: act 2
+00:18:59.591 [INFO] [Scenario] Line 1: Navigated to act '2'.
+00:19:01.564 [INFO] [Scenario] Line 2: room boss
+00:19:01.575 [INFO] [Scenario] Line 2: Jumped to room: 'Boss'
+00:19:02.518 [INFO] [Scenario] Line 3: wait combat-started
+00:19:04.843 [INFO] [Scenario] Line 4: kill all
+00:19:04.905 [INFO] [Scenario] Line 4: Killed: [THE_INSATIABLE]
+00:19:04.915 [INFO] [Scenario] Line 5: wait 10s
+00:19:14.916 [INFO] [Scenario] Line 6: simclick
+00:19:14.920 [INFO] [Scenario] Line 6: clicked enter-simulation button
+00:19:15.045 [INFO] [Scenario] Line 7: wait 0.15s
+00:19:15.197 [INFO] [Scenario] Line 8: screenshot p8_transition_mid
+00:19:15.199 [INFO] [Scenario] Line 8: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261209-001915-197-p8_transition_mid.png
+00:19:16.045 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261209-001915-197-p8_transition_mid.png
+00:19:16.049 [INFO] [Scenario] Line 9: wait 2s
+00:19:18.056 [INFO] [Scenario] Line 10: screenshot p8_transition_after
+00:19:18.056 [INFO] [Scenario] Line 10: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261209-001918-056-p8_transition_after.png
+00:19:18.628 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261209-001918-056-p8_transition_after.png
+00:19:18.632 [INFO] [Scenario] Scenario completed successfully: transition
+00:19:18.632 [INFO] [Scenario] Quitting game with exit code 0

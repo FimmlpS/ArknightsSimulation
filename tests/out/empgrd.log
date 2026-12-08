@@ -1,0 +1,33 @@
+06:36:06.217 [INFO] [Scenario] Starting scenario 'empgrd' from D:\SlayTheSpireMod2\ArknightsSimulation\tests\scenarios\empgrd.txt
+06:36:06.226 [INFO] [Scenario] Parsed 15 statements from D:\SlayTheSpireMod2\ArknightsSimulation\tests\scenarios\empgrd.txt
+06:36:06.227 [INFO] [Scenario] FastMode=Normal
+06:36:06.228 [INFO] [Scenario] Starting run with seed=1
+06:36:11.548 [INFO] [Scenario] Run started
+06:36:11.549 [INFO] [Scenario] Line 1: act 3
+06:36:11.552 [INFO] [Scenario] Line 1: Navigated to act '3'.
+06:36:13.555 [INFO] [Scenario] Line 2: simenter
+06:36:13.565 [INFO] [Scenario] Line 2: entering simulation hub
+06:36:14.507 [INFO] [Scenario] Line 3: wait 1s
+06:36:15.507 [INFO] [Scenario] Line 4: simstatus
+06:36:15.508 [INFO] [Scenario] Line 4: act=2 room=Event combat=False overlay=null tokens=0 wins=0/0/0 failed=False pool='' hp=80/80 hub=True
+06:36:15.523 [INFO] [Scenario] Line 5: simboss
+06:36:15.528 [INFO] [Scenario] Line 5: boss battle started
+06:36:15.540 [INFO] [Scenario] Line 6: wait combat-started
+06:36:20.519 [INFO] [Scenario] Line 7: wait 2s
+06:36:22.527 [INFO] [Scenario] Line 8: screenshot p5_empgrd
+06:36:22.530 [INFO] [Scenario] Line 8: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-063622-528-p5_empgrd.png
+06:36:23.784 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-063622-528-p5_empgrd.png
+06:36:23.787 [INFO] [Scenario] Line 9: simstatus
+06:36:23.787 [INFO] [Scenario] Line 9: act=2 room=Boss combat=True overlay=null tokens=0 wins=0/0/0 failed=False pool='ARKNIGHTSSIMULATION-DSBISH_ENCOUNTER,ARKNIGHTSSIMULATION-SMEPHI_ENCOUNTER' hp=80/80 hub=False
+06:36:23.801 [INFO] [Scenario] Line 10: kill all
+06:36:23.811 [INFO] [Scenario] Line 10: Killed: [ARKNIGHTSSIMULATION-EMPGRD]
+06:36:23.819 [INFO] [Scenario] Line 11: wait 4s
+06:36:27.827 [INFO] [Scenario] Line 12: simstatus
+06:36:27.827 [INFO] [Scenario] Line 12: act=2 room=Boss combat=True overlay=null tokens=0 wins=0/0/0 failed=False pool='ARKNIGHTSSIMULATION-DSBISH_ENCOUNTER,ARKNIGHTSSIMULATION-SMEPHI_ENCOUNTER' hp=80/80 hub=False
+06:36:27.842 [INFO] [Scenario] Line 13: kill all
+06:36:27.881 [INFO] [Scenario] Line 13: Killed: [ARKNIGHTSSIMULATION-EMPGRD]
+06:36:27.891 [INFO] [Scenario] Line 14: wait 8s
+06:36:35.897 [INFO] [Scenario] Line 15: simstatus
+06:36:35.897 [INFO] [Scenario] Line 15: act=2 room=Event combat=False overlay=null tokens=70 wins=0/0/1 failed=False pool='ARKNIGHTSSIMULATION-DSBISH_ENCOUNTER,ARKNIGHTSSIMULATION-SMEPHI_ENCOUNTER' hp=80/80 hub=True
+06:36:35.913 [INFO] [Scenario] Scenario completed successfully: empgrd
+06:36:35.913 [INFO] [Scenario] Quitting game with exit code 0

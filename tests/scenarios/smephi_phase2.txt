@@ -1,0 +1,9 @@
+fight ARKNIGHTSSIMULATION-SMEPHI_ENCOUNTER
+wait combat-started
+wait 2
+kill all
+wait 4
+screenshot p10_smephi_phase2
+simstatus
+kill all
+wait 5

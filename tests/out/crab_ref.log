@@ -1,0 +1,18 @@
+17:02:42.742 [INFO] [Scenario] Starting scenario 'crab_ref' from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/crab_ref.txt
+17:02:42.753 [INFO] [Scenario] Parsed 6 statements from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/crab_ref.txt
+17:02:42.753 [INFO] [Scenario] FastMode=Normal
+17:02:42.755 [INFO] [Scenario] Starting run with seed=41
+17:02:48.221 [INFO] [Scenario] Run started
+17:02:48.223 [INFO] [Scenario] Line 1: act 2
+17:02:48.225 [INFO] [Scenario] Line 1: Navigated to act '2'.
+17:02:50.189 [INFO] [Scenario] Line 2: fight KAISER_CRAB_BOSS
+17:02:50.200 [INFO] [Scenario] Line 2: Jumped to encounter: 'KAISER_CRAB_BOSS' (rng seed 16393080197633779320)
+17:02:51.221 [INFO] [Scenario] Line 3: wait combat-started
+17:02:53.546 [INFO] [Scenario] Line 4: wait 3s
+17:02:56.549 [INFO] [Scenario] Line 5: screenshot crab_ref
+17:02:56.551 [INFO] [Scenario] Line 5: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-170256-549-crab_ref.png
+17:02:57.812 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261208-170256-549-crab_ref.png
+17:02:57.816 [INFO] [Scenario] Line 6: simstatus
+17:02:57.817 [INFO] [Scenario] Line 6: act=1 room=Boss combat=True overlay=null tokens=0 wins=0/0/0 failed=False pool='' hp=80/80 hub=False
+17:02:57.829 [INFO] [Scenario] Scenario completed successfully: crab_ref
+17:02:57.830 [INFO] [Scenario] Quitting game with exit code 0

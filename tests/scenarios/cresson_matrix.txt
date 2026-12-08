@@ -1,0 +1,12 @@
+fight ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER
+wait combat-started
+wait 3
+screenshot p9_cresson_matrix
+simstatus
+endturn
+wait turn-started
+wait 1
+screenshot p9_cresson_turn2
+simstatus
+kill all
+wait 5

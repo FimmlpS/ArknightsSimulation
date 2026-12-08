@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://dxfsetjktxgf7"
+path="res://.godot/imported/enemy_1062_rager_2.atlas-56dfd8a38f4cf5d9f6cf2383ddf521c5.spatlas"
+
+[deps]
+
+source_file="res://ArknightsSimulation/images/char/rager/front/enemy_1062_rager_2.atlas"
+dest_files=["res://.godot/imported/enemy_1062_rager_2.atlas-56dfd8a38f4cf5d9f6cf2383ddf521c5.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"
