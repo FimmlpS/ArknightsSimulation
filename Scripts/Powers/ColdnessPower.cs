@@ -36,9 +36,11 @@ public sealed class ColdnessPower : CustomPowerModel
     {
         if (target != Owner)
         {
-            return amount;
+            return 0m;
         }
-        return Math.Max(0m, amount - Amount);
+
+        // Additive hooks return a delta, so reduce by up to the remaining damage.
+        return -Math.Min(Amount, amount);
     }
 
     public override async Task AfterCardPlayed(PlayerChoiceContext choiceContext, CardPlay cardPlay)

@@ -50,7 +50,7 @@ public sealed class SimulationAnchorPower : CustomPowerModel
         {
             var roomType = (combatState.RunState.CurrentRoom as CombatRoom)?.Encounter?.RoomType
                 ?? RoomType.Boss;
-            mod.MarkFailed(roomType);
+            mod.MarkFailed(roomType, combatState.RunState.CurrentActIndex);
         }
         SimulationCombatSingleton.CombatFailedThisFight = true;
         SimulationFailureTransition.Begin();

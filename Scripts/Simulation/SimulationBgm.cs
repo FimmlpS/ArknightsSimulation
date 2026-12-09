@@ -9,6 +9,7 @@ namespace ArknightsSimulation.Scripts.Simulation;
 public static class SimulationBgm
 {
     private static AudioStreamPlayer? _player;
+    private static string? _currentFile;
 
     public static void Play(string file)
     {
@@ -16,6 +17,16 @@ public static class SimulationBgm
         {
             return;
         }
+
+        // Room setup and Resume can both call Play for the same hub file. Restarting the
+        // stream cuts the first 1-2 seconds, so keep an already-playing track untouched.
+        if (_currentFile == file && _player != null && GodotObject.IsInstanceValid(_player)
+            && _player.Playing)
+        {
+            MegaCrit.Sts2.Core.Nodes.Audio.NRunMusicController.Instance?.StopMusic();
+            return;
+        }
+
         MegaCrit.Sts2.Core.Nodes.Audio.NRunMusicController.Instance?.StopMusic();
         if (_player == null || !GodotObject.IsInstanceValid(_player))
         {
@@ -44,6 +55,7 @@ public static class SimulationBgm
         _player.VolumeDb = Mathf.LinearToDb(linear * linear);
         _player.Stream = stream;
         _player.Play();
+        _currentFile = file;
     }
 
     public static void Stop()
@@ -52,5 +64,6 @@ public static class SimulationBgm
         {
             _player.Stop();
         }
+        _currentFile = null;
     }
 }

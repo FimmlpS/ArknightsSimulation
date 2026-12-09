@@ -22,6 +22,8 @@ public sealed class BlackSnowCard : CustomCardModel
     {
     }
 
+    protected override void OnUpgrade() => EnergyCost.UpgradeBy(1);
+
     protected override Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
         => Task.CompletedTask;
 
@@ -34,10 +36,24 @@ public sealed class BlackSnowCard : CustomCardModel
         }
 
         var empgrd = CombatState.Enemies.FirstOrDefault(e => e.Monster is Empgrd);
-        if (empgrd?.Monster is Empgrd model && !empgrd.IsDead)
+        if (empgrd?.Monster is Empgrd model && !empgrd.IsDead && !model.HalfDead)
         {
-            await model.Creature.TakeTurn();
-            model.RollMove(CombatState.PlayerCreatures);
+            model.HuntTarget = card.Owner?.Creature;
+            try
+            {
+                await model.Creature.TakeTurn();
+            }
+            finally
+            {
+                model.HuntTarget = null;
+            }
+
+            if (!empgrd.IsDead)
+            {
+                // Roll the new move and refresh the intent icon; RollMove alone leaves the
+                // displayed intent stale after the extra hunt.
+                empgrd.PrepareForNextTurn(CombatState.PlayerCreatures);
+            }
         }
     }
 }

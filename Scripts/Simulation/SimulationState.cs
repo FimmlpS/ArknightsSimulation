@@ -62,7 +62,7 @@ public static class SimulationState
         mod.BossWins = 0;
         mod.BossPool = "";
         mod.ClearFailed();
-        mod.FailureDialogueShown = false;
+        mod.FailureDialogueMask = 0;
         mod.ShopState = "";
         for (var i = 0; i < mod.RecordedHp.Length; i++)
         {
@@ -94,8 +94,8 @@ public static class SimulationState
             if (mod.RecordedHp[i] < 0)
             {
                 mod.RecordedHp[i] = Math.Max(0, (int)player.Creature.CurrentHp);
+                await CreatureCmd.SetCurrentHp(player.Creature, player.Creature.MaxHp);
             }
-            await CreatureCmd.SetCurrentHp(player.Creature, player.Creature.MaxHp);
         }
     }
 

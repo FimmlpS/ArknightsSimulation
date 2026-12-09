@@ -2,6 +2,7 @@ using System.Threading.Tasks;
 using BaseLib.Abstracts;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
+using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Helpers;
 using MegaCrit.Sts2.Core.Rooms;
@@ -42,6 +43,11 @@ public sealed class SimulationCombatSingleton : CustomSingletonModel
                 new ThrowingPlayerChoiceContext(), player.Creature, 1m, player.Creature, null);
         }
 
+        foreach (var enemy in room.CombatState.Enemies)
+        {
+            await ApplyEnemyScaling(enemy);
+        }
+
         var bgm = room.CombatState.Encounter switch
         {
             Encounters.Act2.WillOfSamiEncounter => "wos.ogg",
@@ -57,6 +63,41 @@ public sealed class SimulationCombatSingleton : CustomSingletonModel
             MegaCrit.Sts2.Core.Nodes.Audio.NRunMusicController.Instance?.StopMusic();
             SimulationBgm.Play(bgm);
         }
+    }
+
+    /// <summary>
+    /// Enemies summoned mid-combat (including enemies from other mods) also receive the simulation
+    /// scaling. Initial enemies are handled in BeforeCombatStart.
+    /// </summary>
+    public override async Task AfterCreatureAddedToCombat(Creature creature)
+    {
+        if (creature.Side != CombatSide.Enemy || creature.CombatState == null
+            || creature.CombatState.Encounter is not ISimulationEncounter)
+        {
+            return;
+        }
+
+        await ApplyEnemyScaling(creature);
+        creature.PrepareForNextTurn(creature.CombatState.PlayerCreatures, rollNewMove: false);
+    }
+
+    private static async Task ApplyEnemyScaling(Creature enemy)
+    {
+        if (enemy.IsDead || enemy.GetPower<SimulationEnemyScalingPower>() != null)
+        {
+            return;
+        }
+
+        var roomType = enemy.CombatState?.Encounter?.RoomType ?? RoomType.Monster;
+        var attackMultiplier = SimulationScaling.Multiplier(roomType) * SimulationAscension.Factor;
+        var hpMultiplier = SimulationAscension.Factor;
+        if (attackMultiplier == 1m && hpMultiplier == 1m)
+        {
+            return;
+        }
+
+        await PowerCmd.Apply<SimulationEnemyScalingPower>(
+            new ThrowingPlayerChoiceContext(), enemy, 1m, null, null);
     }
 
     public override Task AfterCombatEnd(CombatRoom room)

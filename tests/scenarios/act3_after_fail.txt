@@ -1,0 +1,21 @@
+act 2
+simenter
+wait 1
+simboss
+wait combat-started
+damage 100 0
+wait 10
+simstatus
+simleave
+wait 5
+room boss
+wait combat-started
+kill all
+wait 10
+simclick
+wait 5
+screenshot act3_hub_after_fail
+simstatus
+simboss
+wait 3
+simstatus

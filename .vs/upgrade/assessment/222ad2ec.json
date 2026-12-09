@@ -1,0 +1,36 @@
+{
+  "reportConfigHash": "222ad2ec",
+  "createdAtUtc": "2026-12-09T11:29:49.1815209Z",
+  "entries": [
+    {
+      "packageName": "Godot.SourceGenerators",
+      "packageVersion": "4.5.1",
+      "insightsName": "Godot.SourceGenerators",
+      "insightsCurrentVersion": "4.5.1",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "GodotSharp",
+      "packageVersion": "4.5.1",
+      "insightsName": "GodotSharp",
+      "insightsCurrentVersion": "4.5.1",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "GodotSharpEditor",
+      "packageVersion": "4.5.1",
+      "insightsName": "GodotSharpEditor",
+      "insightsCurrentVersion": "4.5.1",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    }
+  ]
+}

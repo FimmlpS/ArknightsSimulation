@@ -1,0 +1,42 @@
+16:53:26.896 [INFO] [Scenario] Starting scenario 'act3_after_fail' from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/act3_after_fail.txt
+16:53:26.907 [INFO] [Scenario] Parsed 21 statements from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/act3_after_fail.txt
+16:53:26.908 [INFO] [Scenario] FastMode=Normal
+16:53:26.910 [INFO] [Scenario] Starting run with seed=86
+16:53:32.045 [INFO] [Scenario] Run started
+16:53:32.047 [INFO] [Scenario] Line 1: act 2
+16:53:32.050 [INFO] [Scenario] Line 1: Navigated to act '2'.
+16:53:34.006 [INFO] [Scenario] Line 2: simenter
+16:53:34.011 [INFO] [Scenario] Line 2: entering simulation hub
+16:53:35.248 [INFO] [Scenario] Line 3: wait 1s
+16:53:36.249 [INFO] [Scenario] Line 4: simboss
+16:53:36.255 [INFO] [Scenario] Line 4: boss battle started
+16:53:36.265 [INFO] [Scenario] Line 5: wait combat-started
+16:53:40.813 [INFO] [Scenario] Line 6: damage 100 0
+16:53:40.834 [INFO] [Scenario] Line 6: Damaged: [PLAYER]
+16:53:41.044 [INFO] [Scenario] Line 7: wait 10s
+16:53:51.049 [INFO] [Scenario] Line 8: simstatus
+16:53:51.050 [INFO] [Scenario] Line 8: act=1 room=Event combat=False overlay=null tokens=0 wins=0/0/0 failed=True failedTypes=False/False/True pool='ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER,ARKNIGHTSSIMULATION-WOOD_CRACK_ENCOUNTER' hp=80/80 hub=True
+16:53:51.064 [INFO] [Scenario] Line 9: simleave
+16:53:51.065 [INFO] [Scenario] Line 9: leaving simulation hub
+16:53:51.080 [INFO] [Scenario] Line 10: wait 5s
+16:53:56.089 [INFO] [Scenario] Line 11: room boss
+16:53:56.094 [INFO] [Scenario] Line 11: Jumped to room: 'Boss'
+16:53:56.991 [INFO] [Scenario] Line 12: wait combat-started
+16:53:59.293 [INFO] [Scenario] Line 13: kill all
+16:53:59.331 [INFO] [Scenario] Line 13: Killed: [TORCH_HEAD_AMALGAM,QUEEN]
+16:53:59.339 [INFO] [Scenario] Line 14: wait 10s
+16:54:09.348 [INFO] [Scenario] Line 15: simclick
+16:54:09.350 [INFO] [Scenario] Line 15: clicked enter-simulation button
+16:54:09.364 [INFO] [Scenario] Line 16: wait 5s
+16:54:14.369 [INFO] [Scenario] Line 17: screenshot act3_hub_after_fail
+16:54:14.372 [INFO] [Scenario] Line 17: Writing a screenshot to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261209-165414-370-act3_hub_after_fail.png
+16:54:15.187 [INFO] [Scenario] Screenshot written to C:/Users/FimmlpS/AppData/Roaming/SlayTheSpire2/screenshots/20261209-165414-370-act3_hub_after_fail.png
+16:54:15.190 [INFO] [Scenario] Line 18: simstatus
+16:54:15.190 [INFO] [Scenario] Line 18: act=2 room=Event combat=False overlay=null tokens=0 wins=0/0/0 failed=False failedTypes=False/False/False pool='' hp=80/80 hub=True
+16:54:15.204 [INFO] [Scenario] Line 19: simboss
+16:54:15.205 [INFO] [Scenario] Line 19: boss battle started
+16:54:15.221 [INFO] [Scenario] Line 20: wait 3s
+16:54:18.221 [INFO] [Scenario] Line 21: simstatus
+16:54:18.221 [INFO] [Scenario] Line 21: act=2 room=Boss combat=True overlay=null tokens=0 wins=0/0/0 failed=False failedTypes=False/False/False pool='ARKNIGHTSSIMULATION-DSBISH_ENCOUNTER,ARKNIGHTSSIMULATION-SMEPHI_ENCOUNTER' hp=80/80 hub=False
+16:54:18.237 [INFO] [Scenario] Scenario completed successfully: act3_after_fail
+16:54:18.237 [INFO] [Scenario] Quitting game with exit code 0

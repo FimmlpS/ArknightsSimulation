@@ -13,6 +13,9 @@ public sealed class EmpgrdEncounter : CustomEncounterModel, ISimulationEncounter
     {
     }
 
+    protected override string ScenePath =>
+        "res://ArknightsSimulation/scenes/encounters/boss_solo_slot.tscn";
+
     public override bool ShouldGiveRewards => false;
 
     public override IEnumerable<MonsterModel> AllPossibleMonsters =>
@@ -22,9 +25,9 @@ public sealed class EmpgrdEncounter : CustomEncounterModel, ISimulationEncounter
 
     protected override IReadOnlyList<(MonsterModel, string?)> GenerateMonsters()
     {
-        return new[]
+        return new (MonsterModel, string?)[]
         {
-            (ModelDb.Monster<Empgrd>().ToMutable(), (string?)null)
+            (ModelDb.Monster<Empgrd>().ToMutable(), "leaderSlot")
         };
     }
 }

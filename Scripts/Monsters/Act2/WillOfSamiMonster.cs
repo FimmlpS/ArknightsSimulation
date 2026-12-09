@@ -20,6 +20,7 @@ using MegaCrit.Sts2.Core.MonsterMoves.Intents;
 using MegaCrit.Sts2.Core.MonsterMoves.MonsterMoveStateMachine;
 using MegaCrit.Sts2.Core.Nodes.Combat;
 using MegaCrit.Sts2.Core.Rooms;
+using MegaCrit.Sts2.Core.Saves.Runs;
 using MegaCrit.Sts2.Core.ValueProps;
 using ArknightsSimulation.Scripts.Powers;
 using ArknightsSimulation.Scripts.Simulation;
@@ -39,14 +40,13 @@ public sealed class WillOfSamiMonster : CustomMonsterModel
     private const int GrowthStartAscension = 6;
 
     private int _growthDamage;
-    private bool _usedSami;
+    [SavedProperty]
+    public bool UsedSami { get; set; }
 
     public override bool HasDeathSfx => false;
 
     public override int MinInitialHp =>
-        SimulationScaling.Scale(
-            AscensionHelper.GetValueIfAscension(AscensionLevel.ToughEnemies, AscensionHp, BaseHp),
-            RoomType.Boss);
+        AscensionHelper.GetValueIfAscension(AscensionLevel.ToughEnemies, AscensionHp, BaseHp);
 
     public override int MaxInitialHp => MinInitialHp;
 
@@ -57,26 +57,25 @@ public sealed class WillOfSamiMonster : CustomMonsterModel
         => NodeFactory<NCreatureVisuals>.CreateFromScene(CustomVisualPath!);
 
     public override CreatureAnimator? SetupCustomAnimationStates(MegaSprite controller)
-        => SetupAnimationState(controller, "Idle", "Die", false, null, false, "Attack");
+        => SimulationBossMonster.BuildAnimator(controller, "Idle", "Die", "Attack");
 
     public override async Task BeforeCombatStart()
     {
         await base.BeforeCombatStart();
-        await PowerCmd.Apply<ColdnessPower>(
-            new ThrowingPlayerChoiceContext(), Creature, Coldness, Creature, null);
+        var ctx = new ThrowingPlayerChoiceContext();
+        await PowerCmd.Apply<ColdnessPower>(ctx, Creature, Coldness, Creature, null);
+        await PowerCmd.Apply<SamiWillPower>(ctx, Creature, 1m, Creature, null);
     }
 
     protected override MonsterMoveStateMachine GenerateMoveStateMachine()
     {
-        var iceDamage = SimulationScaling.Scale(
-            AscensionHelper.GetValueIfAscension(AscensionLevel.DeadlyEnemies, IceDamageAscension, IceDamage),
+        var iceDamage = AscensionHelper.GetValueIfAscension(
+            AscensionLevel.DeadlyEnemies, IceDamageAscension, IceDamage);
+        var block = SimulationScaling.ScaleStat(
+            AscensionHelper.GetValueIfAscension(AscensionLevel.DeadlyEnemies, BlockAscension, BlockAmount),
             RoomType.Boss);
-        var block = SimulationScaling.Scale(
-            AscensionHelper.GetValueIfAscension(AscensionLevel.ToughEnemies, BlockAscension, BlockAmount),
-            RoomType.Boss);
-        _growthDamage = SimulationScaling.Scale(
-            AscensionHelper.GetValueIfAscension(AscensionLevel.DeadlyEnemies, GrowthStartAscension, GrowthStart),
-            RoomType.Boss);
+        _growthDamage = AscensionHelper.GetValueIfAscension(
+            AscensionLevel.DeadlyEnemies, GrowthStartAscension, GrowthStart);
 
         var iceThorn = new MoveState("ICE_THORN", IceThornMove,
             new MultiAttackIntent(iceDamage, 6), new StatusIntent(3));
@@ -90,7 +89,7 @@ public sealed class WillOfSamiMonster : CustomMonsterModel
         random.AddBranch(defend, 0, MoveRepeatType.CanRepeatForever, 1f);
 
         var phase = new ConditionalBranchState("PHASE_CHECK");
-        phase.AddState(phaseTwo, () => !_usedSami && Creature.CurrentHp * 2 < Creature.MaxHp);
+        phase.AddState(phaseTwo, () => !UsedSami && Creature.CurrentHp * 2 < Creature.MaxHp);
         phase.AddState(random, () => true);
 
         iceThorn.FollowUpState = phase;
@@ -104,13 +103,14 @@ public sealed class WillOfSamiMonster : CustomMonsterModel
 
     private async Task IceThornMove(IReadOnlyList<Creature> targets)
     {
-        var damage = SimulationScaling.Scale(
-            AscensionHelper.GetValueIfAscension(AscensionLevel.DeadlyEnemies, IceDamageAscension, IceDamage),
-            RoomType.Boss);
+        var damage = AscensionHelper.GetValueIfAscension(
+            AscensionLevel.DeadlyEnemies, IceDamageAscension, IceDamage);
         await DamageCmd.Attack(damage)
             .FromMonster(this)
+            .WithNoAttackerAnim()
             .WithHitCount(6)
             .Execute(null);
+        await Cmd.Wait(0.3f);
         await CardPileCmd.AddToCombatAndPreview<Dazed>(
             CombatState.Players.Select(p => p.Creature), PileType.Hand, 3, null);
     }
@@ -119,6 +119,7 @@ public sealed class WillOfSamiMonster : CustomMonsterModel
     {
         await DamageCmd.Attack(_growthDamage)
             .FromMonster(this)
+            .WithAttackerAnim("Attack", 0.4f)
             .Execute(null);
         _growthDamage = Math.Min(63, _growthDamage + 4);
         ResetColdness();
@@ -131,7 +132,8 @@ public sealed class WillOfSamiMonster : CustomMonsterModel
 
     private async Task PhaseTwoMove(IReadOnlyList<Creature> targets)
     {
-        _usedSami = true;
+        UsedSami = true;
+        await PowerCmd.Remove<SamiWillPower>(Creature);
         ResetColdness();
         await PowerCmd.Apply<StrengthPower>(
             new ThrowingPlayerChoiceContext(), Creature, 2m, Creature, null);

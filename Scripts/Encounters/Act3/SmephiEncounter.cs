@@ -13,6 +13,9 @@ public sealed class SmephiEncounter : CustomEncounterModel, ISimulationEncounter
     {
     }
 
+    protected override string ScenePath =>
+        "res://ArknightsSimulation/scenes/encounters/boss_three_slots.tscn";
+
     public override bool ShouldGiveRewards => false;
 
     public override IEnumerable<MonsterModel> AllPossibleMonsters =>
@@ -22,9 +25,9 @@ public sealed class SmephiEncounter : CustomEncounterModel, ISimulationEncounter
 
     protected override IReadOnlyList<(MonsterModel, string?)> GenerateMonsters()
     {
-        return new[]
+        return new (MonsterModel, string?)[]
         {
-            (ModelDb.Monster<Smephi>().ToMutable(), (string?)null)
+            (ModelDb.Monster<Smephi>().ToMutable(), "leaderSlot")
         };
     }
 }

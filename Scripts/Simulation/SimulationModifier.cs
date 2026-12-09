@@ -1,5 +1,6 @@
 using System;
 using BaseLib.Abstracts;
+using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Rooms;
 using MegaCrit.Sts2.Core.Saves.Runs;
 using ArknightsSimulation.Scripts.Encounters.Act2;
@@ -43,6 +44,9 @@ public sealed class SimulationModifier : CustomModifierModel
     [SavedProperty]
     public bool BossFailed { get; set; }
 
+    [SavedProperty]
+    public int FailedActIndex { get; set; } = -1;
+
     public bool Failed
     {
         get => NormalFailed || EliteFailed || BossFailed;
@@ -51,12 +55,62 @@ public sealed class SimulationModifier : CustomModifierModel
             if (value)
             {
                 BossFailed = true;
+                if (FailedActIndex < 0)
+                {
+                    FailedActIndex = ActIndex;
+                }
             }
         }
     }
 
+    public bool AnyFailed(int actIndex) =>
+        FailedActIndex == actIndex && (NormalFailed || EliteFailed || BossFailed);
+
+    public bool IsFailed(RoomType roomType, int actIndex)
+    {
+        if (FailedActIndex != actIndex)
+        {
+            return false;
+        }
+        return roomType switch
+        {
+            RoomType.Monster => NormalFailed,
+            RoomType.Elite => EliteFailed,
+            RoomType.Boss => BossFailed,
+            _ => false
+        };
+    }
+
     [SavedProperty]
-    public bool FailureDialogueShown { get; set; }
+    public int FailureDialogueMask { get; set; }
+
+    public bool HasFailureDialogueShown(Player player)
+    {
+        var index = PlayerIndex(player);
+        return index >= 0 && (FailureDialogueMask & (1 << index)) != 0;
+    }
+
+    public void MarkFailureDialogueShown(Player player)
+    {
+        var index = PlayerIndex(player);
+        if (index >= 0)
+        {
+            FailureDialogueMask |= 1 << index;
+        }
+    }
+
+    private static int PlayerIndex(Player player)
+    {
+        var players = player.RunState.Players;
+        for (var i = 0; i < players.Count; i++)
+        {
+            if (ReferenceEquals(players[i], player))
+            {
+                return i;
+            }
+        }
+        return -1;
+    }
 
     public bool IsFailed(RoomType roomType) => roomType switch
     {
@@ -66,8 +120,15 @@ public sealed class SimulationModifier : CustomModifierModel
         _ => false
     };
 
-    public void MarkFailed(RoomType roomType)
+    public void MarkFailed(RoomType roomType, int actIndex)
     {
+        if (FailedActIndex != actIndex)
+        {
+            NormalFailed = false;
+            EliteFailed = false;
+            BossFailed = false;
+            FailedActIndex = actIndex;
+        }
         switch (roomType)
         {
             case RoomType.Monster:
@@ -87,6 +148,7 @@ public sealed class SimulationModifier : CustomModifierModel
         NormalFailed = false;
         EliteFailed = false;
         BossFailed = false;
+        FailedActIndex = -1;
     }
 
     /// <summary>Act index this state belongs to; used to reset per-act state.</summary>

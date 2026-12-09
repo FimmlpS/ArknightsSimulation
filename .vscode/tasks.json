@@ -1,0 +1,27 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "Godot: Build C# (dotnet build)",
+        "type": "shell",
+        "command": "dotnet",
+        "args": ["build", "${workspaceFolder}/ArknightsSimulation.csproj"],
+        "group": { "kind": "build", "isDefault": true },
+        "problemMatcher": "$msCompile"
+      },
+      {
+        "label": "Godot: Export PCK",
+        "type": "shell",
+        "command":
+  "D:/SlayTheSpireMod2/basic/Godot_v4.5.1-stable_mono_win64/Godot_v4.5.1-stable_mono_win64_console.exe",
+        "args": [
+          "--headless",
+          "--path", "${workspaceFolder}",
+          "--export-pack", "Windows Desktop",
+          "${workspaceFolder}/ArknightsSimulation.pck"
+        ],
+        "group": "build",
+        "problemMatcher": []
+      }
+    ]
+  }

@@ -1,0 +1,145 @@
+{
+  "packageGovernance": {
+    "totalDistinctPackages": 3,
+    "totalVersionDriftInstances": 0,
+    "targetFramework": "net10.0",
+    "packages": [
+      {
+        "name": "Godot.SourceGenerators",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.5.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.5.1",
+            "projects": [
+              "ArknightsSimulation"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "GodotSharp",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.5.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.5.1",
+            "projects": [
+              "ArknightsSimulation"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "GodotSharpEditor",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.5.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.5.1",
+            "projects": [
+              "ArknightsSimulation"
+            ],
+            "isRecommended": true
+          }
+        ]
+      }
+    ]
+  },
+  "projects": [
+    {
+      "name": "ArknightsSimulation",
+      "path": "ArknightsSimulation.csproj",
+      "isSdk": true,
+      "currentFrameworks": [
+        "net9.0"
+      ],
+      "targetFramework": "net10.0",
+      "dependencies": {
+        "packages": [
+          {
+            "name": "Godot.SourceGenerators",
+            "version": "4.5.1",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": true,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "GodotSharp",
+            "version": "4.5.1",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": true,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "GodotSharpEditor",
+            "version": "4.5.1",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": true,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          }
+        ],
+        "assemblies": [
+          {
+            "name": "sts2",
+            "version": "",
+            "isTransitive": false,
+            "definedIn": [
+              {
+                "path": "ArknightsSimulation.csproj"
+              }
+            ],
+            "physicalPath": "$(Sts2DataDir)\\sts2.dll",
+            "compatibility": "valid"
+          },
+          {
+            "name": "0Harmony",
+            "version": "",
+            "isTransitive": false,
+            "definedIn": [
+              {
+                "path": "ArknightsSimulation.csproj"
+              }
+            ],
+            "physicalPath": "$(Sts2DataDir)\\0Harmony.dll",
+            "compatibility": "valid"
+          },
+          {
+            "name": "BaseLib",
+            "version": "",
+            "isTransitive": false,
+            "definedIn": [
+              {
+                "path": "ArknightsSimulation.csproj"
+              }
+            ],
+            "physicalPath": "$(Sts2Dir)\\mods\\BaseLib\\BaseLib.dll",
+            "compatibility": "valid"
+          }
+        ],
+        "projectReferences": [],
+        "frameworkReferences": []
+      }
+    }
+  ]
+}

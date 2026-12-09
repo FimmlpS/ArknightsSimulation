@@ -13,6 +13,9 @@ public sealed class DsbishEncounter : CustomEncounterModel, ISimulationEncounter
     {
     }
 
+    protected override string ScenePath =>
+        "res://ArknightsSimulation/scenes/encounters/boss_three_slots.tscn";
+
     public override bool ShouldGiveRewards => false;
 
     public override IEnumerable<MonsterModel> AllPossibleMonsters => new MonsterModel[]
@@ -25,11 +28,11 @@ public sealed class DsbishEncounter : CustomEncounterModel, ISimulationEncounter
 
     protected override IReadOnlyList<(MonsterModel, string?)> GenerateMonsters()
     {
-        return new[]
+        return new (MonsterModel, string?)[]
         {
-            (ModelDb.Monster<Dsbish>().ToMutable(), (string?)null),
-            (ModelDb.Monster<Dsbasi>().ToMutable(), (string?)null),
-            (ModelDb.Monster<Dsbasi>().ToMutable(), (string?)null)
+            (ModelDb.Monster<Dsbasi>().ToMutable(), "slot1"),
+            (ModelDb.Monster<Dsbasi>().ToMutable(), "slot2"),
+            (ModelDb.Monster<Dsbish>().ToMutable(), "leaderSlot")
         };
     }
 }

@@ -1,0 +1,41 @@
+16:49:27.508 [INFO] [Scenario] Starting scenario 'act3_after_fail' from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/act3_after_fail.txt
+16:49:27.522 [INFO] [Scenario] Parsed 21 statements from D:/SlayTheSpireMod2/ArknightsSimulation/tests/scenarios/act3_after_fail.txt
+16:49:27.522 [INFO] [Scenario] FastMode=Normal
+16:49:27.525 [INFO] [Scenario] Starting run with seed=85
+16:49:38.062 [INFO] [Scenario] Run started
+16:49:38.063 [INFO] [Scenario] Line 1: act 2
+16:49:38.065 [INFO] [Scenario] Line 1: Navigated to act '2'.
+16:49:40.233 [INFO] [Scenario] Line 2: simenter
+16:49:40.238 [INFO] [Scenario] Line 2: entering simulation hub
+16:49:41.621 [INFO] [Scenario] Line 3: wait 1s
+16:49:42.622 [INFO] [Scenario] Line 4: simboss
+16:49:42.628 [INFO] [Scenario] Line 4: boss battle started
+16:49:42.688 [INFO] [Scenario] Line 5: wait combat-started
+16:49:47.602 [INFO] [Scenario] Line 6: damage 100 0
+16:49:47.630 [INFO] [Scenario] Line 6: Damaged: [PLAYER]
+16:49:47.849 [INFO] [Scenario] Line 7: wait 10s
+16:49:57.854 [INFO] [Scenario] Line 8: simstatus
+16:49:57.855 [INFO] [Scenario] Line 8: act=1 room=Event combat=False overlay=null tokens=0 wins=0/0/0 failed=True failedTypes=False/False/True pool='ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER,ARKNIGHTSSIMULATION-WILL_OF_SAMI_ENCOUNTER' hp=80/80 hub=True
+16:49:57.869 [INFO] [Scenario] Line 9: simleave
+16:49:57.870 [INFO] [Scenario] Line 9: leaving simulation hub
+16:49:57.886 [INFO] [Scenario] Line 10: wait 5s
+16:50:02.887 [INFO] [Scenario] Line 11: simstatus
+16:50:02.887 [INFO] [Scenario] Line 11: act=2 room=Map combat=False overlay=null tokens=0 wins=0/0/0 failed=True failedTypes=False/False/True pool='ARKNIGHTSSIMULATION-CRESSON_ENCOUNTER,ARKNIGHTSSIMULATION-WILL_OF_SAMI_ENCOUNTER' hp=80/80 hub=False
+16:50:02.902 [INFO] [Scenario] Line 12: room boss
+16:50:02.907 [INFO] [Scenario] Line 12: Jumped to room: 'Boss'
+16:50:03.834 [INFO] [Scenario] Line 13: wait combat-started
+16:50:06.154 [INFO] [Scenario] Line 14: kill all
+16:50:06.194 [INFO] [Scenario] Line 14: Killed: [TORCH_HEAD_AMALGAM,QUEEN]
+16:50:06.204 [INFO] [Scenario] Line 15: wait 10s
+16:50:16.204 [INFO] [Scenario] Line 16: simclick
+16:50:16.206 [INFO] [Scenario] Line 16: clicked enter-simulation button
+16:50:16.220 [INFO] [Scenario] Line 17: wait 5s
+16:50:21.223 [INFO] [Scenario] Line 18: simstatus
+16:50:21.223 [INFO] [Scenario] Line 18: act=2 room=Event combat=False overlay=null tokens=0 wins=0/0/0 failed=False failedTypes=False/False/False pool='' hp=80/80 hub=True
+16:50:21.238 [INFO] [Scenario] Line 19: simboss
+16:50:21.239 [INFO] [Scenario] Line 19: boss battle started
+16:50:21.255 [INFO] [Scenario] Line 20: wait 3s
+16:50:24.262 [INFO] [Scenario] Line 21: simstatus
+16:50:24.262 [INFO] [Scenario] Line 21: act=2 room=Boss combat=True overlay=null tokens=0 wins=0/0/0 failed=False failedTypes=False/False/False pool='ARKNIGHTSSIMULATION-EMPGRD_ENCOUNTER,ARKNIGHTSSIMULATION-DSBISH_ENCOUNTER' hp=80/80 hub=False
+16:50:24.277 [INFO] [Scenario] Scenario completed successfully: act3_after_fail
+16:50:24.277 [INFO] [Scenario] Quitting game with exit code 0

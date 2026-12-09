@@ -7,6 +7,7 @@ using MegaCrit.Sts2.Core.Events;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Nodes;
 using MegaCrit.Sts2.Core.Rewards;
+using MegaCrit.Sts2.Core.Rooms;
 using MegaCrit.Sts2.Core.Runs;
 using ArknightsSimulation.Scripts.Encounters.Act2;
 
@@ -76,7 +77,10 @@ public sealed class SimulationHub : CustomEventModel
             var mod = Modifier;
             if (mod != null)
             {
-                SimulationShop.EnsureOffers(mod, Owner);
+                foreach (var player in Owner.RunState.Players)
+                {
+                    SimulationShop.EnsureOffers(mod, player);
+                }
             }
             SimulationBgm.Play("hub.mp3");
         }
@@ -144,7 +148,7 @@ public sealed class SimulationHub : CustomEventModel
         }
         var runState = Owner.RunState;
         var mod = Modifier;
-        if (mod == null || mod.BossFailed || RemainingBosses <= 0)
+        if (mod == null || mod.IsFailed(RoomType.Boss, runState.CurrentActIndex) || RemainingBosses <= 0)
         {
             return;
         }

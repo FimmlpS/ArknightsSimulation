@@ -267,97 +267,6 @@
       "generated_at": "2026-12-07T20:06:30.059985+00:00"
     },
     {
-      "id": "enemy_1514_smephi",
-      "display_name": "",
-      "source_root": "enemy_spine",
-      "source_url": "https://torappu.prts.wiki/asset?path=raw/enemy_spine/enemy_1514_smephi",
-      "kind": "enemy",
-      "slug": "smephi",
-      "node_name": "Smephi",
-      "skin": "—",
-      "mod_id": "ArknightsSimulation",
-      "spine_version": "4.2.11",
-      "parts": {
-        "front": {
-          "source_spine": "3.8.99",
-          "animations": [
-            "Attack",
-            "Default",
-            "Default_2",
-            "Die",
-            "Idle",
-            "Idle_2_begin",
-            "Idle_2_end",
-            "Idle_2_loop",
-            "Move_begin",
-            "Move_end",
-            "Move_loop",
-            "Skill",
-            "Skill_2"
-          ],
-          "skins": [
-            "default"
-          ],
-          "cloned": {},
-          "atlas": "res://ArknightsSimulation/images/char/smephi/front/enemy_1514_smephi.atlas",
-          "atlas_source": "own",
-          "skel": "res://ArknightsSimulation/images/char/smephi/front/enemy_1514_smephi.skel",
-          "tres": "res://ArknightsSimulation/images/char/smephi/smephi.tres",
-          "skeleton_box": {
-            "x": -436.2,
-            "y": -32.42,
-            "width": 752.74,
-            "height": 336.29
-          },
-          "baked_visibility": {},
-          "rotation_keys_unwrapped": 39,
-          "rotation_keys_restored": 0,
-          "textures_unpremultiplied": [
-            "enemy_1514_smephi.png"
-          ],
-          "deform_keyframes_lost": 0,
-          "deform_vertices_lost": 0,
-          "deform_keyframes_restored": 0,
-          "deform_stats_source": {
-            "total": 182,
-            "nonempty": 84,
-            "vertices": 5758
-          },
-          "deform_stats_output": {
-            "total": 182,
-            "nonempty": 84,
-            "vertices": 5758
-          },
-          "warnings": [
-            "enemy_1514_smephi.png: unpremultiplied alpha (removed dark fringes)"
-          ]
-        }
-      },
-      "scenes": {
-        "enemy": "res://ArknightsSimulation/scenes/smephi_enemy.tscn"
-      },
-      "usage": {
-        "kind": "enemy",
-        "CustomVisualPath": "res://ArknightsSimulation/scenes/smephi_enemy.tscn",
-        "AnimationState": "SetupAnimationState(controller, \"Idle\", \"Die\", false, null, false, \"Attack\", false, \"Skill_2\", false)"
-      },
-      "validation": {
-        "ok": true,
-        "errors": [],
-        "warnings": [
-          "enemy_1514_smephi.png: unpremultiplied alpha (removed dark fringes)"
-        ],
-        "godot": {
-          "ok": true,
-          "import_code": 0,
-          "checked": 1,
-          "failed": [],
-          "output": "SPINE_FORGE_OK res://ArknightsSimulation/images/char/smephi/smephi.tres anims=[\"Attack\", \"Default\", \"Default_2\", \"Die\", \"Idle\", \"Idle_2_begin\", \"Idle_2_end\", \"Idle_2_loop\", \"Move_begin\", \"Move_end\", \"Move_loop\", \"Skill\", \"Skill_2\"]\nSPINE_FORGE_DONE failed=0"
-        }
-      },
-      "generated_at": "2026-12-07T20:06:39.913835+00:00"
-    },
-    {
       "id": "enemy_2055_smlead",
       "display_name": "",
       "source_root": "enemy_spine",
@@ -1283,7 +1192,98 @@
         }
       },
       "generated_at": "2026-12-07T22:07:15.558232+00:00"
+    },
+    {
+      "id": "enemy_1514_smephi",
+      "display_name": "",
+      "source_root": "enemy_spine",
+      "source_url": "https://torappu.prts.wiki/asset?path=raw/enemy_spine/enemy_1514_smephi",
+      "kind": "enemy",
+      "slug": "smephi",
+      "node_name": "Smephi",
+      "skin": "—",
+      "mod_id": "ArknightsSimulation",
+      "spine_version": "4.2.11",
+      "parts": {
+        "front": {
+          "source_spine": "3.8.99",
+          "animations": [
+            "Attack",
+            "Default",
+            "Default_2",
+            "Die",
+            "Idle",
+            "Idle_2_begin",
+            "Idle_2_end",
+            "Idle_2_loop",
+            "Move_begin",
+            "Move_end",
+            "Move_loop",
+            "Skill",
+            "Skill_2"
+          ],
+          "skins": [
+            "default"
+          ],
+          "cloned": {},
+          "atlas": "res://ArknightsSimulation/images/char/smephi/front/enemy_1514_smephi.atlas",
+          "atlas_source": "own",
+          "skel": "res://ArknightsSimulation/images/char/smephi/front/enemy_1514_smephi.skel",
+          "tres": "res://ArknightsSimulation/images/char/smephi/smephi.tres",
+          "skeleton_box": {
+            "x": -436.2,
+            "y": -32.42,
+            "width": 752.74,
+            "height": 336.29
+          },
+          "baked_visibility": {},
+          "rotation_keys_unwrapped": 39,
+          "rotation_keys_restored": 0,
+          "textures_unpremultiplied": [
+            "enemy_1514_smephi.png"
+          ],
+          "deform_keyframes_lost": 0,
+          "deform_vertices_lost": 0,
+          "deform_keyframes_restored": 0,
+          "deform_stats_source": {
+            "total": 182,
+            "nonempty": 84,
+            "vertices": 5758
+          },
+          "deform_stats_output": {
+            "total": 182,
+            "nonempty": 84,
+            "vertices": 5758
+          },
+          "warnings": [
+            "enemy_1514_smephi.png: unpremultiplied alpha (removed dark fringes)"
+          ]
+        }
+      },
+      "scenes": {
+        "enemy": "res://ArknightsSimulation/scenes/smephi_enemy.tscn"
+      },
+      "usage": {
+        "kind": "enemy",
+        "CustomVisualPath": "res://ArknightsSimulation/scenes/smephi_enemy.tscn",
+        "AnimationState": "SetupAnimationState(controller, \"Idle\", \"Die\", false, null, false, \"Attack\", false, \"Skill_2\", false)"
+      },
+      "validation": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "enemy_1514_smephi.png: unpremultiplied alpha (removed dark fringes)"
+        ],
+        "godot": {
+          "ok": true,
+          "import_code": 0,
+          "checked": 1,
+          "failed": [],
+          "output": "SPINE_FORGE_OK res://ArknightsSimulation/images/char/smephi/smephi.tres anims=[\"Attack\", \"Default\", \"Default_2\", \"Die\", \"Idle\", \"Idle_2_begin\", \"Idle_2_end\", \"Idle_2_loop\", \"Move_begin\", \"Move_end\", \"Move_loop\", \"Skill\", \"Skill_2\"]\nSPINE_FORGE_DONE failed=0"
+        }
+      },
+      "generated_at": "2026-12-09T21:20:40.349639+00:00"
     }
   ],
-  "updated_at": "2026-12-07T22:07:15.558828+00:00"
+  "updated_at": "2026-12-09T21:20:40.350681+00:00"
 }

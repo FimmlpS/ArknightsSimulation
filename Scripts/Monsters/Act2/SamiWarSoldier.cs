@@ -1,9 +1,12 @@
 using System.Collections.Generic;
 using System.Threading.Tasks;
+using MegaCrit.Sts2.Core.Animation;
+using MegaCrit.Sts2.Core.Bindings.MegaSpine;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Ascension;
 using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.Helpers;
 using MegaCrit.Sts2.Core.Models.Powers;
 using MegaCrit.Sts2.Core.MonsterMoves;
 using MegaCrit.Sts2.Core.MonsterMoves.Intents;
@@ -14,15 +17,29 @@ namespace ArknightsSimulation.Scripts.Monsters.Act2;
 
 public sealed class SamiWarSoldier : SimulationBossMonster
 {
-    protected override int BaseHp => 45;
-    protected override int AscensionHp => 50;
+    protected override int BaseHp => 80;
+    protected override int AscensionHp => 80;
     protected override string VisualScene =>
         "res://ArknightsSimulation/scenes/sami_war_soldier_enemy.tscn";
+
+    public override CreatureAnimator? SetupCustomAnimationStates(MegaSprite controller)
+        => BuildAnimator(controller, "Idle", "Die", "Attack_A", "Attack_B");
+
+    // Roughly 37% lower than the old 4/5 attack and 2/4 strength values.
+    private static int AttackValue => AscensionHelper.GetValueIfAscension(
+        AscensionLevel.DeadlyEnemies, 3, 3);
+
+    private static int StrengthValue => AscensionHelper.GetValueIfAscension(
+        AscensionLevel.DeadlyEnemies, 3, 1);
+
+    private static int PlatingValue => AscensionHelper.GetValueIfAscension(
+        AscensionLevel.DeadlyEnemies, 4, 2);
 
     protected override MonsterMoveStateMachine GenerateMoveStateMachine()
     {
         var buff = new MoveState("SOLDIER_BUFF", BuffMove, new BuffIntent(), new DefendIntent());
-        var attack = new MoveState("SOLDIER_ATTACK", AttackMove, new MultiAttackIntent(Scaled(4), 2));
+        var attack = new MoveState("SOLDIER_ATTACK", AttackMove,
+            new MultiAttackIntent(AttackValue, 2));
 
         buff.FollowUpState = attack;
         attack.FollowUpState = buff;
@@ -40,15 +57,19 @@ public sealed class SamiWarSoldier : SimulationBossMonster
     private async Task BuffMove(IReadOnlyList<Creature> targets)
     {
         var ctx = new ThrowingPlayerChoiceContext();
-        await PowerCmd.Apply<StrengthPower>(ctx, Creature, Scaled(2), Creature, null);
-        await PowerCmd.Apply<PlatingPower>(ctx, Creature, Scaled(2), Creature, null);
+        await PowerCmd.Apply<StrengthPower>(ctx, Creature, ScaledStat(StrengthValue), Creature, null);
+        await PowerCmd.Apply<PlatingPower>(ctx, Creature, ScaledStat(PlatingValue), Creature, null);
     }
 
     private async Task AttackMove(IReadOnlyList<Creature> targets)
     {
-        await DamageCmd.Attack(Scaled(4))
+        await DamageCmd.Attack(AttackValue)
             .FromMonster(this)
-            .WithHitCount(2)
+            .WithAttackerAnim("Attack_A", 0.9f)
+            .Execute(null);
+        await DamageCmd.Attack(AttackValue)
+            .FromMonster(this)
+            .WithAttackerAnim("Attack_B", 0.8f)
             .Execute(null);
     }
 }

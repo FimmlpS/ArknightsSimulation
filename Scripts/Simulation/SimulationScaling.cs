@@ -33,14 +33,10 @@ public static class SimulationScaling
 
     public static decimal Multiplier(RoomType type) => 1m + PerWin * Wins(type);
 
-    public static int Scale(int baseValue, RoomType type)
+    public static int ScaleStat(int baseValue, RoomType type)
     {
-        return Math.Max(0, (int)Math.Round(baseValue * Multiplier(type) * SimulationAscension.Factor));
-    }
-
-    public static decimal Scale(decimal baseValue, RoomType type)
-    {
-        return Math.Max(0m, Math.Round(baseValue * Multiplier(type) * SimulationAscension.Factor, 2));
+        var scaled = baseValue * SimulationAscension.Factor;
+        return Math.Max(0, (int)Math.Floor(scaled));
     }
 
     public static int RemainingBosses(IRunState? runState)

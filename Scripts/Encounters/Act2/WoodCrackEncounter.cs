@@ -13,6 +13,9 @@ public sealed class WoodCrackEncounter : CustomEncounterModel, ISimulationEncoun
     {
     }
 
+    protected override string ScenePath =>
+        "res://ArknightsSimulation/scenes/encounters/boss_three_slots.tscn";
+
     public override bool ShouldGiveRewards => false;
 
     public override IEnumerable<MonsterModel> AllPossibleMonsters => new MonsterModel[]
@@ -25,11 +28,11 @@ public sealed class WoodCrackEncounter : CustomEncounterModel, ISimulationEncoun
 
     protected override IReadOnlyList<(MonsterModel, string?)> GenerateMonsters()
     {
-        return new[]
+        return new (MonsterModel, string?)[]
         {
-            (ModelDb.Monster<WoodCrack>().ToMutable(), (string?)null),
-            (ModelDb.Monster<SamiWarSoldier>().ToMutable(), (string?)null),
-            (ModelDb.Monster<SamiWarSoldier>().ToMutable(), (string?)null)
+            (ModelDb.Monster<SamiWarSoldier>().ToMutable(), "slot1"),
+            (ModelDb.Monster<SamiWarSoldier>().ToMutable(), "slot2"),
+            (ModelDb.Monster<WoodCrack>().ToMutable(), "leaderSlot")
         };
     }
 }

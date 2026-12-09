@@ -1,0 +1,22 @@
+=== D:\SlayTheSpireMod\Mon3tr\src\main\resources\Mon3trResources\localizations\zh\powers.json
+mon3tr:ToDustPower {"NAME": "归尘", "DESCRIPTIONS": ["在 #b%1$s 回合结束后，对所有敌人造成 #b%2$s 伤害 #b%3$s 次。", "在本回合结束时，对所有敌人造成 #b%1$s 伤害 #b%2$s 次。"]}
+mon3tr:CountryPower {"NAME": "国度", "DESCRIPTIONS": ["回合结束时，向弃牌堆中放入 #b", " 张 #y黑雪 。 NL NL 每张未被消耗的 #y黑雪 会提升追猎者1点攻击伤害，且当其失去生命时降低1点失去量。"]}
+mon3tr:AltCountryPower {"NAME": "逆向坍缩", "DESCRIPTIONS": ["受到致命伤害时，如果有未消耗的 #y黑雪 ，消耗其中一张并恢复至 #b", " 点生命。"]}
+mon3tr:MoreCollapsePower {"NAME": "递进坍缩", "DESCRIPTIONS": ["死亡后将进行重生，每张未被消耗的 #y黑雪 会提升自身的最大生命。"]}
+mon3tr:ScarePower {"NAME": "恐惧", "DESCRIPTIONS": ["使抽到的下一张牌增加 #b", " 点耗能。"]}
+mon3tr:DetectPower {"NAME": "引导演化", "DESCRIPTIONS": ["承受其他敌人受到伤害的80％，自身 #y坚不可摧 变为0时向手牌放入1张 #y人性的囚笼 ，并令此效果失效至回合结束。"]}
+mon3tr:DustReleasePower {"NAME": "粉尘释放", "DESCRIPTIONS": ["每失去20％生命，立即获得20点格挡，并获得独立的持续2回合的 #y毒性 。", "每失去20％生命，立即获得30点格挡，并获得独立的持续3回合的 #y毒性 。", "粉尘释放+", "每失去20％生命，立即获得20点格挡，并获得独立的持续2回合的 #y毒性+ 。", "每失去20％生命，立即获得30点格挡，并获得独立的持续3回合的 #y毒性+ 。"]}
+mon3tr:ToxicPower {"NAME": "毒性", "DESCRIPTIONS": ["每当对方获得格挡，使其失去1点格挡，并使自身下一次攻击提升 #b1 点伤害。", "毒性+", "每当对方获得格挡，使其失去2点格挡，并使自身下一次攻击提升 #b1 点伤害。"]}
+mon3tr:SleepPower {"NAME": "休眠", "DESCRIPTIONS": ["死亡后立即恢复至25％生命，获得3层 #y无实体 并召唤 #b特殊敌人 ，在无实体耗尽 #r或 特殊敌人死亡前，自身与特殊敌人获得最大生命25％的 #y再生 。"]}
+=== D:\SlayTheSpireMod\Mon3tr\src\main\resources\Mon3trResources\localizations\zh\monsters.json
+mon3tr:Empgrd {"NAME": "“皇帝的利刃”，追猎者", "MOVES": [], "DIALOG": ["纯洁的死亡是种恩赐，你我皆已不配拥有。"]}
+mon3tr:Dsbish {"NAME": "玛利图斯，“海嗣”", "MOVES": [], "DIALOG": []}
+mon3tr:Dsbasi {"NAME": "异光体掠食者", "MOVES": [], "DIALOG": []}
+mon3tr:Smephi {"NAME": "梅菲斯特，“歌者”", "MOVES": [], "DIALOG": []}
+mon3tr:Rager {"NAME": "狂暴宿主组长"}
+mon3tr:Rageth {"NAME": "狂暴宿主掷骨手"}
+=== D:\SlayTheSpireMod\Mon3tr\src\main\resources\Mon3trResources\localizations\zh\cards.json
+mon3tr:DustToDust {"NAME": "尘归尘", "DESCRIPTION": " 消耗 。 NL 在X回合结束后，对所有敌人造成 !M! X点伤害X次。 NL [G] 立即生效。"}
+mon3tr:InDustOrBlood {"NAME": "在尘或血中", "DESCRIPTION": "造成 !D! 点伤害。 NL 目标生命每比生命上限低20％，向手牌增加一张 *记忆碎片 。"}
+mon3tr:BlackSnow {"NAME": "黑雪", "DESCRIPTION": "消耗 。 NL 当此牌消耗时，使 *“追猎者” 立即行动一次。"}
+mon3tr:CageOfPerson {"NAME": "人性的囚笼", "DESCRIPTION": "在手中时，使相邻 !M! 张手牌不能被打出。"}

@@ -15,6 +15,7 @@ using MegaCrit.Sts2.Core.Nodes.Screens.Map;
 using MegaCrit.Sts2.Core.Nodes.Screens.Overlays;
 using MegaCrit.Sts2.Core.Rooms;
 using MegaCrit.Sts2.Core.Runs;
+using MegaCrit.Sts2.Core.Saves;
 using ArknightsSimulation.Scripts.Simulation;
 
 namespace ArknightsSimulation.Scripts.Patches;
@@ -52,52 +53,83 @@ internal static class HubScenePatch
     }
 }
 
-/// <summary>Adds the "enter simulation" button above the boss reward screen's proceed button.</summary>
-[HarmonyPatch(typeof(NRewardsScreen), "_Ready")]
-internal static class RewardsEntryButtonPatch
+/// <summary>
+/// On the final boss rewards screen, the normal Proceed button now enters the simulation hub
+/// directly instead of starting the act change. A one-time save happens after the hub loads.
+/// </summary>
+[HarmonyPatch(typeof(NRewardsScreen), "OnProceedButtonPressed")]
+internal static class RewardsProceedIntoHubPatch
 {
-    internal const string ButtonName = "ArknightsSimulationEnterSimulation";
+    private static bool _entering;
 
-    [HarmonyPostfix]
-    private static void Postfix(NRewardsScreen __instance)
+    [HarmonyPrefix]
+    private static bool Prefix(NRewardsScreen __instance, NButton _)
     {
         var runState = AccessTools.FieldRefAccess<NRewardsScreen, IRunState>("_runState")(__instance);
         var isTerminal = AccessTools.FieldRefAccess<NRewardsScreen, bool>("_isTerminal")(__instance);
         if (!isTerminal || runState?.CurrentRoom?.RoomType != RoomType.Boss)
         {
-            return;
-        }
-        if (!IsFinalBossRoom(runState))
-        {
-            return;
-        }
-        // Multiplayer entry voting is not implemented yet; keep the normal proceed flow there.
-        if (runState.Players.Count > 1)
-        {
-            return;
-        }
-        if (SimulationState.Get(runState) == null)
-        {
-            return;
-        }
-        if (__instance.GetNodeOrNull<NProceedButton>(ButtonName) != null)
-        {
-            return;
+            return true;
         }
 
-        var button = PreloadManager.Cache.GetScene("res://scenes/ui/proceed_button.tscn")
-            .Instantiate<NProceedButton>();
-        button.Name = ButtonName;
-        __instance.AddChildSafely(button);
-        button.Initialize(runState);
-        button.UpdateText(new LocString("events", "ARKNIGHTSSIMULATION-SIMULATION_HUB.enter_button"));
-        button.SetPulseState(false);
-        button.Position = button.GetViewport().GetVisibleRect().Size * new Vector2(1983f / 1920f, 610f / 1080f);
-        button.SetMeta("sim_shown", false);
-        button.Disable();
-        button.Connect(NClickableControl.SignalName.Released,
-            Callable.From<NButton>(_ => OnPressed(__instance)));
-        RefreshButton(__instance);
+        // Multiplayer entry voting/synchronization is not implemented yet.
+        if (runState.Players.Count > 1 || SimulationState.Get(runState) == null)
+        {
+            return true;
+        }
+
+        if (!IsFinalBossRoom(runState))
+        {
+            return true;
+        }
+
+        if (_entering)
+        {
+            return false;
+        }
+
+        _entering = true;
+        TaskHelper.RunSafely(EnterHubAndSaveAsync());
+        return false;
+    }
+
+    private static async Task EnterHubAndSaveAsync()
+    {
+        try
+        {
+            SimulationTransition.Active = true;
+            var rm = RunManager.Instance;
+            NOverlayStack.Instance?.Clear();
+            NMapScreen.Instance?.Close(animateOut: false);
+            await rm.FadeOut();
+            await rm.EnterRoom(new EventRoom(ModelDb.Event<SimulationHub>()));
+            await rm.FadeIn();
+
+            var runState = rm.DebugOnlyGetState();
+            if (runState == null)
+            {
+                await SaveManager.Instance.SaveRun(null);
+                return;
+            }
+
+            // The hub counts as its own floor. The map point is still the boss point, so the
+            // load path uses the map row + 1; keep the live value in sync.
+            var hubFloor = runState.CurrentMapCoord is { } coord
+                ? coord.row + 1
+                : runState.ActFloor + 1;
+            if (hubFloor > runState.ActFloor)
+            {
+                runState.ActFloor = hubFloor;
+            }
+
+            // Save the hub itself as the pre-finished room. Otherwise loading walks back to the
+            // final boss map point and restarts that combat.
+            await SaveManager.Instance.SaveRun(runState.CurrentRoom);
+        }
+        finally
+        {
+            _entering = false;
+        }
     }
 
     private static bool IsFinalBossRoom(IRunState runState)
@@ -135,101 +167,5 @@ internal static class RewardsEntryButtonPatch
             return runState.CurrentMapPoint == finalPoint;
         }
         return true;
-    }
-
-    private static void OnPressed(NRewardsScreen screen)
-    {
-        var proceed = screen.GetNodeOrNull<NProceedButton>("ProceedButton");
-        if (proceed == null || !proceed.IsEnabled)
-        {
-            return;
-        }
-        TaskHelper.RunSafely(EnterHubAsync());
-    }
-
-    private static async Task EnterHubAsync()
-    {
-        SimulationTransition.Active = true;
-        var rm = RunManager.Instance;
-        NOverlayStack.Instance?.Clear();
-        NMapScreen.Instance?.Close(animateOut: false);
-        await rm.FadeOut();
-        await rm.EnterRoom(new EventRoom(ModelDb.Event<SimulationHub>()));
-        await rm.FadeIn();
-    }
-
-    private static Vector2 ShowPosition(NProceedButton button)
-    {
-        var viewport = button.GetViewport().GetVisibleRect().Size;
-        return new Vector2(1583f / 1920f, 610f / 1080f) * viewport;
-    }
-
-    private static Vector2 HidePosition(NProceedButton button)
-    {
-        var viewport = button.GetViewport().GetVisibleRect().Size;
-        return ShowPosition(button) + new Vector2(400f / 1920f, 0f) * viewport;
-    }
-
-    private static void KillPositionTween(NProceedButton button)
-    {
-        var tween = AccessTools.FieldRefAccess<NProceedButton, Tween>("_animTween")(button);
-        tween?.Kill();
-    }
-
-    internal static void RefreshButton(NRewardsScreen screen)
-    {
-        var button = screen.GetNodeOrNull<NProceedButton>(ButtonName);
-        if (button == null)
-        {
-            return;
-        }
-
-        var proceed = screen.GetNodeOrNull<NProceedButton>("ProceedButton");
-        var shouldEnable = proceed != null && proceed.IsEnabled;
-        var shown = button.HasMeta("sim_shown") && button.GetMeta("sim_shown").AsBool();
-
-        if (shouldEnable)
-        {
-            if (shown)
-            {
-                return;
-            }
-            button.Position = HidePosition(button);
-            if (!button.IsEnabled)
-            {
-                button.Enable();
-            }
-            KillPositionTween(button);
-            var tween = button.CreateTween();
-            tween.TweenProperty(button, "position", ShowPosition(button), 0.5)
-                .SetEase(Tween.EaseType.Out).SetTrans(Tween.TransitionType.Expo);
-            button.SetMeta("sim_shown", true);
-        }
-        else
-        {
-            if (!shown)
-            {
-                return;
-            }
-            if (button.IsEnabled)
-            {
-                button.Disable();
-            }
-            KillPositionTween(button);
-            var tween = button.CreateTween();
-            tween.TweenProperty(button, "position", HidePosition(button), 0.8)
-                .SetEase(Tween.EaseType.Out).SetTrans(Tween.TransitionType.Expo);
-            button.SetMeta("sim_shown", false);
-        }
-    }
-}
-
-[HarmonyPatch(typeof(NRewardsScreen), "TryEnableProceedButton")]
-internal static class RewardsProceedEnablePatch
-{
-    [HarmonyPostfix]
-    private static void Postfix(NRewardsScreen __instance)
-    {
-        RewardsEntryButtonPatch.RefreshButton(__instance);
     }
 }

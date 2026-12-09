@@ -19,6 +19,39 @@ public static class SimulationShop
     private const int HealIndex = RelicSlots;
     private const int CardIndex = RelicSlots + 1;
     private const int StateLength = CardIndex + CardSlots;
+    private const char PlayerSeparator = '\u001e';
+
+    private static int PlayerIndex(Player player)
+    {
+        var players = player.RunState.Players;
+        for (var i = 0; i < players.Count; i++)
+        {
+            if (ReferenceEquals(players[i], player))
+            {
+                return i;
+            }
+        }
+        return 0;
+    }
+
+    private static string GetState(SimulationModifier mod, Player player)
+    {
+        var states = (mod.ShopState ?? "").Split(PlayerSeparator);
+        var index = PlayerIndex(player);
+        return index < states.Length ? states[index] : "";
+    }
+
+    private static void SetState(SimulationModifier mod, Player player, string state)
+    {
+        var index = PlayerIndex(player);
+        var states = (mod.ShopState ?? "").Split(PlayerSeparator).ToList();
+        while (states.Count <= index)
+        {
+            states.Add("");
+        }
+        states[index] = state;
+        mod.ShopState = string.Join(PlayerSeparator, states);
+    }
 
     public static int PriceFor(RelicRarity rarity) => rarity switch
     {
@@ -30,10 +63,10 @@ public static class SimulationShop
 
     public static int CardPriceFor(CardRarity rarity) => rarity switch
     {
-        CardRarity.Common => 50,
-        CardRarity.Uncommon => 75,
-        CardRarity.Rare => 125,
-        _ => 75
+        CardRarity.Common => 20,
+        CardRarity.Uncommon => 45,
+        CardRarity.Rare => 80,
+        _ => 30
     };
 
     public static string[] Parse(string state)
@@ -54,7 +87,8 @@ public static class SimulationShop
 
     public static void EnsureOffers(SimulationModifier mod, Player player)
     {
-        var parts = Parse(mod.ShopState);
+        var state = GetState(mod, player);
+        var parts = Parse(state);
         var changed = false;
         for (var i = 0; i < RelicSlots; i++)
         {
@@ -74,15 +108,15 @@ public static class SimulationShop
             parts[CardIndex + i] = PullCardEntry(player) ?? "";
             changed = changed || !string.IsNullOrEmpty(parts[CardIndex + i]);
         }
-        if (changed || string.IsNullOrEmpty(mod.ShopState))
+        if (changed || string.IsNullOrEmpty(state))
         {
-            mod.ShopState = Join(parts);
+            SetState(mod, player, Join(parts));
         }
     }
 
     public static void Restock(SimulationModifier mod, Player player)
     {
-        var parts = Parse(mod.ShopState);
+        var parts = Parse(GetState(mod, player));
         for (var i = 0; i < RelicSlots; i++)
         {
             if (string.IsNullOrEmpty(parts[i]))
@@ -98,12 +132,12 @@ public static class SimulationShop
             }
         }
         parts[HealIndex] = "0";
-        mod.ShopState = Join(parts);
+        SetState(mod, player, Join(parts));
     }
 
     public static bool Refresh(SimulationModifier mod, Player player)
     {
-        var parts = Parse(mod.ShopState);
+        var parts = Parse(GetState(mod, player));
         for (var i = 0; i < RelicSlots; i++)
         {
             parts[i] = PullRelicEntry(player) ?? "";
@@ -112,7 +146,7 @@ public static class SimulationShop
         {
             parts[CardIndex + i] = PullCardEntry(player) ?? "";
         }
-        mod.ShopState = Join(parts);
+        SetState(mod, player, Join(parts));
         return true;
     }
 
@@ -134,42 +168,42 @@ public static class SimulationShop
         return ModelDb.AllCards.FirstOrDefault(c => c.Id.Entry == entry);
     }
 
-    public static bool HealSold(SimulationModifier mod)
+    public static bool HealSold(SimulationModifier mod, Player player)
     {
-        var parts = Parse(mod.ShopState);
+        var parts = Parse(GetState(mod, player));
         return parts[HealIndex] == "1";
     }
 
-    public static void MarkHealSold(SimulationModifier mod)
+    public static void MarkHealSold(SimulationModifier mod, Player player)
     {
-        var parts = Parse(mod.ShopState);
+        var parts = Parse(GetState(mod, player));
         parts[HealIndex] = "1";
-        mod.ShopState = Join(parts);
+        SetState(mod, player, Join(parts));
     }
 
-    public static void MarkRelicSold(SimulationModifier mod, int slot)
+    public static void MarkRelicSold(SimulationModifier mod, Player player, int slot)
     {
-        var parts = Parse(mod.ShopState);
+        var parts = Parse(GetState(mod, player));
         if (slot >= 0 && slot < RelicSlots)
         {
             parts[slot] = "";
-            mod.ShopState = Join(parts);
+            SetState(mod, player, Join(parts));
         }
     }
 
-    public static void MarkCardSold(SimulationModifier mod, int slot)
+    public static void MarkCardSold(SimulationModifier mod, Player player, int slot)
     {
-        var parts = Parse(mod.ShopState);
+        var parts = Parse(GetState(mod, player));
         if (slot >= 0 && slot < CardSlots)
         {
             parts[CardIndex + slot] = "";
-            mod.ShopState = Join(parts);
+            SetState(mod, player, Join(parts));
         }
     }
 
-    public static string CardEntry(SimulationModifier mod, int slot)
+    public static string CardEntry(SimulationModifier mod, Player player, int slot)
     {
-        var parts = Parse(mod.ShopState);
+        var parts = Parse(GetState(mod, player));
         return slot >= 0 && slot < CardSlots ? parts[CardIndex + slot] : "";
     }
 

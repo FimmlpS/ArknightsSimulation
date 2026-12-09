@@ -20,6 +20,7 @@ using MegaCrit.Sts2.Core.Nodes.Screens.ScreenContext;
 using MegaCrit.Sts2.Core.Nodes.Screens.Shops;
 using MegaCrit.Sts2.Core.Nodes.Vfx;
 using MegaCrit.Sts2.Core.Nodes.Vfx.Utilities;
+using MegaCrit.Sts2.Core.Rooms;
 using ArknightsSimulation.Scripts.Simulation;
 
 namespace ArknightsSimulation.Scripts.UI;
@@ -76,6 +77,12 @@ public partial class SimulationHubNode : Control, ICustomEventNode
             return;
         }
 
+        var mod = _hub.Modifier;
+        if (mod != null)
+        {
+            SimulationState.ResetForAct(mod, _hub.Owner!.RunState.CurrentActIndex);
+        }
+
         BuildBackground();
         BuildHeader();
         BuildPlayers();
@@ -83,10 +90,12 @@ public partial class SimulationHubNode : Control, ICustomEventNode
         BuildMachines();
         BuildLeaveButton();
 
-        var mod = _hub.Modifier;
-        if (mod is { Failed: true, FailureDialogueShown: false })
+        var owner = _hub.Owner;
+        if (mod != null && owner != null &&
+            mod.AnyFailed(owner.RunState.CurrentActIndex) &&
+            !mod.HasFailureDialogueShown(owner))
         {
-            mod.FailureDialogueShown = true;
+            mod.MarkFailureDialogueShown(owner);
             var timer = GetTree().CreateTimer(1.2);
             timer.Timeout += ShowFailureDialogue;
         }
@@ -206,7 +215,7 @@ public partial class SimulationHubNode : Control, ICustomEventNode
     {
         var wrapper = new Control
         {
-            Position = new Vector2(840, 360),
+            Position = new Vector2(840, 300),
             Size = new Vector2(360, 520),
             MouseFilter = MouseFilterEnum.Ignore
         };
@@ -276,6 +285,7 @@ public partial class SimulationHubNode : Control, ICustomEventNode
     private void BuildMachines()
     {
         var mod = _hub!.Modifier;
+        var actIndex = _hub.Owner!.RunState.CurrentActIndex;
         var bossRemaining = _hub.RemainingBosses;
         var multi = mod == null
             ? 1m
@@ -283,13 +293,13 @@ public partial class SimulationHubNode : Control, ICustomEventNode
 
         AddMachine("普通作战", "剩余 0 场", new Vector2(1500, 170),
             "res://ArknightsSimulation/scenes/sim_machine_normal_enemy.tscn",
-            0, 1m, mod?.NormalFailed ?? false, null, 0.55f);
+            0, 1m, mod?.IsFailed(RoomType.Monster, actIndex) ?? false, null, 0.55f);
 
         AddMachine("精英作战", "剩余 0 场", new Vector2(1500, 420),
             "res://ArknightsSimulation/scenes/sim_machine_elite_enemy.tscn",
-            0, 1m, mod?.EliteFailed ?? false, null, 0.55f);
+            0, 1m, mod?.IsFailed(RoomType.Elite, actIndex) ?? false, null, 0.55f);
 
-        var bossFailed = mod?.BossFailed ?? false;
+        var bossFailed = mod?.IsFailed(RoomType.Boss, actIndex) ?? false;
         var bossSubtitle = bossFailed
             ? "作战失败，入口已封锁"
             : bossRemaining > 0
@@ -595,7 +605,7 @@ public partial class SimulationHubNode : Control, ICustomEventNode
             }
         }
 
-        var healSold = SimulationShop.HealSold(mod);
+        var healSold = SimulationShop.HealSold(mod, player);
         var healPanel = new Panel
         {
             Position = new Vector2(1050, 104),
@@ -640,7 +650,7 @@ public partial class SimulationHubNode : Control, ICustomEventNode
         for (var i = 0; i < SimulationShop.CardSlots; i++)
         {
             var slot = i;
-            var card = SimulationShop.ResolveCard(SimulationShop.CardEntry(mod, i));
+            var card = SimulationShop.ResolveCard(SimulationShop.CardEntry(mod, player, i));
             var cardPanel = new Panel
             {
                 Position = new Vector2(54 + i * 250, 420),
@@ -730,7 +740,7 @@ public partial class SimulationHubNode : Control, ICustomEventNode
         }
         SimulationState.AddTokens(player.RunState, player, -price);
         TaskHelper.RunSafely(RelicCmd.Obtain(relic.ToMutable(), player));
-        SimulationShop.MarkRelicSold(mod, slot);
+        SimulationShop.MarkRelicSold(mod, player, slot);
         ShowShop();
     }
 
@@ -749,7 +759,7 @@ public partial class SimulationHubNode : Control, ICustomEventNode
         }
         SimulationState.AddTokens(player.RunState, player, -price);
         TaskHelper.RunSafely(AddCardToDeck(card));
-        SimulationShop.MarkCardSold(mod, slot);
+        SimulationShop.MarkCardSold(mod, player, slot);
         ShowShop();
     }
 
@@ -786,7 +796,7 @@ public partial class SimulationHubNode : Control, ICustomEventNode
         SimulationState.AddTokens(player.RunState, player, -SimulationShop.HealCost);
         TaskHelper.RunSafely(CreatureCmd.Heal(player.Creature,
             Math.Max(1, player.Creature.MaxHp * 35 / 100)));
-        SimulationShop.MarkHealSold(mod);
+        SimulationShop.MarkHealSold(mod, player);
         ShowShop();
     }
 
@@ -837,7 +847,7 @@ public partial class SimulationHubNode : Control, ICustomEventNode
             int.TryParse(target[4..], out var cardSlot) &&
             cardSlot >= 0 && cardSlot < SimulationShop.CardSlots)
         {
-            var card = SimulationShop.ResolveCard(SimulationShop.CardEntry(mod, cardSlot));
+            var card = SimulationShop.ResolveCard(SimulationShop.CardEntry(mod, player, cardSlot));
             if (card == null)
             {
                 return "card slot empty";

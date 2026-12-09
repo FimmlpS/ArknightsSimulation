@@ -26,7 +26,8 @@ namespace ArknightsSimulation.Scripts.Dev;
 /// </summary>
 public static class SimulationTestDriver
 {
-    public const string EnterButtonName = "ArknightsSimulationEnterSimulation";
+    // The proceed button itself now enters the hub.
+    public const string EnterButtonName = "ProceedButton";
 
     public static async Task EnterHubAsync()
     {
@@ -66,7 +67,7 @@ public static class SimulationTestDriver
             return false;
         }
         var button = screen.GetNodeOrNull<NProceedButton>(EnterButtonName);
-        if (button == null)
+        if (button == null || !button.IsEnabled)
         {
             return false;
         }
@@ -93,7 +94,7 @@ public static class SimulationTestDriver
         {
             sb.Append($" tokens={SimulationState.GetTokens(runState, me)}");
             sb.Append($" wins={mod.NormalWins}/{mod.EliteWins}/{mod.BossWins}");
-            sb.Append($" failed={mod.Failed}");
+            sb.Append($" failed={mod.AnyFailed(runState.CurrentActIndex)}");
             sb.Append($" failedTypes={mod.NormalFailed}/{mod.EliteFailed}/{mod.BossFailed}");
             sb.Append($" pool='{mod.BossPool}'");
         }
@@ -105,7 +106,7 @@ public static class SimulationTestDriver
         if (NOverlayStack.Instance?.Peek() is NRewardsScreen screen)
         {
             var button = screen.GetNodeOrNull<NProceedButton>(EnterButtonName);
-            sb.Append($" rewardsEntry={button != null} enabled={button?.IsEnabled ?? false}");
+            sb.Append($" proceed={button != null} enabled={button?.IsEnabled ?? false}");
         }
 
         var hub = (runState.CurrentRoom as EventRoom)?.LocalMutableEvent as SimulationHub;
@@ -135,15 +136,16 @@ public static class SimulationTestDriver
         }
         if (failed)
         {
-            mod.NormalFailed = true;
-            mod.EliteFailed = true;
-            mod.BossFailed = true;
+            var actIndex = runState!.CurrentActIndex;
+            mod.MarkFailed(RoomType.Monster, actIndex);
+            mod.MarkFailed(RoomType.Elite, actIndex);
+            mod.MarkFailed(RoomType.Boss, actIndex);
         }
         else
         {
             mod.ClearFailed();
         }
-        return $"failed={mod.Failed}";
+        return $"failed={mod.AnyFailed(runState!.CurrentActIndex)}";
     }
 
     public static string MoveMouse(float designX, float designY)

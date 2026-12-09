@@ -19,9 +19,8 @@ public abstract class SimulationBossMonster : CustomMonsterModel
 
     public override bool HasDeathSfx => false;
 
-    public override int MinInitialHp => SimulationScaling.Scale(
-        AscensionHelper.GetValueIfAscension(AscensionLevel.ToughEnemies, AscensionHp, BaseHp),
-        RoomType.Boss);
+    public override int MinInitialHp =>
+        AscensionHelper.GetValueIfAscension(AscensionLevel.ToughEnemies, AscensionHp, BaseHp);
 
     public override int MaxInitialHp => MinInitialHp;
 
@@ -31,7 +30,28 @@ public abstract class SimulationBossMonster : CustomMonsterModel
         => NodeFactory<NCreatureVisuals>.CreateFromScene(VisualScene);
 
     public override CreatureAnimator? SetupCustomAnimationStates(MegaSprite controller)
-        => SetupAnimationState(controller, "Idle", "Die", false, null, false, AttackAnimation);
+        => BuildAnimator(controller, "Idle", "Die", AttackAnimation);
 
-    protected int Scaled(int baseValue) => SimulationScaling.Scale(baseValue, RoomType.Boss);
+    internal static CreatureAnimator BuildAnimator(MegaSprite controller, string idleName,
+        string deadName, params string[] attackAnimations)
+    {
+        var idle = new AnimState(idleName, true);
+        var dead = new AnimState(deadName);
+        var animator = new CreatureAnimator(idle, controller);
+        animator.AddAnyState("Idle", idle);
+        animator.AddAnyState("Dead", dead);
+        foreach (var animation in attackAnimations)
+        {
+            if (string.IsNullOrEmpty(animation) || animation == idleName)
+            {
+                continue;
+            }
+            var attack = new AnimState(animation) { NextState = idle };
+            animator.AddAnyState(animation, attack);
+        }
+        return animator;
+    }
+
+    protected int ScaledStat(int baseValue) =>
+        SimulationScaling.ScaleStat(baseValue, RoomType.Boss);
 }

@@ -7,7 +7,10 @@ using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.Nodes.Combat;
 using MegaCrit.Sts2.Core.Nodes.Rooms;
 using ArknightsSimulation.Scripts.Encounters.Act2;
+using ArknightsSimulation.Scripts.Encounters.Act3;
+using ArknightsSimulation.Scripts.Monsters;
 using ArknightsSimulation.Scripts.Monsters.Act2;
+using ArknightsSimulation.Scripts.Monsters.Act3;
 using ArknightsSimulation.Scripts.Simulation;
 
 namespace ArknightsSimulation.Scripts.Patches;
@@ -73,6 +76,12 @@ internal static class SimulationCreatureVisualPatch
             .OfType<NCreature>()
             .ToList();
         if (enemies.Count == 0)
+        {
+            return;
+        }
+
+        // Encounters with a slot scene are positioned by NCombatRoom at their markers.
+        if (encounter.HasScene)
         {
             return;
         }
