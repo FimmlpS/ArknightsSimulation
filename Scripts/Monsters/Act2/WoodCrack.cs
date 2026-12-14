@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
+using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Ascension;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -35,6 +36,7 @@ public sealed class WoodCrack : SimulationBossMonster
         await base.BeforeCombatStart();
         await PowerCmd.Apply<WoodCrackThresholdPower>(
             new ThrowingPlayerChoiceContext(), Creature, 1m, Creature, null);
+        Act2BossVfx.SetHpRatio(Creature);
     }
 
     /// <summary>STS2 gates enemy damage/block/special bonuses at Deadly Enemies (A9).</summary>
@@ -78,6 +80,7 @@ public sealed class WoodCrack : SimulationBossMonster
 
         var ratio = Creature.MaxHp <= 0 ? 0 : Creature.CurrentHp * 100 / Creature.MaxHp;
         var thresholds = new[] { 80, 50, 25 };
+        var triggered = false;
         for (var i = 0; i < thresholds.Length; i++)
         {
             var bit = 1 << i;
@@ -86,30 +89,46 @@ public sealed class WoodCrack : SimulationBossMonster
                 continue;
             }
             ThresholdMask |= bit;
+            triggered = true;
             await CreatureCmd.GainBlock(Creature, ScaledStat(Val(13, 15)), (ValueProp)0, null);
             await PowerCmd.Apply<IntangiblePower>(choiceContext, Creature, 1m, Creature, null);
+            Act2BossVfx.SetInvincible(Creature, true);
             await CardPileCmd.AddToCombatAndPreview<Dazed>(
                 Creature.CombatState!.Players.Select(p => p.Creature), PileType.Hand, 1, null);
+        }
+        Act2BossVfx.SetHpRatio(Creature);
+        if (triggered)
+        {
+            Act2BossVfx.PlayDiffusion(Creature);
         }
     }
 
     private async Task FirstMove(IReadOnlyList<Creature> targets)
     {
+        Act2BossVfx.PlayDiffusion(Creature);
+        Act2BossVfx.PlayAttackStart(Creature);
         await DamageCmd.Attack(Val(13, 15)).FromMonster(this).WithAttackerAnim("Attack", 1.6f).Execute(null);
+        Act2BossVfx.PlayAttackHitAt(Creature, targets.FirstOrDefault());
         await PowerCmd.Apply<VulnerablePower>(
             new ThrowingPlayerChoiceContext(), targets, ScaledStat(1), Creature, null);
     }
 
     private async Task SecondMove(IReadOnlyList<Creature> targets)
     {
+        Act2BossVfx.PlayDiffusion(Creature);
+        Act2BossVfx.PlayAttackStart(Creature);
         await DamageCmd.Attack(Val(17, 20)).FromMonster(this).WithAttackerAnim("Attack", 1.6f).Execute(null);
+        Act2BossVfx.PlayAttackHitAt(Creature, targets.FirstOrDefault());
         await PowerCmd.Apply<FrailPower>(
             new ThrowingPlayerChoiceContext(), targets, ScaledStat(1), Creature, null);
     }
 
     private async Task ThirdMove(IReadOnlyList<Creature> targets)
     {
+        Act2BossVfx.PlayDiffusion(Creature);
+        Act2BossVfx.PlayAttackStart(Creature);
         await DamageCmd.Attack(Val(22, 25)).FromMonster(this).WithAttackerAnim("Attack", 1.6f).Execute(null);
+        Act2BossVfx.PlayAttackHitAt(Creature, targets.FirstOrDefault());
         var ctx = new ThrowingPlayerChoiceContext();
         await PowerCmd.Apply<StrengthPower>(ctx, Creature, ScaledStat(Val(2, 3)), Creature, null);
         await PowerCmd.Apply<PlatingPower>(ctx, Creature, ScaledStat(Val(3, 4)), Creature, null);
@@ -117,7 +136,30 @@ public sealed class WoodCrack : SimulationBossMonster
 
     private async Task FourthMove(IReadOnlyList<Creature> targets)
     {
+        Act2BossVfx.PlayDiffusion(Creature);
+        Act2BossVfx.PlayAttackStart(Creature);
         await DamageCmd.Attack(Val(26, 30)).FromMonster(this).WithAttackerAnim("Attack", 1.6f).Execute(null);
+        Act2BossVfx.PlayAttackHitAt(Creature, targets.FirstOrDefault());
         await CreatureCmd.GainBlock(Creature, ScaledStat(Val(12, 14)), (ValueProp)0, null);
+    }
+
+    public override Task AfterSideTurnEndLate(PlayerChoiceContext choiceContext, CombatSide side,
+        IEnumerable<Creature> participants)
+    {
+        if (side == CombatSide.Enemy && participants.Contains(Creature))
+        {
+            Act2BossVfx.SetInvincible(Creature, Creature.GetPower<IntangiblePower>() != null);
+        }
+        return base.AfterSideTurnEndLate(choiceContext, side, participants);
+    }
+
+    public override Task AfterDeath(PlayerChoiceContext choiceContext, Creature creature,
+        CardModel? source, bool wasRemovalPrevented, float deathAnimLength)
+    {
+        if (creature == Creature)
+        {
+            Act2BossVfx.PlayDeath(Creature);
+        }
+        return base.AfterDeath(choiceContext, creature, source, wasRemovalPrevented, deathAnimLength);
     }
 }

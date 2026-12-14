@@ -28,10 +28,14 @@ public sealed class WoodCrackEncounter : CustomEncounterModel, ISimulationEncoun
 
     protected override IReadOnlyList<(MonsterModel, string?)> GenerateMonsters()
     {
+        var first = (SamiWarSoldier)ModelDb.Monster<SamiWarSoldier>().ToMutable();
+        first.StartWithAttack = true;
+        var second = (SamiWarSoldier)ModelDb.Monster<SamiWarSoldier>().ToMutable();
+        second.StartWithAttack = false;
         return new (MonsterModel, string?)[]
         {
-            (ModelDb.Monster<SamiWarSoldier>().ToMutable(), "slot1"),
-            (ModelDb.Monster<SamiWarSoldier>().ToMutable(), "slot2"),
+            (first, "slot1"),
+            (second, "slot2"),
             (ModelDb.Monster<WoodCrack>().ToMutable(), "leaderSlot")
         };
     }

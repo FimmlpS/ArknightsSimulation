@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://ArknightsSimulation/scenes/Effects/stronghold_fx/StrongholdEffectPlayer.gd" id="1"]
+
+[node name="enemy_smdeer_skill_01_hit_buff" type="Node2D"]
+script = ExtResource("1")
+descriptor_path = "res://ArknightsSimulation/images/effects/stronghold/act2/will_of_sami/prefabs/enemy_smdeer_skill_01_hit_buff.json"
+unit_scale = 260

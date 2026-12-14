@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://ArknightsSimulation/scenes/Effects/stronghold_fx/StrongholdEffectPlayer.gd" id="1"]
+
+[node name="enemy_smlead_buff_01" type="Node2D"]
+script = ExtResource("1")
+descriptor_path = "res://ArknightsSimulation/images/effects/stronghold/act2/wood_crack/prefabs/enemy_smlead_buff_01.json"
+unit_scale = 260

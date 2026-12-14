@@ -437,6 +437,7 @@ public partial class SimulationHubNode : Control, ICustomEventNode
         button.Connect(NClickableControl.SignalName.Released,
             Callable.From<NButton>(_ => TaskHelper.RunSafely(LeaveAsync())));
         _leaveButton = button;
+        AttachButtonHover(button, 1.025f, 1.06f);
 
         button.Enable();
         var tween = button.CreateTween();
@@ -572,6 +573,7 @@ public partial class SimulationHubNode : Control, ICustomEventNode
                 var relicNode = NRelic.CreateNonNull(relic, NRelic.IconSize.Large);
                 relicNode.Position = new Vector2(88, 16);
                 relicNode.Size = new Vector2(124, 124);
+                relicNode.PivotOffset = relicNode.Size * 0.5f;
                 panel.AddChild(relicNode);
 
                 AddText(panel, relic.Title.GetFormattedText(), new Vector2(12, 152), 20,
@@ -589,10 +591,15 @@ public partial class SimulationHubNode : Control, ICustomEventNode
                 panel.AddChild(buy);
                 buy.MouseEntered += () =>
                 {
+                    AnimateHover(relicNode, 1.15f, 1.08f);
                     var set = NHoverTipSet.CreateAndShow(buy, relic.HoverTips);
                     set?.SetAlignment(panel, HoverTipAlignment.Right);
                 };
-                buy.MouseExited += () => NHoverTipSet.Remove(buy);
+                buy.MouseExited += () =>
+                {
+                    AnimateHover(relicNode, 1f, 1f);
+                    NHoverTipSet.Remove(buy);
+                };
                 buy.Pressed += () => TryBuyRelic(slot, relic,
                     SimulationShop.PriceFor(relic.Rarity));
             }
@@ -644,6 +651,8 @@ public partial class SimulationHubNode : Control, ICustomEventNode
                 Modulate = new Color(1, 1, 1, 0.01f)
             };
             healPanel.AddChild(healHit);
+            healHit.MouseEntered += () => AnimateHover(healPanel, 1.03f, 1.10f);
+            healHit.MouseExited += () => AnimateHover(healPanel, 1f, 1f);
             healHit.Pressed += TryBuyHeal;
         }
 
@@ -663,9 +672,17 @@ public partial class SimulationHubNode : Control, ICustomEventNode
             {
                 var mutable = player.RunState.CreateCard(card, player);
                 var cardNode = NCard.Create(mutable);
+                Control? cardVisual = null;
                 if (cardNode != null)
                 {
-                    cardPanel.AddChild(cardNode);
+                    cardVisual = new Control
+                    {
+                        Position = Vector2.Zero,
+                        Size = new Vector2(220, 300),
+                        MouseFilter = MouseFilterEnum.Ignore
+                    };
+                    cardPanel.AddChild(cardVisual);
+                    cardVisual.AddChild(cardNode);
                     cardNode.UpdateVisuals(PileType.None, CardPreviewMode.Normal);
                     const float cardWidth = 300f;
                     const float cardHeight = 422f;
@@ -689,10 +706,21 @@ public partial class SimulationHubNode : Control, ICustomEventNode
                 cardPanel.AddChild(buy);
                 buy.MouseEntered += () =>
                 {
+                    if (cardVisual != null)
+                    {
+                        AnimateHover(cardVisual, 1.10f, 1.06f);
+                    }
                     var set = NHoverTipSet.CreateAndShow(buy, mutable.HoverTips);
                     set?.SetAlignment(cardPanel, HoverTipAlignment.Right);
                 };
-                buy.MouseExited += () => NHoverTipSet.Remove(buy);
+                buy.MouseExited += () =>
+                {
+                    if (cardVisual != null)
+                    {
+                        AnimateHover(cardVisual, 1f, 1f);
+                    }
+                    NHoverTipSet.Remove(buy);
+                };
                 buy.Pressed += () => TryBuyCard(slot, mutable,
                     SimulationShop.CardPriceFor(card.Rarity));
             }
@@ -795,7 +823,7 @@ public partial class SimulationHubNode : Control, ICustomEventNode
         }
         SimulationState.AddTokens(player.RunState, player, -SimulationShop.HealCost);
         TaskHelper.RunSafely(CreatureCmd.Heal(player.Creature,
-            Math.Max(1, player.Creature.MaxHp * 35 / 100)));
+            Math.Max(1, player.Creature.MaxHp * 40 / 100)));
         SimulationShop.MarkHealSold(mod, player);
         ShowShop();
     }
@@ -880,6 +908,29 @@ public partial class SimulationHubNode : Control, ICustomEventNode
         return "refreshed";
     }
 
+    private static void AttachButtonHover(Control control, float scale = 1.035f, float modulate = 1.08f)
+    {
+        control.MouseEntered += () => AnimateHover(control, scale, modulate);
+        control.MouseExited += () => AnimateHover(control, 1f, 1f);
+    }
+
+    private static void AnimateHover(Control control, float scale, float modulate)
+    {
+        control.PivotOffset = control.Size * 0.5f;
+        if (control.HasMeta("hover_tween")
+            && control.GetMeta("hover_tween").AsGodotObject() is Tween previous)
+        {
+            previous.Kill();
+        }
+
+        var tween = control.CreateTween();
+        tween.SetEase(Tween.EaseType.Out).SetTrans(Tween.TransitionType.Quad);
+        tween.TweenProperty(control, "scale", Vector2.One * scale, 0.12f);
+        tween.Parallel().TweenProperty(control, "modulate",
+            new Color(modulate, modulate, modulate), 0.12f);
+        control.SetMeta("hover_tween", tween);
+    }
+
     private Button MakeShopButton(string text, Vector2 position, Vector2 size, bool enabled)
     {
         var button = new Button
@@ -901,6 +952,7 @@ public partial class SimulationHubNode : Control, ICustomEventNode
         button.AddThemeColorOverride("font_color", TextSoft);
         button.AddThemeColorOverride("font_hover_color", Colors.White);
         button.AddThemeColorOverride("font_disabled_color", new Color(0.38f, 0.48f, 0.44f));
+        AttachButtonHover(button);
         return button;
     }
 

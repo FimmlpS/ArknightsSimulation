@@ -29,6 +29,9 @@ namespace ArknightsSimulation.Scripts.Monsters.Act2;
 
 public sealed class WillOfSamiMonster : CustomMonsterModel
 {
+    private const int LastMoveDefend = 0;
+    private const int LastMoveIceThorn = 1;
+    private const int LastMoveGrowth = 2;
     private const int BaseHp = 430;
     private const int AscensionHp = 460;
     private const int IceDamage = 5;
@@ -36,12 +39,16 @@ public sealed class WillOfSamiMonster : CustomMonsterModel
     private const int BlockAmount = 12;
     private const int BlockAscension = 16;
     private const int Coldness = 16;
-    private const int GrowthStart = 3;
-    private const int GrowthStartAscension = 6;
+    private const int GrowthStart = 18;
+    private const int GrowthIncrease = 6;
+    private const int GrowthIncreaseAscension = 8;
 
     private int _growthDamage;
     [SavedProperty]
     public bool UsedSami { get; set; }
+
+    [SavedProperty]
+    public int LastMoveKind { get; set; }
 
     public override bool HasDeathSfx => false;
 
@@ -57,7 +64,8 @@ public sealed class WillOfSamiMonster : CustomMonsterModel
         => NodeFactory<NCreatureVisuals>.CreateFromScene(CustomVisualPath!);
 
     public override CreatureAnimator? SetupCustomAnimationStates(MegaSprite controller)
-        => SimulationBossMonster.BuildAnimator(controller, "Idle", "Die", "Attack");
+        => SimulationBossMonster.BuildAnimator(controller, "Idle", "Die",
+            "Attack", "Skill_01_Begin", "Skill_01_End", "Skill_02");
 
     public override async Task BeforeCombatStart()
     {
@@ -74,42 +82,49 @@ public sealed class WillOfSamiMonster : CustomMonsterModel
         var block = SimulationScaling.ScaleStat(
             AscensionHelper.GetValueIfAscension(AscensionLevel.DeadlyEnemies, BlockAscension, BlockAmount),
             RoomType.Boss);
-        _growthDamage = AscensionHelper.GetValueIfAscension(
-            AscensionLevel.DeadlyEnemies, GrowthStartAscension, GrowthStart);
+        _growthDamage = GrowthStart;
 
         var iceThorn = new MoveState("ICE_THORN", IceThornMove,
-            new MultiAttackIntent(iceDamage, 6), new StatusIntent(3));
+            new MultiAttackIntent(iceDamage, 4), new StatusIntent(3));
         var growth = new MoveState("GROWTH", GrowthMove, new SingleAttackIntent(() => _growthDamage));
         var defend = new MoveState("DEFEND", _ => DefendMove(block), new DefendIntent());
         var phaseTwo = new MoveState("PHASE_TWO", PhaseTwoMove, new BuffIntent(), new HiddenIntent());
 
-        var random = new RandomBranchState("BRANCH");
-        random.AddBranch(iceThorn, 0, MoveRepeatType.CanRepeatForever, 3f);
-        random.AddBranch(growth, 0, MoveRepeatType.CanRepeatForever, 2f);
-        random.AddBranch(defend, 0, MoveRepeatType.CanRepeatForever, 1f);
-
+        // Fixed cycle: Defend -> Ice Thorn -> Growth -> Defend ...
         var phase = new ConditionalBranchState("PHASE_CHECK");
         phase.AddState(phaseTwo, () => !UsedSami && Creature.CurrentHp * 2 < Creature.MaxHp);
-        phase.AddState(random, () => true);
+        phase.AddState(iceThorn, () => LastMoveKind == LastMoveDefend);
+        phase.AddState(growth, () => LastMoveKind == LastMoveIceThorn);
+        phase.AddState(defend, () => LastMoveKind == LastMoveGrowth);
+        phase.AddState(iceThorn, () => true);
 
         iceThorn.FollowUpState = phase;
         growth.FollowUpState = phase;
         defend.FollowUpState = phase;
-        phaseTwo.FollowUpState = random;
+        phaseTwo.FollowUpState = phase;
 
         return new MonsterMoveStateMachine(
-            new MonsterState[] { iceThorn, growth, defend, phaseTwo, random, phase }, defend);
+            new MonsterState[] { iceThorn, growth, defend, phaseTwo, phase }, defend);
     }
 
     private async Task IceThornMove(IReadOnlyList<Creature> targets)
     {
+        LastMoveKind = LastMoveIceThorn;
         var damage = AscensionHelper.GetValueIfAscension(
             AscensionLevel.DeadlyEnemies, IceDamageAscension, IceDamage);
+        Act2BossVfx.PlaySkillStart(Creature);
+        // Cast the ice spikes over every player while Skill_01_Begin plays;
+        // the multi-hit damage then lands under the already-visible spikes.
+        foreach (var target in targets)
+        {
+            Act2BossVfx.PlaySkillHitAt(Creature, target);
+        }
         await DamageCmd.Attack(damage)
             .FromMonster(this)
-            .WithNoAttackerAnim()
-            .WithHitCount(6)
+            .WithAttackerAnim("Skill_01_Begin", 1.0f)
+            .WithHitCount(4)
             .Execute(null);
+        await CreatureCmd.TriggerAnim(Creature, "Skill_01_End", 0.35f);
         await Cmd.Wait(0.3f);
         await CardPileCmd.AddToCombatAndPreview<Dazed>(
             CombatState.Players.Select(p => p.Creature), PileType.Hand, 3, null);
@@ -117,22 +132,29 @@ public sealed class WillOfSamiMonster : CustomMonsterModel
 
     private async Task GrowthMove(IReadOnlyList<Creature> targets)
     {
+        LastMoveKind = LastMoveGrowth;
+        Act2BossVfx.PlayAttackStart(Creature);
         await DamageCmd.Attack(_growthDamage)
             .FromMonster(this)
             .WithAttackerAnim("Attack", 0.4f)
             .Execute(null);
-        _growthDamage = Math.Min(63, _growthDamage + 4);
+        Act2BossVfx.PlayAttackHitAt(Creature, targets.FirstOrDefault());
+        _growthDamage = Math.Min(63, _growthDamage + AscensionHelper.GetValueIfAscension(
+            AscensionLevel.DeadlyEnemies, GrowthIncreaseAscension, GrowthIncrease));
         ResetColdness();
     }
 
     private async Task DefendMove(int block)
     {
+        LastMoveKind = LastMoveDefend;
         await CreatureCmd.GainBlock(Creature, block, (ValueProp)0, null);
     }
 
     private async Task PhaseTwoMove(IReadOnlyList<Creature> targets)
     {
         UsedSami = true;
+        await CreatureCmd.TriggerAnim(Creature, "Skill_02", 1.0f);
+        Act2BossVfx.PlayPhaseTwo(Creature);
         await PowerCmd.Remove<SamiWillPower>(Creature);
         ResetColdness();
         await PowerCmd.Apply<StrengthPower>(
@@ -146,5 +168,15 @@ public sealed class WillOfSamiMonster : CustomMonsterModel
         {
             coldness.SetAmount(Coldness);
         }
+    }
+
+    public override Task AfterDeath(PlayerChoiceContext choiceContext, Creature creature,
+        CardModel? source, bool wasRemovalPrevented, float deathAnimLength)
+    {
+        if (creature == Creature)
+        {
+            Act2BossVfx.PlayDeath(Creature);
+        }
+        return base.AfterDeath(choiceContext, creature, source, wasRemovalPrevented, deathAnimLength);
     }
 }

@@ -33,6 +33,7 @@ public static class SimulationTestDriver
     {
         SimulationTransition.Active = true;
         var rm = RunManager.Instance;
+        SimulationState.Ensure(rm.DebugOnlyGetState());
         NOverlayStack.Instance?.Clear();
         NMapScreen.Instance?.Close(animateOut: false);
         await rm.FadeOut();

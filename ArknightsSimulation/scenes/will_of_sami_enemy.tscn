@@ -1,8 +1,11 @@
-[gd_scene load_steps=2 format=3]
+[gd_scene load_steps=3 format=3]
 
 [ext_resource type="SpineSkeletonDataResource" path="res://ArknightsSimulation/images/char/will_of_sami/will_of_sami.tres" id="1_data"]
+[ext_resource type="Script" path="res://ArknightsSimulation/scenes/Effects/stronghold/act2/Act2BossStrongholdVfx.gd" id="2_vfx"]
 
 [node name="WillOfSami" type="Node2D"]
+
+[node name="BehindVfxHost" type="Node2D" parent="."]
 
 [node name="Visuals" type="SpineSprite" parent="."]
 skeleton_data_res = ExtResource("1_data")
@@ -12,6 +15,39 @@ preview_frame = false
 preview_time = 0.0
 unique_name_in_owner = true
 scale = Vector2(0.32, 0.32)
+
+[node name="StrongholdVfx" type="Node2D" parent="."]
+script = ExtResource("2_vfx")
+scene_dir = "res://ArknightsSimulation/scenes/Effects/stronghold/act2/will_of_sami"
+asset_dir = "res://ArknightsSimulation/images/effects/stronghold/act2/will_of_sami"
+persistent_keys = PackedStringArray("enemy_smdeer_buff")
+front_persistent_keys = PackedStringArray("enemy_smdeer_buff")
+key_skip_nodes = {"enemy_smdeer_buff": "yanjin,xian,xian (1)"}
+key_only_nodes = {"enemy_smdeer_buff": "yanjin,xian,xian (1)"}
+front_offset = Vector2(0, 80)
+behind_keys = PackedStringArray("enemy_smdeer_buff")
+phase_two_keys = PackedStringArray("enemy_smdeer_buff_02")
+attack_start_keys = PackedStringArray("enemy_smdeer_attack_01_start")
+attack_hit_keys = PackedStringArray("enemy_smdeer_attack_01_hit")
+skill_start_keys = PackedStringArray("enemy_smdeer_skill_01_start")
+skill_hit_keys = PackedStringArray("enemy_smdeer_attack_01_hit")
+skill_hit_once_keys = PackedStringArray("enemy_smdeer_skill_01_hit_buff")
+skill_hit_count = 4
+skill_hit_interval = 0.18
+attack_hit_max_life = 1.0
+skill_hit_max_life = 1.0
+world_scale = 0.85
+death_keys = PackedStringArray("enemy_smdeer_die_hit")
+
+[node name="GroundAnchor" type="Marker2D" parent="StrongholdVfx"]
+
+[node name="FootAnchor" type="Marker2D" parent="StrongholdVfx"]
+
+[node name="HitAnchor" type="Marker2D" parent="StrongholdVfx"]
+position = Vector2(0, -3.3)
+
+[node name="HeadAnchor" type="Marker2D" parent="StrongholdVfx"]
+position = Vector2(0, -356.2)
 
 [node name="Bounds" type="Control" parent="."]
 unique_name_in_owner = true

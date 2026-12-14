@@ -1,6 +1,9 @@
 using System.Threading.Tasks;
 using Godot;
 using MegaCrit.Sts2.Core.Nodes;
+using MegaCrit.Sts2.Core.Models;
+using ArknightsSimulation.Scripts.Encounters.Act2;
+using ArknightsSimulation.Scripts.Encounters.Act3;
 
 namespace ArknightsSimulation.Scripts.Simulation;
 
@@ -9,6 +12,74 @@ public static class SimulationVictoryTransition
     private static ColorRect? _overlay;
     private static ShaderMaterial? _material;
     private static bool _revealing;
+    private static int _generation;
+
+    /// <summary>
+    /// Wait after the boss dies, derived from the extracted Spine Die clip length
+    /// (plus a short tail so the death VFX fade can finish).
+    /// </summary>
+    public static float DeathWaitSeconds(EncounterModel? encounter)
+    {
+        // Die clip length + short VFX tail, reduced by 25% overall.
+        return encounter switch
+        {
+            WillOfSamiEncounter => (1.1f + 0.8f) * 0.75f,
+            WoodCrackEncounter => (1.0f + 0.8f) * 0.75f,
+            CressonEncounter => (6.0f + 1.0f) * 0.75f,
+            EmpgrdEncounter => (2.5f + 0.8f) * 0.75f,
+            DsbishEncounter => (2.13f + 0.8f) * 0.75f,
+            SmephiEncounter => (4.0f + 0.8f) * 0.75f,
+            _ => 0.0f
+        };
+    }
+
+    public static async Task BeginAfterDeathDelay(EncounterModel? encounter)
+    {
+        var generation = ++_generation;
+        var delay = DeathWaitSeconds(encounter);
+        if (delay > 0.0f && NGame.Instance != null)
+        {
+            var tree = NGame.Instance.GetTree();
+            if (tree != null)
+            {
+                await NGame.Instance.ToSignal(tree.CreateTimer(delay), SceneTreeTimer.SignalName.Timeout);
+            }
+        }
+        if (generation != _generation || NGame.Instance == null)
+        {
+            return;
+        }
+        Begin();
+    }
+
+    /// <summary>
+    /// Death wait, then transition cover wait: the caller switches rooms only
+    /// after the overlay has fully covered the screen. The new room's hub node
+    /// keeps the cover briefly and then calls Reveal.
+    /// </summary>
+    public static async Task WaitDeathAndCover(EncounterModel? encounter)
+    {
+        var delay = DeathWaitSeconds(encounter);
+        if (delay > 0.0f && NGame.Instance != null)
+        {
+            var tree = NGame.Instance.GetTree();
+            if (tree != null)
+            {
+                await NGame.Instance.ToSignal(tree.CreateTimer(delay), SceneTreeTimer.SignalName.Timeout);
+            }
+        }
+        if (NGame.Instance == null)
+        {
+            return;
+        }
+        Begin();
+        var coverTree = NGame.Instance.GetTree();
+        if (coverTree != null)
+        {
+            // Begin(): 0.07s delay + 0.65s reveal; 0.80s leaves the full cover on.
+            await NGame.Instance.ToSignal(coverTree.CreateTimer(0.80), SceneTreeTimer.SignalName.Timeout);
+        }
+    }
 
     public static bool Active => _overlay != null && GodotObject.IsInstanceValid(_overlay);
 
@@ -23,6 +94,7 @@ public static class SimulationVictoryTransition
             _overlay.QueueFree();
         }
         _revealing = false;
+        _generation++;
 
         var shader = new Shader
         {
@@ -84,7 +156,7 @@ public static class SimulationVictoryTransition
         _overlay.SetAnchorsAndOffsetsPreset(Control.LayoutPreset.FullRect);
 
         var tween = _overlay.CreateTween().SetParallel();
-        tween.TweenProperty(_material, "shader_parameter/reveal", 1f, 0.65)
+        tween.TweenProperty(_material, "shader_parameter/reveal", 1.15f, 0.65)
             .SetDelay(0.07).SetEase(Tween.EaseType.Out);
         tween.TweenProperty(_material, "shader_parameter/flash", 0f, 0.55)
             .SetDelay(0.15).SetEase(Tween.EaseType.Out);

@@ -12,11 +12,16 @@ using MegaCrit.Sts2.Core.MonsterMoves;
 using MegaCrit.Sts2.Core.MonsterMoves.Intents;
 using MegaCrit.Sts2.Core.MonsterMoves.MonsterMoveStateMachine;
 using MegaCrit.Sts2.Core.Rooms;
+using MegaCrit.Sts2.Core.Saves.Runs;
 
 namespace ArknightsSimulation.Scripts.Monsters.Act2;
 
 public sealed class SamiWarSoldier : SimulationBossMonster
 {
+    /// <summary>First soldier starts with Attack, the second with Buff/Defend.</summary>
+    [SavedProperty]
+    public bool StartWithAttack { get; set; }
+
     protected override int BaseHp => 80;
     protected override int AscensionHp => 80;
     protected override string VisualScene =>
@@ -44,7 +49,21 @@ public sealed class SamiWarSoldier : SimulationBossMonster
         buff.FollowUpState = attack;
         attack.FollowUpState = buff;
 
-        return new MonsterMoveStateMachine(new MonsterState[] { buff, attack }, buff);
+        // Vanilla slot-based opening (same pattern as Exoskeleton/Myte): the
+        // left add opens with Attack, the right add opens with Buff/Defend.
+        var opening = new ConditionalBranchState("SOLDIER_OPENING");
+        opening.AddState(attack, OpensWithAttack);
+        opening.AddState(buff, () => !OpensWithAttack());
+        return new MonsterMoveStateMachine(new MonsterState[] { opening, buff, attack }, opening);
+    }
+
+
+    private bool OpensWithAttack()
+    {
+        string? slot = Creature?.SlotName;
+        if (slot == "slot1") return true;
+        if (slot == "slot2") return false;
+        return StartWithAttack;
     }
 
     public override async Task BeforeCombatStart()

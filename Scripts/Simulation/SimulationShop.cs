@@ -13,7 +13,7 @@ public static class SimulationShop
 {
     public const int RelicSlots = 3;
     public const int CardSlots = 4;
-    public const int HealCost = 25;
+    public const int HealCost = 15;
     public const int RefreshCost = 20;
 
     private const int HealIndex = RelicSlots;

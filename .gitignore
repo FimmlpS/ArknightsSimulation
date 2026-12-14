@@ -1,3 +1,24 @@
-# Godot 4+ specific ignores
+# Godot 4+
 .godot/
 /android/
+*.pck
+
+# IDE / OS
+.vs/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+
+# Build / editor temp files
+windows/*.TMP
+windows/~*
+*.TMP
+*.tmp
+*~
+
+# Local test scripts and generated output
+/tools/
+/tests/out/
+/tmp_*
+*.log

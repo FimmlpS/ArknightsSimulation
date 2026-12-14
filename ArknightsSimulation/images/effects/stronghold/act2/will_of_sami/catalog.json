@@ -1,0 +1,275 @@
+{
+  "enemy_smdeer_attack_01_hit": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/will_of_sami/prefabs/enemy_smdeer_attack_01_hit.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/will_of_sami/enemy_smdeer_attack_01_hit_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_11.69bbf0.ab",
+    "unit_scale": 260.0,
+    "nodes": 20,
+    "particle_systems": 12,
+    "trails": 2,
+    "textures": 14,
+    "meshes": 2,
+    "shaders": [
+      "additive",
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 0,
+      "_holdByOwner": 0,
+      "_maxLifetime": -1,
+      "_spawnLocation": 1,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smdeer_attack_01_range": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/will_of_sami/prefabs/enemy_smdeer_attack_01_range.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/will_of_sami/enemy_smdeer_attack_01_range_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_11.69bbf0.ab",
+    "unit_scale": 260.0,
+    "nodes": 5,
+    "particle_systems": 3,
+    "trails": 0,
+    "textures": 3,
+    "meshes": 0,
+    "shaders": [
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 0,
+      "_holdByOwner": 1,
+      "_maxLifetime": -1,
+      "_spawnLocation": 5,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smdeer_attack_01_start": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/will_of_sami/prefabs/enemy_smdeer_attack_01_start.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/will_of_sami/enemy_smdeer_attack_01_start_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_11.69bbf0.ab",
+    "unit_scale": 260.0,
+    "nodes": 9,
+    "particle_systems": 7,
+    "trails": 0,
+    "textures": 5,
+    "meshes": 2,
+    "shaders": [
+      "additive",
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 0,
+      "_holdByOwner": 1,
+      "_maxLifetime": -1,
+      "_spawnLocation": 1,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smdeer_buff": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/will_of_sami/prefabs/enemy_smdeer_buff.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/will_of_sami/enemy_smdeer_buff_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_11.69bbf0.ab",
+    "unit_scale": 260.0,
+    "nodes": 16,
+    "particle_systems": 10,
+    "trails": 0,
+    "textures": 10,
+    "meshes": 1,
+    "shaders": [
+      "additive",
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 1,
+      "_holdByOwner": 1,
+      "_maxLifetime": -1,
+      "_spawnLocation": 1,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smdeer_buff_02": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/will_of_sami/prefabs/enemy_smdeer_buff_02.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/will_of_sami/enemy_smdeer_buff_02_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_11.69bbf0.ab",
+    "unit_scale": 260.0,
+    "nodes": 14,
+    "particle_systems": 7,
+    "trails": 0,
+    "textures": 10,
+    "meshes": 2,
+    "shaders": [
+      "additive",
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 1,
+      "_holdByOwner": 1,
+      "_maxLifetime": -1,
+      "_spawnLocation": 1,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smdeer_die_hit": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/will_of_sami/prefabs/enemy_smdeer_die_hit.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/will_of_sami/enemy_smdeer_die_hit_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_11.69bbf0.ab",
+    "unit_scale": 260.0,
+    "nodes": 17,
+    "particle_systems": 15,
+    "trails": 0,
+    "textures": 16,
+    "meshes": 3,
+    "shaders": [
+      "additive",
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 0,
+      "_holdByOwner": 0,
+      "_maxLifetime": -1,
+      "_spawnLocation": 5,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smdeer_skill_01_hit_buff": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/will_of_sami/prefabs/enemy_smdeer_skill_01_hit_buff.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/will_of_sami/enemy_smdeer_skill_01_hit_buff_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_11.69bbf0.ab",
+    "unit_scale": 260.0,
+    "nodes": 21,
+    "particle_systems": 12,
+    "trails": 0,
+    "textures": 11,
+    "meshes": 5,
+    "shaders": [
+      "additive",
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 1,
+      "_holdByOwner": 1,
+      "_maxLifetime": -1,
+      "_spawnLocation": 1,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smdeer_skill_01_start": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/will_of_sami/prefabs/enemy_smdeer_skill_01_start.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/will_of_sami/enemy_smdeer_skill_01_start_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_11.69bbf0.ab",
+    "unit_scale": 260.0,
+    "nodes": 9,
+    "particle_systems": 7,
+    "trails": 0,
+    "textures": 5,
+    "meshes": 2,
+    "shaders": [
+      "additive",
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 0,
+      "_holdByOwner": 1,
+      "_maxLifetime": -1,
+      "_spawnLocation": 1,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smdeer_skill_01_start_02": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/will_of_sami/prefabs/enemy_smdeer_skill_01_start_02.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/will_of_sami/enemy_smdeer_skill_01_start_02_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_11.69bbf0.ab",
+    "unit_scale": 260.0,
+    "nodes": 16,
+    "particle_systems": 7,
+    "trails": 0,
+    "textures": 5,
+    "meshes": 3,
+    "shaders": [
+      "additive",
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 0,
+      "_holdByOwner": 1,
+      "_maxLifetime": -1,
+      "_spawnLocation": 1,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smdeer_skill_01_start_03": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/will_of_sami/prefabs/enemy_smdeer_skill_01_start_03.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/will_of_sami/enemy_smdeer_skill_01_start_03_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_11.69bbf0.ab",
+    "unit_scale": 260.0,
+    "nodes": 13,
+    "particle_systems": 11,
+    "trails": 0,
+    "textures": 8,
+    "meshes": 1,
+    "shaders": [
+      "additive",
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 0,
+      "_holdByOwner": 1,
+      "_maxLifetime": -1,
+      "_spawnLocation": 5,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smdeer_skill_01_start_04": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/will_of_sami/prefabs/enemy_smdeer_skill_01_start_04.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/will_of_sami/enemy_smdeer_skill_01_start_04_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_11.69bbf0.ab",
+    "unit_scale": 260.0,
+    "nodes": 14,
+    "particle_systems": 1,
+    "trails": 0,
+    "textures": 3,
+    "meshes": 3,
+    "shaders": [
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 0,
+      "_holdByOwner": 0,
+      "_maxLifetime": -1,
+      "_spawnLocation": 12,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  }
+}

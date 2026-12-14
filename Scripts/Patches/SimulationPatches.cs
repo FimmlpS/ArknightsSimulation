@@ -8,6 +8,7 @@ using MegaCrit.Sts2.Core.Helpers;
 using MegaCrit.Sts2.Core.Localization;
 using MegaCrit.Sts2.Core.Map;
 using MegaCrit.Sts2.Core.Models;
+using MegaCrit.Sts2.Core.Nodes.Combat;
 using MegaCrit.Sts2.Core.Nodes.CommonUi;
 using MegaCrit.Sts2.Core.Nodes.GodotExtensions;
 using MegaCrit.Sts2.Core.Nodes.Screens;
@@ -19,21 +20,6 @@ using MegaCrit.Sts2.Core.Saves;
 using ArknightsSimulation.Scripts.Simulation;
 
 namespace ArknightsSimulation.Scripts.Patches;
-
-/// <summary>Injects the run-lifetime simulation modifier into every new run.</summary>
-[HarmonyPatch(typeof(RunState), nameof(RunState.CreateForNewRun))]
-internal static class RunStateCreateModifierPatch
-{
-    [HarmonyPrefix]
-    private static void Prefix(ref IReadOnlyList<ModifierModel> modifiers)
-    {
-        if (modifiers.Any(m => m is SimulationModifier))
-        {
-            return;
-        }
-        modifiers = modifiers.Append(ModelDb.Modifier<SimulationModifier>().ToMutable()).ToList();
-    }
-}
 
 /// <summary>Redirects the hub's custom event layout to the mod folder.</summary>
 [HarmonyPatch(typeof(EventModel), nameof(EventModel.CreateScene))]
@@ -50,6 +36,37 @@ internal static class HubScenePatch
         }
         __result = PreloadManager.Cache.GetScene(HubScenePath);
         return false;
+    }
+}
+
+/// <summary>
+/// Simulation encounters give no rewards, so vanilla goes straight to
+/// ProceedWithoutRewards after ~1s and resumes the hub. Hold that call for the
+/// per-boss death animation, start the victory cover, and only then switch rooms.
+/// </summary>
+[HarmonyPatch(typeof(NCombatUi), nameof(NCombatUi.ProceedWithoutRewards))]
+internal static class SimulationProceedWithoutRewardsDelayPatch
+{
+    [HarmonyPrefix]
+    private static bool Prefix(ref Task __result)
+    {
+        var runState = RunManager.Instance?.DebugOnlyGetState();
+        if (runState?.CurrentRoom is not CombatRoom room ||
+            room.CombatState.Encounter is not ISimulationEncounter ||
+            SimulationCombatSingleton.CombatFailedThisFight)
+        {
+            return true;
+        }
+
+        var encounter = room.CombatState.Encounter;
+        __result = ProceedAfterDeathAsync(encounter);
+        return false;
+    }
+
+    private static async Task ProceedAfterDeathAsync(EncounterModel encounter)
+    {
+        await SimulationVictoryTransition.WaitDeathAndCover(encounter);
+        await RunManager.Instance!.ProceedFromTerminalRewardsScreenAsync();
     }
 }
 
@@ -73,7 +90,15 @@ internal static class RewardsProceedIntoHubPatch
         }
 
         // Multiplayer entry voting/synchronization is not implemented yet.
-        if (runState.Players.Count > 1 || SimulationState.Get(runState) == null)
+        if (runState == null || runState.Players.Count > 1)
+        {
+            return true;
+        }
+        // Create the simulation state only when entering the hub. Keeping it out
+        // of RunState.Modifiers during normal Act 1 keeps Neow's Ancient room
+        // behaving like vanilla (Neow switches to modifier-only options when any
+        // modifier is present, leaving an empty event for our internal state).
+        if (SimulationState.Ensure(runState) == null)
         {
             return true;
         }

@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://ArknightsSimulation/scenes/Effects/stronghold_fx/StrongholdEffectPlayer.gd" id="1"]
+
+[node name="enemy_smedzi_buff_02_hide" type="Node2D"]
+script = ExtResource("1")
+descriptor_path = "res://ArknightsSimulation/images/effects/stronghold/act2/cresson/prefabs/enemy_smedzi_buff_02_hide.json"
+unit_scale = 260

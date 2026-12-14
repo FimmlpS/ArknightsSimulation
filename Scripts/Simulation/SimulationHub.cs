@@ -9,6 +9,7 @@ using MegaCrit.Sts2.Core.Nodes;
 using MegaCrit.Sts2.Core.Rewards;
 using MegaCrit.Sts2.Core.Rooms;
 using MegaCrit.Sts2.Core.Runs;
+using MegaCrit.Sts2.Core.Saves;
 using ArknightsSimulation.Scripts.Encounters.Act2;
 
 namespace ArknightsSimulation.Scripts.Simulation;
@@ -73,6 +74,7 @@ public sealed class SimulationHub : CustomEventModel
         await base.AfterEventStarted();
         if (Owner != null)
         {
+            SimulationState.Ensure(Owner.RunState);
             await SimulationState.EnterHub(Owner.RunState);
             var mod = Modifier;
             if (mod != null)
@@ -83,6 +85,26 @@ public sealed class SimulationHub : CustomEventModel
                 }
             }
             SimulationBgm.Play("hub.mp3");
+
+            if (mod != null && !string.IsNullOrEmpty(mod.PendingBattle))
+            {
+                EncounterModel? encounter = null;
+                try
+                {
+                    encounter = ModelDb.GetById<EncounterModel>(
+                        ModelId.Deserialize(mod.PendingBattle));
+                }
+                catch
+                {
+                    mod.PendingBattle = "";
+                }
+
+                if (encounter != null)
+                {
+                    EnterCombatWithoutExitingEvent(
+                        encounter, Array.Empty<Reward>(), shouldResumeAfterCombat: true);
+                }
+            }
         }
     }
 
@@ -93,6 +115,16 @@ public sealed class SimulationHub : CustomEventModel
         // after every combat so the next machine can be used.
         SetEventState(PageDescription("INITIAL"), GenerateInitialOptions());
         SimulationBgm.Play("hub.mp3");
+
+        var mod = Modifier;
+        if (mod != null && !string.IsNullOrEmpty(mod.PendingBattle))
+        {
+            mod.PendingBattle = "";
+            if (Owner?.RunState.CurrentRoom != null)
+            {
+                await SaveManager.Instance.SaveRun(Owner.RunState.CurrentRoom);
+            }
+        }
     }
 
     /// <summary>Leave the hub and continue the run.</summary>
@@ -101,6 +133,10 @@ public sealed class SimulationHub : CustomEventModel
         if (Owner == null)
         {
             return;
+        }
+        if (Modifier is { } mod)
+        {
+            mod.PendingBattle = "";
         }
         await SimulationState.ExitHub(Owner.RunState);
         SimulationBgm.Stop();
@@ -159,6 +195,7 @@ public sealed class SimulationHub : CustomEventModel
             return;
         }
 
+        mod.PendingBattle = encounter.Id.ToString();
         SimulationTransition.Active = true;
         EnterCombatWithoutExitingEvent(encounter, Array.Empty<Reward>(), shouldResumeAfterCombat: true);
     }

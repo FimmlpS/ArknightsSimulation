@@ -33,7 +33,17 @@ public sealed class CressonNursery : SimulationBossMonster
 
     public override float DeathAnimLengthOverride => 0.05f;
 
-    public override CreatureAnimator? SetupCustomAnimationStates(MegaSprite controller) => null;
+    public override CreatureAnimator? SetupCustomAnimationStates(MegaSprite controller)
+    {
+        // Idle/Attack only: the nursery has no "Dead" trigger so it never plays
+        // the boss Die animation (see CressonNurseryDeathPatch for hiding).
+        var idle = new AnimState("Idle", true);
+        var animator = new CreatureAnimator(idle, controller);
+        animator.AddAnyState("Idle", idle);
+        var attack = new AnimState("Attack") { NextState = idle };
+        animator.AddAnyState("Attack", attack);
+        return animator;
+    }
 
     protected override MonsterMoveStateMachine GenerateMoveStateMachine()
     {

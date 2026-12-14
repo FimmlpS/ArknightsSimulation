@@ -53,8 +53,10 @@ public sealed class Empgrd : SimulationBossMonster
     [SavedProperty]
     public bool Awakened { get; set; }
 
-    protected override int BaseHp => 480;
-    protected override int AscensionHp => 500;
+    protected override int BaseHp => 280;
+    protected override int AscensionHp => 300;
+    protected int HpIncrease => 170;
+    protected int HpIncreaseAscension => 200;
     protected override string VisualScene =>
         "res://ArknightsSimulation/scenes/empgrd_enemy.tscn";
     protected override string AttackAnimation => "Attack01";
@@ -292,9 +294,10 @@ public sealed class Empgrd : SimulationBossMonster
         HalfDead = false;
         Awakened = true;
         var blackSnows = CombatState?.Players.Sum(p => BlackSnowHelper.Count(p)) ?? 0;
+        int baseIncrease = (CombatState?.Players.Count() ?? 0) * AscensionHelper.GetValueIfAscension(AscensionLevel.DeadlyEnemies, HpIncreaseAscension, HpIncrease);
         if (blackSnows > 0)
         {
-            await CreatureCmd.GainMaxHp(Creature, blackSnows * RecoverMaxHealth);
+            await CreatureCmd.GainMaxHp(Creature, baseIncrease + blackSnows * RecoverMaxHealth);
         }
         await CreatureCmd.SetCurrentHp(Creature, Creature.MaxHp);
         await CreatureCmd.TriggerAnim(Creature, "Skill_02_End", 0.6f);

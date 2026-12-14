@@ -160,6 +160,13 @@ public sealed class SimulationModifier : CustomModifierModel
     public string ShopState { get; set; } = "";
 
     /// <summary>
+    /// Encounter id of a simulation battle saved at combat start. On load the hub re-enters this
+    /// battle immediately, so SL cannot reroll the hub/shop after committing to a fight.
+    /// </summary>
+    [SavedProperty]
+    public string PendingBattle { get; set; } = "";
+
+    /// <summary>
     /// Award tokens before the game's automatic combat-end save, so reloading keeps them.
     /// </summary>
     public override Task AfterCombatVictory(CombatRoom room)

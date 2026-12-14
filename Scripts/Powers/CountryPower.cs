@@ -91,7 +91,7 @@ public sealed class CountryPower : CustomPowerModel
     }
 
     public override decimal ModifyHpLostBeforeOsty(Creature target, decimal amount, ValueProp props,
-        Creature? dealer, CardModel? cardSource)
+        Creature? dealer, CardModel? cardSource, DamagePreviewTiming timing)
     {
         // The "reduce HP loss" half also applies to non-attack HP loss (poison, etc.), but never
         // to the player's own HP loss.

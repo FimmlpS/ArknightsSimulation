@@ -13,6 +13,9 @@ public sealed class CressonEncounter : CustomEncounterModel, ISimulationEncounte
     {
     }
 
+    protected override string ScenePath =>
+        "res://ArknightsSimulation/scenes/encounters/cresson_formation_slots.tscn";
+
     public override bool ShouldGiveRewards => false;
 
     public override IEnumerable<MonsterModel> AllPossibleMonsters => new MonsterModel[]
@@ -25,10 +28,16 @@ public sealed class CressonEncounter : CustomEncounterModel, ISimulationEncounte
 
     protected override IReadOnlyList<(MonsterModel, string?)> GenerateMonsters()
     {
+        var boss = (Cresson)ModelDb.Monster<Cresson>().ToMutable();
+        boss.GridCell = CressonFormation.CenterCell;
+        var nursery = (CressonNursery)ModelDb.Monster<CressonNursery>().ToMutable();
+        nursery.GridCell = CressonFormation.NurseryStartCell;
+        // Official slot markers place both creatures directly on their 3x3
+        // anchors on every client when the room is built (no post-spawn snap).
         return new[]
         {
-            (ModelDb.Monster<Cresson>().ToMutable(), (string?)null),
-            (ModelDb.Monster<CressonNursery>().ToMutable(), (string?)null)
+            ((MonsterModel)boss, (string?)CressonFormation.SlotName(boss.GridCell)),
+            ((MonsterModel)nursery, (string?)CressonFormation.SlotName(nursery.GridCell))
         };
     }
 }

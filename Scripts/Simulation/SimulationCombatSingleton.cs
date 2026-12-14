@@ -7,6 +7,7 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Helpers;
 using MegaCrit.Sts2.Core.Rooms;
 using MegaCrit.Sts2.Core.Runs;
+using MegaCrit.Sts2.Core.Saves;
 using ArknightsSimulation.Scripts.Powers;
 
 namespace ArknightsSimulation.Scripts.Simulation;
@@ -63,6 +64,19 @@ public sealed class SimulationCombatSingleton : CustomSingletonModel
             MegaCrit.Sts2.Core.Nodes.Audio.NRunMusicController.Instance?.StopMusic();
             SimulationBgm.Play(bgm);
         }
+
+        // Save at the start of the fight, like a normal room-entry save. The hub is stored as
+        // the pre-finished room and PendingBattle tells it to re-enter this exact encounter,
+        // so SL cannot return to the hub and reroll the battle.
+        var mod = SimulationState.Get(runState);
+        if (mod != null)
+        {
+            mod.PendingBattle = room.CombatState.Encounter.Id.ToString();
+        }
+        if (runState.BaseRoom != null)
+        {
+            await SaveManager.Instance.SaveRun(runState.BaseRoom);
+        }
     }
 
     /// <summary>
@@ -103,10 +117,8 @@ public sealed class SimulationCombatSingleton : CustomSingletonModel
     public override Task AfterCombatEnd(CombatRoom room)
     {
         SimulationBgm.Stop();
-        if (room.CombatState.Encounter is ISimulationEncounter && !CombatFailedThisFight)
-        {
-            SimulationVictoryTransition.Begin();
-        }
+        // The victory transition and the room switch are driven together from
+        // ProceedWithoutRewards so the combat scene stays visible for the death wait.
         return Task.CompletedTask;
     }
 }

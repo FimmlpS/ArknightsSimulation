@@ -1,8 +1,11 @@
-[gd_scene load_steps=2 format=3]
+[gd_scene load_steps=3 format=3 uid="uid://5p0qu1ho5sy0"]
 
 [ext_resource type="SpineSkeletonDataResource" path="res://ArknightsSimulation/images/char/cresson/cresson.tres" id="1_data"]
+[ext_resource type="Script" uid="uid://bdggv1vcnn21" path="res://ArknightsSimulation/scenes/Effects/stronghold/act2/Act2BossStrongholdVfx.gd" id="2_vfx"]
 
 [node name="Cresson" type="Node2D"]
+
+[node name="BehindVfxHost" type="Node2D" parent="."]
 
 [node name="Visuals" type="SpineSprite" parent="."]
 skeleton_data_res = ExtResource("1_data")
@@ -11,20 +14,57 @@ preview_animation = "Idle"
 preview_frame = false
 preview_time = 0.0
 unique_name_in_owner = true
-scale = Vector2(0.53, 0.53)
+scale = Vector2(0.8, 0.8)
+
+[node name="StrongholdVfx" type="Node2D" parent="."]
+script = ExtResource("2_vfx")
+scene_dir = "res://ArknightsSimulation/scenes/Effects/stronghold/act2/cresson"
+asset_dir = "res://ArknightsSimulation/images/effects/stronghold/act2/cresson"
+persistent_keys = PackedStringArray("enemy_smedzi_buff_01", "enemy_smedzi_buff_02")
+aura_keys = PackedStringArray("enemy_smedzi_buff_02_hide")
+attack_start_keys = PackedStringArray("enemy_smedzi_attack_01", "enemy_smedzi_start_01")
+attack_hit_keys = PackedStringArray("enemy_smedzi_attack_hit_01")
+death_keys = PackedStringArray("enemy_smedzi_attack_die_01", "enemy_smedzi_attack_die_02", "enemy_smedzi_attack_die_03", "enemy_smedzi_attack_die_04", "enemy_smedzi_attack_die_05", "enemy_smedzi_attack_die_06", "enemy_smedzi_attack_die_07", "enemy_smedzi_attack_die_08", "enemy_smedzi_attack_die_09")
+move_begin_keys = PackedStringArray("enemy_smedzi_move_begin_01")
+move_end_keys = PackedStringArray("enemy_smedzi_move_end_01")
+move_max_life = 4.0
+move_offset = Vector2(0, -123)
+persistent_anchor = "BodyAnchor"
+persistent_spin = 0.0
+persistent_pulse = 0.03
+key_offsets = {"enemy_smedzi_buff_02_hide": Vector2(0, 100)}
+key_scales = {
+"enemy_smedzi_buff_01": 1.0,
+"enemy_smedzi_buff_02": 0.38,
+"enemy_smedzi_buff_02_hide": 1.0
+}
+
+
+[node name="GroundAnchor" type="Marker2D" parent="StrongholdVfx"]
+
+[node name="FootAnchor" type="Marker2D" parent="StrongholdVfx"]
+
+[node name="HitAnchor" type="Marker2D" parent="StrongholdVfx"]
+position = Vector2(0, -10.27)
+
+[node name="HeadAnchor" type="Marker2D" parent="StrongholdVfx"]
+position = Vector2(0, -87.6)
+
+[node name="Special0Anchor" type="Marker2D" parent="StrongholdVfx"]
+position = Vector2(7.45, -34.78)
 
 [node name="Bounds" type="Control" parent="."]
 unique_name_in_owner = true
 layout_mode = 3
 anchors_preset = 0
-offset_left = -125.000
-offset_top = -266.000
-offset_right = 125.000
-offset_bottom = 20.000
+offset_left = -125.0
+offset_top = -266.0
+offset_right = 125.0
+offset_bottom = 20.0
 
 [node name="IntentPos" type="Marker2D" parent="."]
 unique_name_in_owner = true
-position = Vector2(0, -263.000)
+position = Vector2(0, -263)
 
 [node name="CenterPos" type="Marker2D" parent="."]
 unique_name_in_owner = true

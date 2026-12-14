@@ -1,0 +1,198 @@
+{
+  "enemy_smlead_attack_01": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/wood_crack/prefabs/enemy_smlead_attack_01.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/wood_crack/enemy_smlead_attack_01_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_12.75e94f.ab",
+    "unit_scale": 260.0,
+    "nodes": 11,
+    "particle_systems": 3,
+    "trails": 0,
+    "textures": 7,
+    "meshes": 2,
+    "shaders": [
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 0,
+      "_holdByOwner": 1,
+      "_maxLifetime": -1,
+      "_spawnLocation": 1,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smlead_attack_02": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/wood_crack/prefabs/enemy_smlead_attack_02.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/wood_crack/enemy_smlead_attack_02_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_12.75e94f.ab",
+    "unit_scale": 260.0,
+    "nodes": 6,
+    "particle_systems": 4,
+    "trails": 0,
+    "textures": 4,
+    "meshes": 0,
+    "shaders": [
+      "additive",
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 0,
+      "_holdByOwner": 1,
+      "_maxLifetime": -1,
+      "_spawnLocation": 8,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smlead_attack_hit_01": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/wood_crack/prefabs/enemy_smlead_attack_hit_01.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/wood_crack/enemy_smlead_attack_hit_01_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_12.75e94f.ab",
+    "unit_scale": 260.0,
+    "nodes": 11,
+    "particle_systems": 9,
+    "trails": 0,
+    "textures": 10,
+    "meshes": 2,
+    "shaders": [
+      "additive",
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 0,
+      "_holdByOwner": 0,
+      "_maxLifetime": -1,
+      "_spawnLocation": 2,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smlead_buff_01": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/wood_crack/prefabs/enemy_smlead_buff_01.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/wood_crack/enemy_smlead_buff_01_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_12.75e94f.ab",
+    "unit_scale": 260.0,
+    "nodes": 13,
+    "particle_systems": 5,
+    "trails": 0,
+    "textures": 9,
+    "meshes": 4,
+    "shaders": [
+      "additive",
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 1,
+      "_holdByOwner": 1,
+      "_maxLifetime": -1,
+      "_spawnLocation": 1,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smlead_buff_02": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/wood_crack/prefabs/enemy_smlead_buff_02.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/wood_crack/enemy_smlead_buff_02_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_12.75e94f.ab",
+    "unit_scale": 260.0,
+    "nodes": 9,
+    "particle_systems": 5,
+    "trails": 0,
+    "textures": 8,
+    "meshes": 4,
+    "shaders": [
+      "additive",
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 1,
+      "_holdByOwner": 1,
+      "_maxLifetime": -1,
+      "_spawnLocation": 5,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smlead_buff_03": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/wood_crack/prefabs/enemy_smlead_buff_03.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/wood_crack/enemy_smlead_buff_03_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_12.75e94f.ab",
+    "unit_scale": 260.0,
+    "nodes": 7,
+    "particle_systems": 5,
+    "trails": 0,
+    "textures": 4,
+    "meshes": 1,
+    "shaders": [
+      "additive",
+      "alpha blend"
+    ],
+    "root": {
+      "_isLoop": 1,
+      "_holdByOwner": 1,
+      "_maxLifetime": -1,
+      "_spawnLocation": 9,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smlead_buff_04": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/wood_crack/prefabs/enemy_smlead_buff_04.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/wood_crack/enemy_smlead_buff_04_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_12.75e94f.ab",
+    "unit_scale": 260.0,
+    "nodes": 4,
+    "particle_systems": 2,
+    "trails": 0,
+    "textures": 2,
+    "meshes": 1,
+    "shaders": [
+      "alpha blend"
+    ],
+    "root": {
+      "_isLoop": 1,
+      "_holdByOwner": 1,
+      "_maxLifetime": -1,
+      "_spawnLocation": 1,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smlead_start_01": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/wood_crack/prefabs/enemy_smlead_start_01.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/wood_crack/enemy_smlead_start_01_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_12.75e94f.ab",
+    "unit_scale": 260.0,
+    "nodes": 16,
+    "particle_systems": 12,
+    "trails": 0,
+    "textures": 16,
+    "meshes": 5,
+    "shaders": [
+      "additive",
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 0,
+      "_holdByOwner": 1,
+      "_maxLifetime": -1,
+      "_spawnLocation": 5,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  }
+}

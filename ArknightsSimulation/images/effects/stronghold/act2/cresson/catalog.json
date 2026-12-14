@@ -1,0 +1,470 @@
+{
+  "enemy_smedzi_attack_01": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/cresson/prefabs/enemy_smedzi_attack_01.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/cresson/enemy_smedzi_attack_01_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_11.69bbf0.ab",
+    "unit_scale": 260.0,
+    "nodes": 10,
+    "particle_systems": 5,
+    "trails": 0,
+    "textures": 11,
+    "meshes": 2,
+    "shaders": [
+      "additive",
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 0,
+      "_holdByOwner": 1,
+      "_maxLifetime": -1,
+      "_spawnLocation": 1,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smedzi_attack_die_01": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/cresson/prefabs/enemy_smedzi_attack_die_01.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/cresson/enemy_smedzi_attack_die_01_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_11.69bbf0.ab",
+    "unit_scale": 260.0,
+    "nodes": 31,
+    "particle_systems": 16,
+    "trails": 0,
+    "textures": 28,
+    "meshes": 7,
+    "shaders": [
+      "additive",
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 0,
+      "_holdByOwner": 0,
+      "_maxLifetime": -1,
+      "_spawnLocation": 8,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smedzi_attack_die_02": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/cresson/prefabs/enemy_smedzi_attack_die_02.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/cresson/enemy_smedzi_attack_die_02_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_11.69bbf0.ab",
+    "unit_scale": 260.0,
+    "nodes": 16,
+    "particle_systems": 7,
+    "trails": 0,
+    "textures": 13,
+    "meshes": 3,
+    "shaders": [
+      "additive",
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 0,
+      "_holdByOwner": 0,
+      "_maxLifetime": -1,
+      "_spawnLocation": 8,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smedzi_attack_die_03": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/cresson/prefabs/enemy_smedzi_attack_die_03.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/cresson/enemy_smedzi_attack_die_03_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_11.69bbf0.ab",
+    "unit_scale": 260.0,
+    "nodes": 16,
+    "particle_systems": 7,
+    "trails": 0,
+    "textures": 14,
+    "meshes": 3,
+    "shaders": [
+      "additive",
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 0,
+      "_holdByOwner": 0,
+      "_maxLifetime": -1,
+      "_spawnLocation": 8,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smedzi_attack_die_04": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/cresson/prefabs/enemy_smedzi_attack_die_04.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/cresson/enemy_smedzi_attack_die_04_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_11.69bbf0.ab",
+    "unit_scale": 260.0,
+    "nodes": 16,
+    "particle_systems": 7,
+    "trails": 0,
+    "textures": 14,
+    "meshes": 3,
+    "shaders": [
+      "additive",
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 0,
+      "_holdByOwner": 0,
+      "_maxLifetime": -1,
+      "_spawnLocation": 8,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smedzi_attack_die_05": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/cresson/prefabs/enemy_smedzi_attack_die_05.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/cresson/enemy_smedzi_attack_die_05_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_11.69bbf0.ab",
+    "unit_scale": 260.0,
+    "nodes": 16,
+    "particle_systems": 7,
+    "trails": 0,
+    "textures": 14,
+    "meshes": 3,
+    "shaders": [
+      "additive",
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 0,
+      "_holdByOwner": 0,
+      "_maxLifetime": -1,
+      "_spawnLocation": 8,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smedzi_attack_die_06": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/cresson/prefabs/enemy_smedzi_attack_die_06.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/cresson/enemy_smedzi_attack_die_06_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_11.69bbf0.ab",
+    "unit_scale": 260.0,
+    "nodes": 16,
+    "particle_systems": 7,
+    "trails": 0,
+    "textures": 14,
+    "meshes": 3,
+    "shaders": [
+      "additive",
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 0,
+      "_holdByOwner": 0,
+      "_maxLifetime": -1,
+      "_spawnLocation": 8,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smedzi_attack_die_07": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/cresson/prefabs/enemy_smedzi_attack_die_07.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/cresson/enemy_smedzi_attack_die_07_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_11.69bbf0.ab",
+    "unit_scale": 260.0,
+    "nodes": 16,
+    "particle_systems": 7,
+    "trails": 0,
+    "textures": 14,
+    "meshes": 3,
+    "shaders": [
+      "additive",
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 0,
+      "_holdByOwner": 0,
+      "_maxLifetime": -1,
+      "_spawnLocation": 8,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smedzi_attack_die_08": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/cresson/prefabs/enemy_smedzi_attack_die_08.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/cresson/enemy_smedzi_attack_die_08_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_11.69bbf0.ab",
+    "unit_scale": 260.0,
+    "nodes": 16,
+    "particle_systems": 7,
+    "trails": 0,
+    "textures": 14,
+    "meshes": 3,
+    "shaders": [
+      "additive",
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 0,
+      "_holdByOwner": 0,
+      "_maxLifetime": -1,
+      "_spawnLocation": 8,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smedzi_attack_die_09": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/cresson/prefabs/enemy_smedzi_attack_die_09.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/cresson/enemy_smedzi_attack_die_09_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_11.69bbf0.ab",
+    "unit_scale": 260.0,
+    "nodes": 16,
+    "particle_systems": 7,
+    "trails": 0,
+    "textures": 14,
+    "meshes": 3,
+    "shaders": [
+      "additive",
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 0,
+      "_holdByOwner": 0,
+      "_maxLifetime": -1,
+      "_spawnLocation": 8,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smedzi_attack_hit_01": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/cresson/prefabs/enemy_smedzi_attack_hit_01.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/cresson/enemy_smedzi_attack_hit_01_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_11.69bbf0.ab",
+    "unit_scale": 260.0,
+    "nodes": 11,
+    "particle_systems": 7,
+    "trails": 0,
+    "textures": 9,
+    "meshes": 1,
+    "shaders": [
+      "additive",
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 0,
+      "_holdByOwner": 0,
+      "_maxLifetime": -1,
+      "_spawnLocation": 2,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smedzi_buff_01": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/cresson/prefabs/enemy_smedzi_buff_01.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/cresson/enemy_smedzi_buff_01_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_11.69bbf0.ab",
+    "unit_scale": 260.0,
+    "nodes": 23,
+    "particle_systems": 13,
+    "trails": 0,
+    "textures": 14,
+    "meshes": 4,
+    "shaders": [
+      "additive",
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 1,
+      "_holdByOwner": 1,
+      "_maxLifetime": -1,
+      "_spawnLocation": 8,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smedzi_buff_02": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/cresson/prefabs/enemy_smedzi_buff_02.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/cresson/enemy_smedzi_buff_02_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_11.69bbf0.ab",
+    "unit_scale": 260.0,
+    "nodes": 11,
+    "particle_systems": 3,
+    "trails": 0,
+    "textures": 11,
+    "meshes": 3,
+    "shaders": [
+      "additive",
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 1,
+      "_holdByOwner": 1,
+      "_maxLifetime": -1,
+      "_spawnLocation": 8,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smedzi_buff_02_hide": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/cresson/prefabs/enemy_smedzi_buff_02_hide.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/cresson/enemy_smedzi_buff_02_hide_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_11.69bbf0.ab",
+    "unit_scale": 260.0,
+    "nodes": 7,
+    "particle_systems": 3,
+    "trails": 0,
+    "textures": 4,
+    "meshes": 1,
+    "shaders": [
+      "additive",
+      "alpha blend"
+    ],
+    "root": {
+      "_isLoop": 1,
+      "_holdByOwner": 1,
+      "_maxLifetime": -1,
+      "_spawnLocation": 1,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smedzi_die_loop_01": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/cresson/prefabs/enemy_smedzi_die_loop_01.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/cresson/enemy_smedzi_die_loop_01_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_11.69bbf0.ab",
+    "unit_scale": 260.0,
+    "nodes": 9,
+    "particle_systems": 5,
+    "trails": 0,
+    "textures": 8,
+    "meshes": 1,
+    "shaders": [
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 1,
+      "_holdByOwner": 1,
+      "_maxLifetime": -1,
+      "_spawnLocation": 8,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smedzi_move_begin_01": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/cresson/prefabs/enemy_smedzi_move_begin_01.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/cresson/enemy_smedzi_move_begin_01_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_11.69bbf0.ab",
+    "unit_scale": 260.0,
+    "nodes": 21,
+    "particle_systems": 9,
+    "trails": 0,
+    "textures": 19,
+    "meshes": 5,
+    "shaders": [
+      "additive",
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 0,
+      "_holdByOwner": 0,
+      "_maxLifetime": -1,
+      "_spawnLocation": 8,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0
+    }
+  },
+  "enemy_smedzi_move_end_01": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/cresson/prefabs/enemy_smedzi_move_end_01.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/cresson/enemy_smedzi_move_end_01_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_11.69bbf0.ab",
+    "unit_scale": 260.0,
+    "nodes": 21,
+    "particle_systems": 7,
+    "trails": 0,
+    "textures": 21,
+    "meshes": 5,
+    "shaders": [
+      "additive",
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_isLoop": 0,
+      "_holdByOwner": 0,
+      "_maxLifetime": -1,
+      "_spawnLocation": 8,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0
+    }
+  },
+  "enemy_smedzi_start_01": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/cresson/prefabs/enemy_smedzi_start_01.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/cresson/enemy_smedzi_start_01_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_11.69bbf0.ab",
+    "unit_scale": 260.0,
+    "nodes": 6,
+    "particle_systems": 4,
+    "trails": 0,
+    "textures": 3,
+    "meshes": 1,
+    "shaders": [
+      "additive",
+      "alpha blend"
+    ],
+    "root": {
+      "_isLoop": 0,
+      "_holdByOwner": 1,
+      "_maxLifetime": -1,
+      "_spawnLocation": 8,
+      "_rotationZ": null,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  },
+  "enemy_smedzi_trail_01": {
+    "descriptor": "res://ArknightsSimulation/images/effects/stronghold/act2/cresson/prefabs/enemy_smedzi_trail_01.json",
+    "scene": "res://ArknightsSimulation/scenes/Effects/stronghold/act2/cresson/enemy_smedzi_trail_01_stronghold.tscn",
+    "source_bundle": "pkgrps/btl_pfb_fx_enemy_11.69bbf0.ab",
+    "unit_scale": 260.0,
+    "nodes": 9,
+    "particle_systems": 4,
+    "trails": 3,
+    "textures": 7,
+    "meshes": 1,
+    "shaders": [
+      "additive",
+      "alpha blend",
+      "disturb/dissolve"
+    ],
+    "root": {
+      "_flipIfLeft": 0,
+      "_delayToPlay": 0,
+      "_delayToFinish": 0.5
+    }
+  }
+}

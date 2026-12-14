@@ -15,6 +15,28 @@ public static class SimulationState
         return runState?.Modifiers.OfType<SimulationModifier>().FirstOrDefault();
     }
 
+    /// <summary>
+    /// Creates and attaches the simulation modifier on demand (entering the hub).
+    /// It is deliberately absent from RunState.Modifiers during normal Act 1:
+    /// vanilla Neow sees any modifier and replaces its Ancient room options with
+    /// modifier-only choices, which our state does not provide.
+    /// </summary>
+    public static SimulationModifier? Ensure(IRunState? runState)
+    {
+        var mod = Get(runState);
+        if (mod != null)
+        {
+            return mod;
+        }
+        if (runState is not RunState concrete)
+        {
+            return null;
+        }
+        var mutable = (SimulationModifier)ModelDb.Modifier<SimulationModifier>().ToMutable();
+        concrete.AddModifierDebug(mutable);
+        return mutable;
+    }
+
     public static int PlayerIndex(IRunState runState, Player player)
     {
         for (var i = 0; i < runState.Players.Count; i++)

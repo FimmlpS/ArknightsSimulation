@@ -1,8 +1,11 @@
-[gd_scene load_steps=2 format=3]
+[gd_scene load_steps=3 format=3]
 
 [ext_resource type="SpineSkeletonDataResource" path="res://ArknightsSimulation/images/char/wood_crack/wood_crack.tres" id="1_data"]
+[ext_resource type="Script" path="res://ArknightsSimulation/scenes/Effects/stronghold/act2/Act2BossStrongholdVfx.gd" id="2_vfx"]
 
 [node name="WoodCrack" type="Node2D"]
+
+[node name="BehindVfxHost" type="Node2D" parent="."]
 
 [node name="Visuals" type="SpineSprite" parent="."]
 skeleton_data_res = ExtResource("1_data")
@@ -12,6 +15,55 @@ preview_frame = false
 preview_time = 0.0
 unique_name_in_owner = true
 scale = Vector2(0.62, 0.62)
+
+[node name="StrongholdVfx" type="Node2D" parent="."]
+script = ExtResource("2_vfx")
+scene_dir = "res://ArknightsSimulation/scenes/Effects/stronghold/act2/wood_crack"
+asset_dir = "res://ArknightsSimulation/images/effects/stronghold/act2/wood_crack"
+behind_keys = PackedStringArray("enemy_smlead_buff_04")
+afterimage_keys = PackedStringArray("enemy_smlead_buff_04")
+afterimage_enabled = true
+afterimage_right = true
+afterimage_interval = 0.22
+afterimage_spacing = 110
+afterimage_drift = 150
+afterimage_scale = 0.8
+afterimage_fade = 2.0
+afterimage_max_layers = 4
+afterimage_alpha_min = 0.3
+afterimage_alpha_max = 0.85
+aura_radius = 150
+aura_squash = 0.52
+diffusion_keys = PackedStringArray("enemy_smlead_buff_02", "enemy_smlead_start_01")
+diffusion_scale = 0.75
+diffusion_max_life = 1.3
+attack_start_keys = PackedStringArray("enemy_smlead_attack_01", "enemy_smlead_attack_02")
+attack_hit_keys = PackedStringArray("enemy_smlead_attack_hit_01")
+attack_start_max_life = 1.3
+attack_hit_max_life = 1.2
+blizzard_scene = "res://ArknightsSimulation/scenes/Effects/stronghold/act2/wood_crack/enemy_wood_blizzard_stronghold.tscn"
+blizzard_instances = 17
+blizzard_scale = 1.3
+blizzard_alpha = 0.85
+blizzard_only_nodes = "xue_xiao"
+blizzard_front_ratio = 0.25
+blizzard_shift_left = 0.1
+
+[node name="GroundAnchor" type="Marker2D" parent="StrongholdVfx"]
+
+[node name="FootAnchor" type="Marker2D" parent="StrongholdVfx"]
+
+[node name="HitAnchor" type="Marker2D" parent="StrongholdVfx"]
+position = Vector2(0, -10.35)
+
+[node name="HeadAnchor" type="Marker2D" parent="StrongholdVfx"]
+position = Vector2(0, -87.55)
+
+[node name="Special0Anchor" type="Marker2D" parent="StrongholdVfx"]
+position = Vector2(-50.14, -2.39)
+
+[node name="Special1Anchor" type="Marker2D" parent="StrongholdVfx"]
+position = Vector2(1.72, -70.31)
 
 [node name="Bounds" type="Control" parent="."]
 unique_name_in_owner = true

@@ -1,0 +1,37 @@
+[gd_scene format=3]
+
+[node name="Encounter" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="cell0" type="Marker2D" parent="."]
+position = Vector2(1120, 790)
+
+[node name="cell1" type="Marker2D" parent="."]
+position = Vector2(1460, 790)
+
+[node name="cell2" type="Marker2D" parent="."]
+position = Vector2(1800, 790)
+
+[node name="cell3" type="Marker2D" parent="."]
+position = Vector2(1120, 570)
+
+[node name="cell4" type="Marker2D" parent="."]
+position = Vector2(1460, 570)
+
+[node name="cell5" type="Marker2D" parent="."]
+position = Vector2(1800, 570)
+
+[node name="cell6" type="Marker2D" parent="."]
+position = Vector2(1120, 350)
+
+[node name="cell7" type="Marker2D" parent="."]
+position = Vector2(1460, 350)
+
+[node name="cell8" type="Marker2D" parent="."]
+position = Vector2(1800, 350)
